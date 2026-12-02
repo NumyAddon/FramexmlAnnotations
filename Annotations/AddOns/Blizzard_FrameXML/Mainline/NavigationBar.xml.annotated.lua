@@ -3,6 +3,7 @@
 --- [Source](https://github.com/Gethe/wow-ui-source/blob/live/Interface/AddOns/Blizzard_FrameXML/Mainline/NavigationBar.xml#L151)
 --- child of NavButtonTemplate
 --- @class NavButtonTemplate_MenuArrowButton : DropdownButton
+--- @field smartNavigationIgnored boolean # true
 --- @field Art Texture
 --- @field NormalTexture Texture
 --- @field PushedTexture Texture
@@ -15,23 +16,23 @@
 --- @field arrowDown Texture
 --- @field selected Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/live/Interface/AddOns/Blizzard_FrameXML/Mainline/NavigationBar.xml#L255)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/live/Interface/AddOns/Blizzard_FrameXML/Mainline/NavigationBar.xml#L258)
 --- child of NavBarTemplate
 --- @class NavBarTemplate_overlay : Frame
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/live/Interface/AddOns/Blizzard_FrameXML/Mainline/NavigationBar.xml#L277)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/live/Interface/AddOns/Blizzard_FrameXML/Mainline/NavigationBar.xml#L280)
 --- child of NavBarTemplate
 --- @class NavBarTemplate_OverflowButton : DropdownButton
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/live/Interface/AddOns/Blizzard_FrameXML/Mainline/NavigationBar.xml#L294)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/live/Interface/AddOns/Blizzard_FrameXML/Mainline/NavigationBar.xml#L297)
 --- child of NavBarTemplate
 --- @class NavBarTemplate_HomeButton : Button
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/live/Interface/AddOns/Blizzard_FrameXML/Mainline/NavigationBar.xml#L336)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/live/Interface/AddOns/Blizzard_FrameXML/Mainline/NavigationBar.xml#L339)
 --- child of NavBarTemplate
 --- @class NavBarTemplate_KioskOverlay : Frame
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/live/Interface/AddOns/Blizzard_FrameXML/Mainline/NavigationBar.xml#L241)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/live/Interface/AddOns/Blizzard_FrameXML/Mainline/NavigationBar.xml#L244)
 --- Template
 --- Adds itself to the parent with key `navBar`
 --- @class NavBarTemplate : Frame

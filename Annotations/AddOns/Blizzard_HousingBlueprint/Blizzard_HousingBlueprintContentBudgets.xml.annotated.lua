@@ -1,35 +1,35 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintContentBudgets.xml#L8)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintContentBudgets.xml#L7)
 --- child of HousingBlueprintBudgetTemplate
 --- @class HousingBlueprintBudgetTemplate_Icon : Texture
 --- @field layoutIndex number # 1
 --- @field align string # center
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintContentBudgets.xml#L15)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintContentBudgets.xml#L14)
 --- child of HousingBlueprintBudgetTemplate
 --- @class HousingBlueprintBudgetTemplate_Text : FontString, GameFontHighlightMedium
 --- @field layoutIndex number # 2
 --- @field align string # center
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintContentBudgets.xml#L3)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintContentBudgets.xml#L2)
 --- Template
 --- Adds itself to the parent inside the array `BudgetEntries`
 --- @class HousingBlueprintBudgetTemplate : Frame, VerticalLayoutFrame, HousingBlueprintBudgetMixin
 --- @field Icon HousingBlueprintBudgetTemplate_Icon
 --- @field Text HousingBlueprintBudgetTemplate_Text
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintContentBudgets.xml#L39)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintContentBudgets.xml#L38)
 --- child of HousingBlueprintBudgetsSectionTemplate
 --- @class HousingBlueprintBudgetsSectionTemplate_Label : FontString, GameFontHighlightMedium
 --- @field ignoreInLayout boolean # true
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintContentBudgets.xml#L50)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintContentBudgets.xml#L49)
 --- child of HousingBlueprintBudgetsSectionTemplate
 --- @class HousingBlueprintBudgetsSectionTemplate_Divider : Texture
 --- @field ignoreInLayout boolean # true
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintContentBudgets.xml#L31)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintContentBudgets.xml#L30)
 --- Template
 --- @class HousingBlueprintBudgetsSectionTemplate : Frame, HorizontalLayoutFrame
 --- @field topPadding number # 30
@@ -38,24 +38,24 @@
 --- @field Label HousingBlueprintBudgetsSectionTemplate_Label
 --- @field Divider HousingBlueprintBudgetsSectionTemplate_Divider
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintContentBudgets.xml#L88)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintContentBudgets.xml#L87)
 --- child of HousingBlueprintBudgetsContainerTemplate
 --- @class HousingBlueprintBudgetsContainerTemplate_InteriorBudgets : Frame, HousingBlueprintBudgetsSectionTemplate
 --- @field layoutIndex number # 1
 --- @field expand boolean # true
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintContentBudgets.xml#L94)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintContentBudgets.xml#L93)
 --- child of HousingBlueprintBudgetsContainerTemplate
 --- @class HousingBlueprintBudgetsContainerTemplate_ExteriorBudgets : Frame, HousingBlueprintBudgetsSectionTemplate
 --- @field layoutIndex number # 2
 --- @field expand boolean # true
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintContentBudgets.xml#L76)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintContentBudgets.xml#L75)
 --- child of HousingBlueprintBudgetsContainerTemplate
 --- @class HousingBlueprintBudgetsContainerTemplate_Background : Texture
 --- @field ignoreInLayout boolean # true
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintContentBudgets.xml#L64)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintContentBudgets.xml#L63)
 --- Template
 --- @class HousingBlueprintBudgetsContainerTemplate : Frame, VerticalLayoutFrame, HousingBlueprintBudgetsContainerMixin
 --- @field spacing number # 16

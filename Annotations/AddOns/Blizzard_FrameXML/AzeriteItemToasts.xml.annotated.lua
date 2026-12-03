@@ -1,6 +1,6 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/AzeriteItemToasts.xml#L3)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/AzeriteItemToasts.xml#L2)
 --- Template
 --- @class AzeriteUnlockedItemTemplate : ItemButton
 --- @field topPadding number # 0
@@ -12,24 +12,24 @@
 --- @field IconBorder Texture
 --- @field IconOverlay Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/AzeriteItemToasts.xml#L184)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/AzeriteItemToasts.xml#L183)
 --- child of AzeriteLevelUpToast
 --- @class AzeriteLevelUpToast_IconEffect : ModelScene, NonInteractableModelSceneMixinTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/AzeriteItemToasts.xml#L195)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/AzeriteItemToasts.xml#L194)
 --- child of AzeriteLevelUpToast_UnlockItemsFrame
 --- @class AzeriteLevelUpToast_UnlockItemsFrame_EssenceSlotFrame : Frame
 --- @field layoutIndex number # 10
 --- @field GlassCover Texture
 --- @field Ring Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/AzeriteItemToasts.xml#L209)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/AzeriteItemToasts.xml#L208)
 --- child of AzeriteLevelUpToast_UnlockItemsFrame
 --- @class AzeriteLevelUpToast_UnlockItemsFrame_EssenceStaminaFrame : Frame
 --- @field layoutIndex number # 11
 --- @field Icon Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/AzeriteItemToasts.xml#L220)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/AzeriteItemToasts.xml#L219)
 --- child of AzeriteLevelUpToast_UnlockItemsFrame
 --- @class AzeriteLevelUpToast_UnlockItemsFrame_EssenceRankedFrame : Frame
 --- @field layoutIndex number # 12
@@ -37,7 +37,7 @@
 --- @field DiamondMask MaskTexture
 --- @field Border Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/AzeriteItemToasts.xml#L190)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/AzeriteItemToasts.xml#L189)
 --- child of AzeriteLevelUpToast
 --- @class AzeriteLevelUpToast_UnlockItemsFrame : Frame, HorizontalLayoutFrame
 --- @field EssenceSlotFrame AzeriteLevelUpToast_UnlockItemsFrame_EssenceSlotFrame
@@ -45,25 +45,25 @@
 --- @field EssenceRankedFrame AzeriteLevelUpToast_UnlockItemsFrame_EssenceRankedFrame
 --- @field Frames table<number, AzeriteLevelUpToast_UnlockItemsFrame_EssenceSlotFrame | AzeriteLevelUpToast_UnlockItemsFrame_EssenceStaminaFrame | AzeriteLevelUpToast_UnlockItemsFrame_EssenceRankedFrame>
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/AzeriteItemToasts.xml#L161)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/AzeriteItemToasts.xml#L160)
 --- child of AzeriteLevelUpToast
 --- @class AzeriteLevelUpToast_ItemName : FontString, QuestFont_Enormous
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/AzeriteItemToasts.xml#L174)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/AzeriteItemToasts.xml#L173)
 --- child of AzeriteLevelUpToast
 --- @class AzeriteLevelUpToast_TextLabel : FontString, GameFontNormal
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/AzeriteItemToasts.xml#L258)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/AzeriteItemToasts.xml#L257)
 --- child of AzeriteLevelUpToast
 --- @class AzeriteLevelUpToast_SubTextLabel : FontString, GameFontHighlight
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/AzeriteItemToasts.xml#L267)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/AzeriteItemToasts.xml#L266)
 --- child of AzeriteLevelUpToast
 --- @class AzeriteLevelUpToast_ShowAnim : AnimationGroup
 --- @field GlowLineBottomTranslation Translation
 --- @field BGScaleAnim Scale
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/AzeriteItemToasts.xml#L31)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/AzeriteItemToasts.xml#L30)
 --- @class AzeriteLevelUpToast : Frame, AzeriteItemLevelUpToastMixin
 --- @field IconEffect AzeriteLevelUpToast_IconEffect
 --- @field UnlockItemsFrame AzeriteLevelUpToast_UnlockItemsFrame

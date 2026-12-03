@@ -1,38 +1,38 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/ItemDisplay.xml#L64)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/ItemDisplay.xml#L63)
 --- child of LootItemExtended
 --- @class LootItemExtended_Count : FontString, NumberFontNormalLarge
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/ItemDisplay.xml#L118)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/ItemDisplay.xml#L117)
 --- child of LootItemExtended
 --- @class LootItemExtended_Arrow1 : Texture, LootUpgradeFrame_ArrowTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/ItemDisplay.xml#L123)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/ItemDisplay.xml#L122)
 --- child of LootItemExtended
 --- @class LootItemExtended_Arrow2 : Texture, LootUpgradeFrame_ArrowTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/ItemDisplay.xml#L128)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/ItemDisplay.xml#L127)
 --- child of LootItemExtended
 --- @class LootItemExtended_Arrow3 : Texture, LootUpgradeFrame_ArrowTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/ItemDisplay.xml#L133)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/ItemDisplay.xml#L132)
 --- child of LootItemExtended
 --- @class LootItemExtended_Arrow4 : Texture, LootUpgradeFrame_ArrowTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/ItemDisplay.xml#L138)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/ItemDisplay.xml#L137)
 --- child of LootItemExtended
 --- @class LootItemExtended_Arrow5 : Texture, LootUpgradeFrame_ArrowTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/ItemDisplay.xml#L9)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/ItemDisplay.xml#L8)
 --- child of LootItemExtended
 --- @class LootItemExtended_animArrows : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/ItemDisplay.xml#L26)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/ItemDisplay.xml#L25)
 --- child of LootItemExtended
 --- @class LootItemExtended_IconAnim : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/ItemDisplay.xml#L3)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/ItemDisplay.xml#L2)
 --- Template
 --- @class LootItemExtended : Button, LootItemExtendedMixin
 --- @field Icon Texture

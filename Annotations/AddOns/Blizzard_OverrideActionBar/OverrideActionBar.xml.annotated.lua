@@ -1,46 +1,46 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L3)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L2)
 --- Explicitly protected
 --- Template
 --- @class OverrideActionBarButtonTemplate : CheckButton, ActionBarButtonTemplate, OverrideActionBarButtonMixin
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L171)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L170)
 --- child of OverrideActionBarPitchFrame
 --- @class OverrideActionBarPitchFramePitchUpButton : Button
 OverrideActionBarPitchFramePitchUpButton = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L196)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L195)
 --- child of OverrideActionBarPitchFrame
 --- @class OverrideActionBarPitchFramePitchDownButton : Button
 OverrideActionBarPitchFramePitchDownButton = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L127)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L126)
 --- child of OverrideActionBarPitchFrame
 --- @class OverrideActionBarPitchFrameDivider1 : Texture
 OverrideActionBarPitchFrameDivider1 = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L136)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L135)
 --- child of OverrideActionBarPitchFrame
 --- @class OverrideActionBarPitchFramePitchOverlay : Texture
 OverrideActionBarPitchFramePitchOverlay = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L145)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L144)
 --- child of OverrideActionBarPitchFrame
 --- @class OverrideActionBarPitchFramePitchBG : Texture
 OverrideActionBarPitchFramePitchBG = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L152)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L151)
 --- child of OverrideActionBarPitchFrame
 --- @class OverrideActionBarPitchFramePitchButtonBG : Texture
 OverrideActionBarPitchFramePitchButtonBG = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L161)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L160)
 --- child of OverrideActionBarPitchFrame
 --- @class OverrideActionBarPitchFramePitchMarker : Texture
 OverrideActionBarPitchFramePitchMarker = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L120)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L119)
 --- child of OverrideActionBar
 --- @class OverrideActionBarPitchFrame : Frame
 --- @field PitchUpButton OverrideActionBarPitchFramePitchUpButton
@@ -59,22 +59,22 @@ OverrideActionBarPitchFrame["PitchBG"] = OverrideActionBarPitchFramePitchBG
 OverrideActionBarPitchFrame["PitchButtonBG"] = OverrideActionBarPitchFramePitchButtonBG
 OverrideActionBarPitchFrame["PitchMarker"] = OverrideActionBarPitchFramePitchMarker
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L262)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L261)
 --- child of OverrideActionBarLeaveFrame
 --- @class OverrideActionBarLeaveFrameLeaveButton : Button
 OverrideActionBarLeaveFrameLeaveButton = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L243)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L242)
 --- child of OverrideActionBarLeaveFrame
 --- @class OverrideActionBarLeaveFrameDivider3 : Texture
 OverrideActionBarLeaveFrameDivider3 = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L252)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L251)
 --- child of OverrideActionBarLeaveFrame
 --- @class OverrideActionBarLeaveFrameExitBG : Texture
 OverrideActionBarLeaveFrameExitBG = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L236)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L235)
 --- child of OverrideActionBar
 --- @class OverrideActionBarLeaveFrame : Frame
 --- @field LeaveButton OverrideActionBarLeaveFrameLeaveButton
@@ -85,34 +85,34 @@ OverrideActionBarLeaveFrame["LeaveButton"] = OverrideActionBarLeaveFrameLeaveBut
 OverrideActionBarLeaveFrame["Divider3"] = OverrideActionBarLeaveFrameDivider3
 OverrideActionBarLeaveFrame["ExitBG"] = OverrideActionBarLeaveFrameExitBG
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L342)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L341)
 --- child of OverrideActionBarExpBarOverlayFrame
 --- @class OverrideActionBarExpBarOverlayFrameText : FontString, TextStatusBarText
 OverrideActionBarExpBarOverlayFrameText = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L335)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L334)
 --- child of OverrideActionBarExpBar
 --- @class OverrideActionBarExpBarOverlayFrame : Frame
 --- @field text OverrideActionBarExpBarOverlayFrameText
 OverrideActionBarExpBarOverlayFrame = {}
 OverrideActionBarExpBarOverlayFrame["text"] = OverrideActionBarExpBarOverlayFrameText
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L311)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L310)
 --- child of OverrideActionBarExpBar
 --- @class OverrideActionBarExpBarXpMid : Texture
 OverrideActionBarExpBarXpMid = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L318)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L317)
 --- child of OverrideActionBarExpBar
 --- @class OverrideActionBarExpBarXpL : Texture
 OverrideActionBarExpBarXpL = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L325)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L324)
 --- child of OverrideActionBarExpBar
 --- @class OverrideActionBarExpBarXpR : Texture
 OverrideActionBarExpBarXpR = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L299)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L298)
 --- child of OverrideActionBar
 --- @class OverrideActionBarExpBar : StatusBar, TextStatusBar
 --- @field XpMid OverrideActionBarExpBarXpMid
@@ -123,22 +123,22 @@ OverrideActionBarExpBar["XpMid"] = OverrideActionBarExpBarXpMid
 OverrideActionBarExpBar["XpL"] = OverrideActionBarExpBarXpL
 OverrideActionBarExpBar["XpR"] = OverrideActionBarExpBarXpR
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L412)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L411)
 --- child of OverrideActionBarHealthBar
 --- @class OverrideActionBarHealthBarBackground : Texture
 OverrideActionBarHealthBarBackground = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L421)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L420)
 --- child of OverrideActionBarHealthBar
 --- @class OverrideActionBarHealthBarOverlay : Texture
 OverrideActionBarHealthBarOverlay = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L428)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L427)
 --- child of OverrideActionBarHealthBar
 --- @class OverrideActionBarHealthBarText : FontString, VehicleMenuBarStatusBarText
 OverrideActionBarHealthBarText = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L405)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L404)
 --- child of OverrideActionBar
 --- @class OverrideActionBarHealthBar : StatusBar, TextStatusBar
 --- @field HealthBarBG OverrideActionBarHealthBarBackground
@@ -149,22 +149,22 @@ OverrideActionBarHealthBar["HealthBarBG"] = OverrideActionBarHealthBarBackground
 OverrideActionBarHealthBar["HealthBarOverlay"] = OverrideActionBarHealthBarOverlay
 OverrideActionBarHealthBar["text"] = OverrideActionBarHealthBarText
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L470)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L469)
 --- child of OverrideActionBarPowerBar
 --- @class OverrideActionBarPowerBarBackground : Texture
 OverrideActionBarPowerBarBackground = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L479)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L478)
 --- child of OverrideActionBarPowerBar
 --- @class OverrideActionBarPowerBarOverlay : Texture
 OverrideActionBarPowerBarOverlay = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L486)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L485)
 --- child of OverrideActionBarPowerBar
 --- @class OverrideActionBarPowerBarText : FontString, VehicleMenuBarStatusBarText
 OverrideActionBarPowerBarText = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L463)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L462)
 --- child of OverrideActionBar
 --- @class OverrideActionBarPowerBar : StatusBar, TextStatusBar
 --- @field PowerBarBG OverrideActionBarPowerBarBackground
@@ -175,37 +175,37 @@ OverrideActionBarPowerBar["PowerBarBG"] = OverrideActionBarPowerBarBackground
 OverrideActionBarPowerBar["PowerBarOverlay"] = OverrideActionBarPowerBarOverlay
 OverrideActionBarPowerBar["parentKey"] = OverrideActionBarPowerBarText
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L111)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L115)
 --- child of OverrideActionBarButton1 (created in template ActionButtonTemplate)
 --- @type ActionButtonTemplate_Cooldown
 OverrideActionBarButton1Cooldown = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L23)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L22)
 --- child of OverrideActionBarButton1 (created in template ActionButtonTemplate)
 --- @type Texture
 OverrideActionBarButton1Icon = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L36)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L35)
 --- child of OverrideActionBarButton1 (created in template ActionButtonTemplate)
 --- @type Texture
 OverrideActionBarButton1Flash = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L43)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L47)
 --- child of OverrideActionBarButton1 (created in template ActionButtonTemplate)
 --- @type ActionButtonTemplate_Name
 OverrideActionBarButton1Name = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L49)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L53)
 --- child of OverrideActionBarButton1 (created in template ActionButtonTemplate)
 --- @type Texture
 OverrideActionBarButton1Border = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L146)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L150)
 --- child of OverrideActionBarButton1 (created in template ActionButtonTemplate)
 --- @type Texture
 OverrideActionBarButton1NormalTexture = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L518)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L517)
 --- Explicitly protected
 --- child of OverrideActionBar
 --- @class OverrideActionBarButton1 : CheckButton, OverrideActionBarButtonTemplate
@@ -213,7 +213,7 @@ OverrideActionBarButton1 = {}
 OverrideActionBarButton1["enableSpellFX"] = true -- inherited
 OverrideActionBarButton1["enableLOCCooldown"] = true -- inherited
 OverrideActionBarButton1["popupDirection"] = "UP" -- inherited
-OverrideActionBarButton1["popupOffset"] = -4 -- inherited
+OverrideActionBarButton1["popupOffset"] = 9 -- inherited
 OverrideActionBarButton1["popupCrossAxisSize"] = 47 -- inherited
 OverrideActionBarButton1["openArrowOffset"] = 2 -- inherited
 OverrideActionBarButton1["closedArrowOffset"] = 4 -- inherited
@@ -233,37 +233,37 @@ OverrideActionBarButton1["arrowNormalTexture"] = "UI-HUD-ActionBar-Flyout" -- in
 OverrideActionBarButton1["arrowDownTexture"] = "UI-HUD-ActionBar-Flyout-Down" -- inherited
 OverrideActionBarButton1["arrowOverTexture"] = "UI-HUD-ActionBar-Flyout-Mouseover" -- inherited
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L111)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L115)
 --- child of OverrideActionBarButton2 (created in template ActionButtonTemplate)
 --- @type ActionButtonTemplate_Cooldown
 OverrideActionBarButton2Cooldown = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L23)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L22)
 --- child of OverrideActionBarButton2 (created in template ActionButtonTemplate)
 --- @type Texture
 OverrideActionBarButton2Icon = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L36)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L35)
 --- child of OverrideActionBarButton2 (created in template ActionButtonTemplate)
 --- @type Texture
 OverrideActionBarButton2Flash = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L43)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L47)
 --- child of OverrideActionBarButton2 (created in template ActionButtonTemplate)
 --- @type ActionButtonTemplate_Name
 OverrideActionBarButton2Name = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L49)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L53)
 --- child of OverrideActionBarButton2 (created in template ActionButtonTemplate)
 --- @type Texture
 OverrideActionBarButton2Border = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L146)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L150)
 --- child of OverrideActionBarButton2 (created in template ActionButtonTemplate)
 --- @type Texture
 OverrideActionBarButton2NormalTexture = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L523)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L522)
 --- Explicitly protected
 --- child of OverrideActionBar
 --- @class OverrideActionBarButton2 : CheckButton, OverrideActionBarButtonTemplate
@@ -271,7 +271,7 @@ OverrideActionBarButton2 = {}
 OverrideActionBarButton2["enableSpellFX"] = true -- inherited
 OverrideActionBarButton2["enableLOCCooldown"] = true -- inherited
 OverrideActionBarButton2["popupDirection"] = "UP" -- inherited
-OverrideActionBarButton2["popupOffset"] = -4 -- inherited
+OverrideActionBarButton2["popupOffset"] = 9 -- inherited
 OverrideActionBarButton2["popupCrossAxisSize"] = 47 -- inherited
 OverrideActionBarButton2["openArrowOffset"] = 2 -- inherited
 OverrideActionBarButton2["closedArrowOffset"] = 4 -- inherited
@@ -291,37 +291,37 @@ OverrideActionBarButton2["arrowNormalTexture"] = "UI-HUD-ActionBar-Flyout" -- in
 OverrideActionBarButton2["arrowDownTexture"] = "UI-HUD-ActionBar-Flyout-Down" -- inherited
 OverrideActionBarButton2["arrowOverTexture"] = "UI-HUD-ActionBar-Flyout-Mouseover" -- inherited
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L111)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L115)
 --- child of OverrideActionBarButton3 (created in template ActionButtonTemplate)
 --- @type ActionButtonTemplate_Cooldown
 OverrideActionBarButton3Cooldown = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L23)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L22)
 --- child of OverrideActionBarButton3 (created in template ActionButtonTemplate)
 --- @type Texture
 OverrideActionBarButton3Icon = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L36)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L35)
 --- child of OverrideActionBarButton3 (created in template ActionButtonTemplate)
 --- @type Texture
 OverrideActionBarButton3Flash = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L43)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L47)
 --- child of OverrideActionBarButton3 (created in template ActionButtonTemplate)
 --- @type ActionButtonTemplate_Name
 OverrideActionBarButton3Name = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L49)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L53)
 --- child of OverrideActionBarButton3 (created in template ActionButtonTemplate)
 --- @type Texture
 OverrideActionBarButton3Border = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L146)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L150)
 --- child of OverrideActionBarButton3 (created in template ActionButtonTemplate)
 --- @type Texture
 OverrideActionBarButton3NormalTexture = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L528)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L527)
 --- Explicitly protected
 --- child of OverrideActionBar
 --- @class OverrideActionBarButton3 : CheckButton, OverrideActionBarButtonTemplate
@@ -329,7 +329,7 @@ OverrideActionBarButton3 = {}
 OverrideActionBarButton3["enableSpellFX"] = true -- inherited
 OverrideActionBarButton3["enableLOCCooldown"] = true -- inherited
 OverrideActionBarButton3["popupDirection"] = "UP" -- inherited
-OverrideActionBarButton3["popupOffset"] = -4 -- inherited
+OverrideActionBarButton3["popupOffset"] = 9 -- inherited
 OverrideActionBarButton3["popupCrossAxisSize"] = 47 -- inherited
 OverrideActionBarButton3["openArrowOffset"] = 2 -- inherited
 OverrideActionBarButton3["closedArrowOffset"] = 4 -- inherited
@@ -349,37 +349,37 @@ OverrideActionBarButton3["arrowNormalTexture"] = "UI-HUD-ActionBar-Flyout" -- in
 OverrideActionBarButton3["arrowDownTexture"] = "UI-HUD-ActionBar-Flyout-Down" -- inherited
 OverrideActionBarButton3["arrowOverTexture"] = "UI-HUD-ActionBar-Flyout-Mouseover" -- inherited
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L111)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L115)
 --- child of OverrideActionBarButton4 (created in template ActionButtonTemplate)
 --- @type ActionButtonTemplate_Cooldown
 OverrideActionBarButton4Cooldown = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L23)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L22)
 --- child of OverrideActionBarButton4 (created in template ActionButtonTemplate)
 --- @type Texture
 OverrideActionBarButton4Icon = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L36)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L35)
 --- child of OverrideActionBarButton4 (created in template ActionButtonTemplate)
 --- @type Texture
 OverrideActionBarButton4Flash = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L43)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L47)
 --- child of OverrideActionBarButton4 (created in template ActionButtonTemplate)
 --- @type ActionButtonTemplate_Name
 OverrideActionBarButton4Name = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L49)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L53)
 --- child of OverrideActionBarButton4 (created in template ActionButtonTemplate)
 --- @type Texture
 OverrideActionBarButton4Border = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L146)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L150)
 --- child of OverrideActionBarButton4 (created in template ActionButtonTemplate)
 --- @type Texture
 OverrideActionBarButton4NormalTexture = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L533)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L532)
 --- Explicitly protected
 --- child of OverrideActionBar
 --- @class OverrideActionBarButton4 : CheckButton, OverrideActionBarButtonTemplate
@@ -387,7 +387,7 @@ OverrideActionBarButton4 = {}
 OverrideActionBarButton4["enableSpellFX"] = true -- inherited
 OverrideActionBarButton4["enableLOCCooldown"] = true -- inherited
 OverrideActionBarButton4["popupDirection"] = "UP" -- inherited
-OverrideActionBarButton4["popupOffset"] = -4 -- inherited
+OverrideActionBarButton4["popupOffset"] = 9 -- inherited
 OverrideActionBarButton4["popupCrossAxisSize"] = 47 -- inherited
 OverrideActionBarButton4["openArrowOffset"] = 2 -- inherited
 OverrideActionBarButton4["closedArrowOffset"] = 4 -- inherited
@@ -407,37 +407,37 @@ OverrideActionBarButton4["arrowNormalTexture"] = "UI-HUD-ActionBar-Flyout" -- in
 OverrideActionBarButton4["arrowDownTexture"] = "UI-HUD-ActionBar-Flyout-Down" -- inherited
 OverrideActionBarButton4["arrowOverTexture"] = "UI-HUD-ActionBar-Flyout-Mouseover" -- inherited
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L111)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L115)
 --- child of OverrideActionBarButton5 (created in template ActionButtonTemplate)
 --- @type ActionButtonTemplate_Cooldown
 OverrideActionBarButton5Cooldown = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L23)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L22)
 --- child of OverrideActionBarButton5 (created in template ActionButtonTemplate)
 --- @type Texture
 OverrideActionBarButton5Icon = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L36)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L35)
 --- child of OverrideActionBarButton5 (created in template ActionButtonTemplate)
 --- @type Texture
 OverrideActionBarButton5Flash = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L43)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L47)
 --- child of OverrideActionBarButton5 (created in template ActionButtonTemplate)
 --- @type ActionButtonTemplate_Name
 OverrideActionBarButton5Name = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L49)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L53)
 --- child of OverrideActionBarButton5 (created in template ActionButtonTemplate)
 --- @type Texture
 OverrideActionBarButton5Border = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L146)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L150)
 --- child of OverrideActionBarButton5 (created in template ActionButtonTemplate)
 --- @type Texture
 OverrideActionBarButton5NormalTexture = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L538)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L537)
 --- Explicitly protected
 --- child of OverrideActionBar
 --- @class OverrideActionBarButton5 : CheckButton, OverrideActionBarButtonTemplate
@@ -445,7 +445,7 @@ OverrideActionBarButton5 = {}
 OverrideActionBarButton5["enableSpellFX"] = true -- inherited
 OverrideActionBarButton5["enableLOCCooldown"] = true -- inherited
 OverrideActionBarButton5["popupDirection"] = "UP" -- inherited
-OverrideActionBarButton5["popupOffset"] = -4 -- inherited
+OverrideActionBarButton5["popupOffset"] = 9 -- inherited
 OverrideActionBarButton5["popupCrossAxisSize"] = 47 -- inherited
 OverrideActionBarButton5["openArrowOffset"] = 2 -- inherited
 OverrideActionBarButton5["closedArrowOffset"] = 4 -- inherited
@@ -465,37 +465,37 @@ OverrideActionBarButton5["arrowNormalTexture"] = "UI-HUD-ActionBar-Flyout" -- in
 OverrideActionBarButton5["arrowDownTexture"] = "UI-HUD-ActionBar-Flyout-Down" -- inherited
 OverrideActionBarButton5["arrowOverTexture"] = "UI-HUD-ActionBar-Flyout-Mouseover" -- inherited
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L111)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L115)
 --- child of OverrideActionBarButton6 (created in template ActionButtonTemplate)
 --- @type ActionButtonTemplate_Cooldown
 OverrideActionBarButton6Cooldown = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L23)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L22)
 --- child of OverrideActionBarButton6 (created in template ActionButtonTemplate)
 --- @type Texture
 OverrideActionBarButton6Icon = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L36)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L35)
 --- child of OverrideActionBarButton6 (created in template ActionButtonTemplate)
 --- @type Texture
 OverrideActionBarButton6Flash = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L43)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L47)
 --- child of OverrideActionBarButton6 (created in template ActionButtonTemplate)
 --- @type ActionButtonTemplate_Name
 OverrideActionBarButton6Name = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L49)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L53)
 --- child of OverrideActionBarButton6 (created in template ActionButtonTemplate)
 --- @type Texture
 OverrideActionBarButton6Border = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L146)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L150)
 --- child of OverrideActionBarButton6 (created in template ActionButtonTemplate)
 --- @type Texture
 OverrideActionBarButton6NormalTexture = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L543)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L542)
 --- Explicitly protected
 --- child of OverrideActionBar
 --- @class OverrideActionBarButton6 : CheckButton, OverrideActionBarButtonTemplate
@@ -503,7 +503,7 @@ OverrideActionBarButton6 = {}
 OverrideActionBarButton6["enableSpellFX"] = true -- inherited
 OverrideActionBarButton6["enableLOCCooldown"] = true -- inherited
 OverrideActionBarButton6["popupDirection"] = "UP" -- inherited
-OverrideActionBarButton6["popupOffset"] = -4 -- inherited
+OverrideActionBarButton6["popupOffset"] = 9 -- inherited
 OverrideActionBarButton6["popupCrossAxisSize"] = 47 -- inherited
 OverrideActionBarButton6["openArrowOffset"] = 2 -- inherited
 OverrideActionBarButton6["closedArrowOffset"] = 4 -- inherited
@@ -523,66 +523,66 @@ OverrideActionBarButton6["arrowNormalTexture"] = "UI-HUD-ActionBar-Flyout" -- in
 OverrideActionBarButton6["arrowDownTexture"] = "UI-HUD-ActionBar-Flyout-Down" -- inherited
 OverrideActionBarButton6["arrowOverTexture"] = "UI-HUD-ActionBar-Flyout-Mouseover" -- inherited
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L30)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L29)
 --- child of OverrideActionBar
 --- @class OverrideActionBarEndCapL : Texture
 OverrideActionBarEndCapL = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L37)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L36)
 --- child of OverrideActionBar
 --- @class OverrideActionBarEndCapR : Texture
 OverrideActionBarEndCapR = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L46)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L45)
 --- child of OverrideActionBar
 --- @class OverrideActionBarDivider2 : Texture
 OverrideActionBarDivider2 = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L55)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L54)
 --- child of OverrideActionBar
 --- @class OverrideActionBarBG : Texture
 OverrideActionBarBG = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L65)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L64)
 --- child of OverrideActionBar
 --- @class OverrideActionBarMicroBGL : Texture
 OverrideActionBarMicroBGL = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L72)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L71)
 --- child of OverrideActionBar
 --- @class OverrideActionBarMicroBGMid : Texture
 OverrideActionBarMicroBGMid = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L79)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L78)
 --- child of OverrideActionBar
 --- @class OverrideActionBarMicroBGR : Texture
 OverrideActionBarMicroBGR = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L86)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L85)
 --- child of OverrideActionBar
 --- @class OverrideActionBarButtonBGR : Texture
 OverrideActionBarButtonBGR = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L93)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L92)
 --- child of OverrideActionBar
 --- @class OverrideActionBarButtonBGMid : Texture
 OverrideActionBarButtonBGMid = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L100)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L99)
 --- child of OverrideActionBar
 --- @class OverrideActionBarButtonBGL : Texture
 OverrideActionBarButtonBGL = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L109)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L108)
 --- child of OverrideActionBar
 --- @class OverrideActionBarBorder : Texture
 OverrideActionBarBorder = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L12)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L11)
 --- child of OverrideActionBar
 --- @class OverrideActionBar_slideOut : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L10)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_OverrideActionBar/OverrideActionBar.xml#L9)
 --- Implicitly protected
 --- @class OverrideActionBar : Frame, OverrideActionBarMixin
 --- @field pitchFrame OverrideActionBarPitchFrame

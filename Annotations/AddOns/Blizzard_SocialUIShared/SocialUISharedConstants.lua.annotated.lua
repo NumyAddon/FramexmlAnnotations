@@ -7,8 +7,7 @@ SocialUITabType = EnumUtil.MakeEnum( --- @type {["Friends"]: 1, ["FriendRequests
 	"RecentAllies"
 );
 
-SocialUISideWindowType = EnumUtil.MakeEnum( --- @type {["BattleNetBroadcastFrame"]: 1, ["BattleNetUnavailableNoticeFrame"]: 2, ["IgnoreListFrame"]: 3, ["RaidInfoFrame"]: 4} # See [SocialUISideWindowType](lua://SocialUISideWindowType)
-	"BattleNetBroadcastFrame",
+SocialUISideWindowType = EnumUtil.MakeEnum( --- @type {["BattleNetUnavailableNoticeFrame"]: 1, ["IgnoreListFrame"]: 2, ["RaidInfoFrame"]: 3} # See [SocialUISideWindowType](lua://SocialUISideWindowType)
 	"BattleNetUnavailableNoticeFrame",
 	"IgnoreListFrame",
 	"RaidInfoFrame"

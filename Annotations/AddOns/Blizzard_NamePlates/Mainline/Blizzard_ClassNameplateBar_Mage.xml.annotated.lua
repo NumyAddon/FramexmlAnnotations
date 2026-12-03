@@ -1,6 +1,6 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_NamePlates/Mainline/Blizzard_ClassNameplateBar_Mage.xml#L4)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_NamePlates/Mainline/Blizzard_ClassNameplateBar_Mage.xml#L3)
 --- @class ClassNameplateBarMageFrame : Frame, MageArcaneChargesFrameTemplate, ClassNameplateBar, ClassNameplateBarMage
 --- @field scale string # 0.7
 --- @field resourceBarMixin any # ClassNameplateBar
@@ -18,8 +18,7 @@ ClassNameplateBarMageFrame["powerType"] = Enum.PowerType.ArcaneCharges -- inheri
 ClassNameplateBarMageFrame["tooltip1"] = ARCANE_CHARGES -- inherited
 ClassNameplateBarMageFrame["tooltip2"] = ARCANE_CHARGES_TOOLTIP -- inherited
 ClassNameplateBarMageFrame["resourcePointTemplate"] = "ArcaneChargeTemplate" -- inherited
-ClassNameplateBarMageFrame["resourcePointSetupFunc"] = ArcaneChargeMixin.Setup -- inherited
-ClassNameplateBarMageFrame["resourcePointReleaseFunc"] = ArcaneChargeMixin.OnRelease -- inherited
+ClassNameplateBarMageFrame["resourcePointMixin"] = ArcaneChargeMixin -- inherited
 ClassNameplateBarMageFrame["class"] = "MAGE" -- inherited
 ClassNameplateBarMageFrame["spec"] = SPEC_MAGE_ARCANE -- inherited
 ClassNameplateBarMageFrame["maxUsablePoints"] = 5 -- inherited

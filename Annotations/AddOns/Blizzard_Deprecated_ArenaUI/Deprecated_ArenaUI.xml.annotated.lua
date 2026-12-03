@@ -1,15 +1,15 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L11)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L10)
 --- Template
 --- @class DeprecatedArenaBarSegmentTemplate : Frame
 --- @field fillTexture string # Interface\TargetingFrame\UI-StatusBar
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L31)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L30)
 --- child of ArenaCastingBarFrameTemplate
 --- @class ArenaCastingBarFrameTemplate_Text : FontString, GameFontHighlightSmall
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L16)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L15)
 --- Template
 --- @class ArenaCastingBarFrameTemplate : StatusBar, CastingBarFrameAnimsTemplate, CastingBarMixin
 --- @field BorderShield Texture
@@ -18,88 +18,88 @@
 --- @field Spark Texture
 --- @field Flash Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L115)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L114)
 --- child of ArenaEnemyPetFrameTemplate
 --- @class ArenaEnemyPetFrameTemplate_HealthBar : StatusBar, TextStatusBar
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L130)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L129)
 --- child of ArenaEnemyPetFrameTemplate
 --- @class ArenaEnemyPetFrameTemplate_ManaBar : StatusBar, TextStatusBar
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L67)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L66)
 --- Explicitly protected
 --- Template
 --- @class ArenaEnemyPetFrameTemplate : Button, SecureUnitButtonTemplate, ArenaEnemyPetFrameMixin
 --- @field topPadding number # -15
 --- @field leftPadding number # 10
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L258)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L257)
 --- child of ArenaEnemyPrepFrameTemplate
 --- @class ArenaEnemyPrepFrameTemplate_HealthBar : StatusBar, TextStatusBar
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L281)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L280)
 --- child of ArenaEnemyPrepFrameTemplate
 --- @class ArenaEnemyPrepFrameTemplate_ManaBar : StatusBar, TextStatusBar
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L302)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L301)
 --- child of ArenaEnemyPrepFrameTemplate
 --- @class ArenaEnemyPrepFrameTemplate_CastingBar : StatusBar, ArenaCastingBarFrameTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L152)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L151)
 --- Explicitly protected
 --- Template
 --- @class ArenaEnemyPrepFrameTemplate : Button, SecureUnitButtonTemplate, ArenaEnemyPrepFrameMixin
 --- @field CastingBar ArenaEnemyPrepFrameTemplate_CastingBar
 --- @field classPortrait Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L335)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L334)
 --- Explicitly protected
 --- child of ArenaEnemyMatchFrameTemplate
 --- @class ArenaEnemyMatchFrameTemplate_PetFrame : Button, ArenaEnemyPetFrameTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L347)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L346)
 --- child of ArenaEnemyMatchFrameTemplate_CC
 --- @class ArenaEnemyMatchFrameTemplate_CC_Cooldown : Cooldown, CooldownFrameTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L336)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L335)
 --- child of ArenaEnemyMatchFrameTemplate
 --- @class ArenaEnemyMatchFrameTemplate_CC : Frame
 --- @field Cooldown ArenaEnemyMatchFrameTemplate_CC_Cooldown
 --- @field Icon Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L313)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L312)
 --- Explicitly protected
 --- Template
 --- @class ArenaEnemyMatchFrameTemplate : Button, ArenaEnemyPrepFrameTemplate, PingableUnitFrameTemplate, ArenaEnemyMatchFrameMixin
 --- @field petFrame ArenaEnemyMatchFrameTemplate_PetFrame # Explicitly protected
 --- @field CC ArenaEnemyMatchFrameTemplate_CC
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L258)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L257)
 --- child of ArenaEnemyPrepFrame1 (created in template ArenaEnemyPrepFrameTemplate)
 --- @type ArenaEnemyPrepFrameTemplate_HealthBar
 ArenaEnemyPrepFrame1HealthBar = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L281)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L280)
 --- child of ArenaEnemyPrepFrame1 (created in template ArenaEnemyPrepFrameTemplate)
 --- @type ArenaEnemyPrepFrameTemplate_ManaBar
 ArenaEnemyPrepFrame1ManaBar = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L302)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L301)
 --- child of ArenaEnemyPrepFrame1 (created in template ArenaEnemyPrepFrameTemplate)
 --- @type ArenaEnemyPrepFrameTemplate_CastingBar
 ArenaEnemyPrepFrame1CastingBar = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L156)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L155)
 --- child of ArenaEnemyPrepFrame1 (created in template ArenaEnemyPrepFrameTemplate)
 --- @type Texture
 ArenaEnemyPrepFrame1ClassPortrait = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L162)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L161)
 --- child of ArenaEnemyPrepFrame1 (created in template ArenaEnemyPrepFrameTemplate)
 --- @type Texture
 ArenaEnemyPrepFrame1Background = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L374)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L373)
 --- Explicitly protected
 --- child of ArenaEnemyPrepFramesContainer
 --- @class ArenaEnemyPrepFrame1 : Button, ArenaEnemyPrepFrameTemplate
@@ -109,32 +109,32 @@ ArenaEnemyPrepFrame1["layoutIndex"] = 1
 ArenaEnemyPrepFrame1["CastingBar"] = ArenaEnemyPrepFrame1CastingBar -- inherited
 ArenaEnemyPrepFrame1["classPortrait"] = ArenaEnemyPrepFrame1ClassPortrait -- inherited
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L258)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L257)
 --- child of ArenaEnemyPrepFrame2 (created in template ArenaEnemyPrepFrameTemplate)
 --- @type ArenaEnemyPrepFrameTemplate_HealthBar
 ArenaEnemyPrepFrame2HealthBar = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L281)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L280)
 --- child of ArenaEnemyPrepFrame2 (created in template ArenaEnemyPrepFrameTemplate)
 --- @type ArenaEnemyPrepFrameTemplate_ManaBar
 ArenaEnemyPrepFrame2ManaBar = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L302)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L301)
 --- child of ArenaEnemyPrepFrame2 (created in template ArenaEnemyPrepFrameTemplate)
 --- @type ArenaEnemyPrepFrameTemplate_CastingBar
 ArenaEnemyPrepFrame2CastingBar = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L156)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L155)
 --- child of ArenaEnemyPrepFrame2 (created in template ArenaEnemyPrepFrameTemplate)
 --- @type Texture
 ArenaEnemyPrepFrame2ClassPortrait = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L162)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L161)
 --- child of ArenaEnemyPrepFrame2 (created in template ArenaEnemyPrepFrameTemplate)
 --- @type Texture
 ArenaEnemyPrepFrame2Background = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L379)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L378)
 --- Explicitly protected
 --- child of ArenaEnemyPrepFramesContainer
 --- @class ArenaEnemyPrepFrame2 : Button, ArenaEnemyPrepFrameTemplate
@@ -144,32 +144,32 @@ ArenaEnemyPrepFrame2["layoutIndex"] = 3
 ArenaEnemyPrepFrame2["CastingBar"] = ArenaEnemyPrepFrame2CastingBar -- inherited
 ArenaEnemyPrepFrame2["classPortrait"] = ArenaEnemyPrepFrame2ClassPortrait -- inherited
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L258)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L257)
 --- child of ArenaEnemyPrepFrame3 (created in template ArenaEnemyPrepFrameTemplate)
 --- @type ArenaEnemyPrepFrameTemplate_HealthBar
 ArenaEnemyPrepFrame3HealthBar = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L281)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L280)
 --- child of ArenaEnemyPrepFrame3 (created in template ArenaEnemyPrepFrameTemplate)
 --- @type ArenaEnemyPrepFrameTemplate_ManaBar
 ArenaEnemyPrepFrame3ManaBar = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L302)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L301)
 --- child of ArenaEnemyPrepFrame3 (created in template ArenaEnemyPrepFrameTemplate)
 --- @type ArenaEnemyPrepFrameTemplate_CastingBar
 ArenaEnemyPrepFrame3CastingBar = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L156)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L155)
 --- child of ArenaEnemyPrepFrame3 (created in template ArenaEnemyPrepFrameTemplate)
 --- @type Texture
 ArenaEnemyPrepFrame3ClassPortrait = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L162)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L161)
 --- child of ArenaEnemyPrepFrame3 (created in template ArenaEnemyPrepFrameTemplate)
 --- @type Texture
 ArenaEnemyPrepFrame3Background = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L384)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L383)
 --- Explicitly protected
 --- child of ArenaEnemyPrepFramesContainer
 --- @class ArenaEnemyPrepFrame3 : Button, ArenaEnemyPrepFrameTemplate
@@ -179,32 +179,32 @@ ArenaEnemyPrepFrame3["layoutIndex"] = 5
 ArenaEnemyPrepFrame3["CastingBar"] = ArenaEnemyPrepFrame3CastingBar -- inherited
 ArenaEnemyPrepFrame3["classPortrait"] = ArenaEnemyPrepFrame3ClassPortrait -- inherited
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L258)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L257)
 --- child of ArenaEnemyPrepFrame4 (created in template ArenaEnemyPrepFrameTemplate)
 --- @type ArenaEnemyPrepFrameTemplate_HealthBar
 ArenaEnemyPrepFrame4HealthBar = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L281)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L280)
 --- child of ArenaEnemyPrepFrame4 (created in template ArenaEnemyPrepFrameTemplate)
 --- @type ArenaEnemyPrepFrameTemplate_ManaBar
 ArenaEnemyPrepFrame4ManaBar = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L302)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L301)
 --- child of ArenaEnemyPrepFrame4 (created in template ArenaEnemyPrepFrameTemplate)
 --- @type ArenaEnemyPrepFrameTemplate_CastingBar
 ArenaEnemyPrepFrame4CastingBar = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L156)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L155)
 --- child of ArenaEnemyPrepFrame4 (created in template ArenaEnemyPrepFrameTemplate)
 --- @type Texture
 ArenaEnemyPrepFrame4ClassPortrait = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L162)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L161)
 --- child of ArenaEnemyPrepFrame4 (created in template ArenaEnemyPrepFrameTemplate)
 --- @type Texture
 ArenaEnemyPrepFrame4Background = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L389)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L388)
 --- Explicitly protected
 --- child of ArenaEnemyPrepFramesContainer
 --- @class ArenaEnemyPrepFrame4 : Button, ArenaEnemyPrepFrameTemplate
@@ -214,32 +214,32 @@ ArenaEnemyPrepFrame4["layoutIndex"] = 7
 ArenaEnemyPrepFrame4["CastingBar"] = ArenaEnemyPrepFrame4CastingBar -- inherited
 ArenaEnemyPrepFrame4["classPortrait"] = ArenaEnemyPrepFrame4ClassPortrait -- inherited
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L258)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L257)
 --- child of ArenaEnemyPrepFrame5 (created in template ArenaEnemyPrepFrameTemplate)
 --- @type ArenaEnemyPrepFrameTemplate_HealthBar
 ArenaEnemyPrepFrame5HealthBar = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L281)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L280)
 --- child of ArenaEnemyPrepFrame5 (created in template ArenaEnemyPrepFrameTemplate)
 --- @type ArenaEnemyPrepFrameTemplate_ManaBar
 ArenaEnemyPrepFrame5ManaBar = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L302)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L301)
 --- child of ArenaEnemyPrepFrame5 (created in template ArenaEnemyPrepFrameTemplate)
 --- @type ArenaEnemyPrepFrameTemplate_CastingBar
 ArenaEnemyPrepFrame5CastingBar = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L156)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L155)
 --- child of ArenaEnemyPrepFrame5 (created in template ArenaEnemyPrepFrameTemplate)
 --- @type Texture
 ArenaEnemyPrepFrame5ClassPortrait = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L162)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L161)
 --- child of ArenaEnemyPrepFrame5 (created in template ArenaEnemyPrepFrameTemplate)
 --- @type Texture
 ArenaEnemyPrepFrame5Background = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L394)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L393)
 --- Explicitly protected
 --- child of ArenaEnemyPrepFramesContainer
 --- @class ArenaEnemyPrepFrame5 : Button, ArenaEnemyPrepFrameTemplate
@@ -249,7 +249,7 @@ ArenaEnemyPrepFrame5["layoutIndex"] = 9
 ArenaEnemyPrepFrame5["CastingBar"] = ArenaEnemyPrepFrame5CastingBar -- inherited
 ArenaEnemyPrepFrame5["classPortrait"] = ArenaEnemyPrepFrame5ClassPortrait -- inherited
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L366)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L365)
 --- Implicitly protected
 --- child of ArenaEnemyFramesContainer
 --- @class ArenaEnemyPrepFramesContainer : Frame, VerticalLayoutFrame, ArenaEnemyPrepFramesContainerMixin
@@ -258,27 +258,27 @@ ArenaEnemyPrepFrame5["classPortrait"] = ArenaEnemyPrepFrame5ClassPortrait -- inh
 ArenaEnemyPrepFramesContainer = {}
 ArenaEnemyPrepFramesContainer["spacing"] = 10
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L115)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L114)
 --- child of ArenaEnemyMatchFrame1PetFrame (created in template ArenaEnemyPetFrameTemplate)
 --- @type ArenaEnemyPetFrameTemplate_HealthBar
 ArenaEnemyMatchFrame1PetFrameHealthBar = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L130)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L129)
 --- child of ArenaEnemyMatchFrame1PetFrame (created in template ArenaEnemyPetFrameTemplate)
 --- @type ArenaEnemyPetFrameTemplate_ManaBar
 ArenaEnemyMatchFrame1PetFrameManaBar = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L78)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L77)
 --- child of ArenaEnemyMatchFrame1PetFrame (created in template ArenaEnemyPetFrameTemplate)
 --- @type Texture
 ArenaEnemyMatchFrame1PetFrameFlash = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L84)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L83)
 --- child of ArenaEnemyMatchFrame1PetFrame (created in template ArenaEnemyPetFrameTemplate)
 --- @type Texture
 ArenaEnemyMatchFrame1PetFramePortrait = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L335)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L334)
 --- Explicitly protected
 --- child of ArenaEnemyMatchFrame1 (created in template ArenaEnemyMatchFrameTemplate)
 --- @type ArenaEnemyMatchFrameTemplate_PetFrame
@@ -286,32 +286,32 @@ ArenaEnemyMatchFrame1PetFrame = {}
 ArenaEnemyMatchFrame1PetFrame["topPadding"] = -15 -- inherited
 ArenaEnemyMatchFrame1PetFrame["leftPadding"] = 10 -- inherited
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L258)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L257)
 --- child of ArenaEnemyMatchFrame1 (created in template ArenaEnemyPrepFrameTemplate)
 --- @type ArenaEnemyPrepFrameTemplate_HealthBar
 ArenaEnemyMatchFrame1HealthBar = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L281)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L280)
 --- child of ArenaEnemyMatchFrame1 (created in template ArenaEnemyPrepFrameTemplate)
 --- @type ArenaEnemyPrepFrameTemplate_ManaBar
 ArenaEnemyMatchFrame1ManaBar = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L302)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L301)
 --- child of ArenaEnemyMatchFrame1 (created in template ArenaEnemyPrepFrameTemplate)
 --- @type ArenaEnemyPrepFrameTemplate_CastingBar
 ArenaEnemyMatchFrame1CastingBar = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L156)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L155)
 --- child of ArenaEnemyMatchFrame1 (created in template ArenaEnemyPrepFrameTemplate)
 --- @type Texture
 ArenaEnemyMatchFrame1ClassPortrait = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L162)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L161)
 --- child of ArenaEnemyMatchFrame1 (created in template ArenaEnemyPrepFrameTemplate)
 --- @type Texture
 ArenaEnemyMatchFrame1Background = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L416)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L415)
 --- Explicitly protected
 --- child of ArenaEnemyMatchFramesContainer
 --- @class ArenaEnemyMatchFrame1 : Button, ArenaEnemyMatchFrameTemplate
@@ -322,27 +322,27 @@ ArenaEnemyMatchFrame1["petFrame"] = ArenaEnemyMatchFrame1PetFrame -- inherited
 ArenaEnemyMatchFrame1["CastingBar"] = ArenaEnemyMatchFrame1CastingBar -- inherited
 ArenaEnemyMatchFrame1["classPortrait"] = ArenaEnemyMatchFrame1ClassPortrait -- inherited
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L115)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L114)
 --- child of ArenaEnemyMatchFrame2PetFrame (created in template ArenaEnemyPetFrameTemplate)
 --- @type ArenaEnemyPetFrameTemplate_HealthBar
 ArenaEnemyMatchFrame2PetFrameHealthBar = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L130)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L129)
 --- child of ArenaEnemyMatchFrame2PetFrame (created in template ArenaEnemyPetFrameTemplate)
 --- @type ArenaEnemyPetFrameTemplate_ManaBar
 ArenaEnemyMatchFrame2PetFrameManaBar = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L78)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L77)
 --- child of ArenaEnemyMatchFrame2PetFrame (created in template ArenaEnemyPetFrameTemplate)
 --- @type Texture
 ArenaEnemyMatchFrame2PetFrameFlash = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L84)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L83)
 --- child of ArenaEnemyMatchFrame2PetFrame (created in template ArenaEnemyPetFrameTemplate)
 --- @type Texture
 ArenaEnemyMatchFrame2PetFramePortrait = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L335)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L334)
 --- Explicitly protected
 --- child of ArenaEnemyMatchFrame2 (created in template ArenaEnemyMatchFrameTemplate)
 --- @type ArenaEnemyMatchFrameTemplate_PetFrame
@@ -350,32 +350,32 @@ ArenaEnemyMatchFrame2PetFrame = {}
 ArenaEnemyMatchFrame2PetFrame["topPadding"] = -15 -- inherited
 ArenaEnemyMatchFrame2PetFrame["leftPadding"] = 10 -- inherited
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L258)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L257)
 --- child of ArenaEnemyMatchFrame2 (created in template ArenaEnemyPrepFrameTemplate)
 --- @type ArenaEnemyPrepFrameTemplate_HealthBar
 ArenaEnemyMatchFrame2HealthBar = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L281)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L280)
 --- child of ArenaEnemyMatchFrame2 (created in template ArenaEnemyPrepFrameTemplate)
 --- @type ArenaEnemyPrepFrameTemplate_ManaBar
 ArenaEnemyMatchFrame2ManaBar = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L302)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L301)
 --- child of ArenaEnemyMatchFrame2 (created in template ArenaEnemyPrepFrameTemplate)
 --- @type ArenaEnemyPrepFrameTemplate_CastingBar
 ArenaEnemyMatchFrame2CastingBar = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L156)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L155)
 --- child of ArenaEnemyMatchFrame2 (created in template ArenaEnemyPrepFrameTemplate)
 --- @type Texture
 ArenaEnemyMatchFrame2ClassPortrait = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L162)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L161)
 --- child of ArenaEnemyMatchFrame2 (created in template ArenaEnemyPrepFrameTemplate)
 --- @type Texture
 ArenaEnemyMatchFrame2Background = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L421)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L420)
 --- Explicitly protected
 --- child of ArenaEnemyMatchFramesContainer
 --- @class ArenaEnemyMatchFrame2 : Button, ArenaEnemyMatchFrameTemplate
@@ -386,27 +386,27 @@ ArenaEnemyMatchFrame2["petFrame"] = ArenaEnemyMatchFrame2PetFrame -- inherited
 ArenaEnemyMatchFrame2["CastingBar"] = ArenaEnemyMatchFrame2CastingBar -- inherited
 ArenaEnemyMatchFrame2["classPortrait"] = ArenaEnemyMatchFrame2ClassPortrait -- inherited
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L115)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L114)
 --- child of ArenaEnemyMatchFrame3PetFrame (created in template ArenaEnemyPetFrameTemplate)
 --- @type ArenaEnemyPetFrameTemplate_HealthBar
 ArenaEnemyMatchFrame3PetFrameHealthBar = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L130)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L129)
 --- child of ArenaEnemyMatchFrame3PetFrame (created in template ArenaEnemyPetFrameTemplate)
 --- @type ArenaEnemyPetFrameTemplate_ManaBar
 ArenaEnemyMatchFrame3PetFrameManaBar = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L78)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L77)
 --- child of ArenaEnemyMatchFrame3PetFrame (created in template ArenaEnemyPetFrameTemplate)
 --- @type Texture
 ArenaEnemyMatchFrame3PetFrameFlash = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L84)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L83)
 --- child of ArenaEnemyMatchFrame3PetFrame (created in template ArenaEnemyPetFrameTemplate)
 --- @type Texture
 ArenaEnemyMatchFrame3PetFramePortrait = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L335)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L334)
 --- Explicitly protected
 --- child of ArenaEnemyMatchFrame3 (created in template ArenaEnemyMatchFrameTemplate)
 --- @type ArenaEnemyMatchFrameTemplate_PetFrame
@@ -414,32 +414,32 @@ ArenaEnemyMatchFrame3PetFrame = {}
 ArenaEnemyMatchFrame3PetFrame["topPadding"] = -15 -- inherited
 ArenaEnemyMatchFrame3PetFrame["leftPadding"] = 10 -- inherited
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L258)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L257)
 --- child of ArenaEnemyMatchFrame3 (created in template ArenaEnemyPrepFrameTemplate)
 --- @type ArenaEnemyPrepFrameTemplate_HealthBar
 ArenaEnemyMatchFrame3HealthBar = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L281)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L280)
 --- child of ArenaEnemyMatchFrame3 (created in template ArenaEnemyPrepFrameTemplate)
 --- @type ArenaEnemyPrepFrameTemplate_ManaBar
 ArenaEnemyMatchFrame3ManaBar = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L302)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L301)
 --- child of ArenaEnemyMatchFrame3 (created in template ArenaEnemyPrepFrameTemplate)
 --- @type ArenaEnemyPrepFrameTemplate_CastingBar
 ArenaEnemyMatchFrame3CastingBar = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L156)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L155)
 --- child of ArenaEnemyMatchFrame3 (created in template ArenaEnemyPrepFrameTemplate)
 --- @type Texture
 ArenaEnemyMatchFrame3ClassPortrait = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L162)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L161)
 --- child of ArenaEnemyMatchFrame3 (created in template ArenaEnemyPrepFrameTemplate)
 --- @type Texture
 ArenaEnemyMatchFrame3Background = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L426)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L425)
 --- Explicitly protected
 --- child of ArenaEnemyMatchFramesContainer
 --- @class ArenaEnemyMatchFrame3 : Button, ArenaEnemyMatchFrameTemplate
@@ -450,27 +450,27 @@ ArenaEnemyMatchFrame3["petFrame"] = ArenaEnemyMatchFrame3PetFrame -- inherited
 ArenaEnemyMatchFrame3["CastingBar"] = ArenaEnemyMatchFrame3CastingBar -- inherited
 ArenaEnemyMatchFrame3["classPortrait"] = ArenaEnemyMatchFrame3ClassPortrait -- inherited
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L115)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L114)
 --- child of ArenaEnemyMatchFrame4PetFrame (created in template ArenaEnemyPetFrameTemplate)
 --- @type ArenaEnemyPetFrameTemplate_HealthBar
 ArenaEnemyMatchFrame4PetFrameHealthBar = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L130)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L129)
 --- child of ArenaEnemyMatchFrame4PetFrame (created in template ArenaEnemyPetFrameTemplate)
 --- @type ArenaEnemyPetFrameTemplate_ManaBar
 ArenaEnemyMatchFrame4PetFrameManaBar = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L78)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L77)
 --- child of ArenaEnemyMatchFrame4PetFrame (created in template ArenaEnemyPetFrameTemplate)
 --- @type Texture
 ArenaEnemyMatchFrame4PetFrameFlash = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L84)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L83)
 --- child of ArenaEnemyMatchFrame4PetFrame (created in template ArenaEnemyPetFrameTemplate)
 --- @type Texture
 ArenaEnemyMatchFrame4PetFramePortrait = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L335)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L334)
 --- Explicitly protected
 --- child of ArenaEnemyMatchFrame4 (created in template ArenaEnemyMatchFrameTemplate)
 --- @type ArenaEnemyMatchFrameTemplate_PetFrame
@@ -478,32 +478,32 @@ ArenaEnemyMatchFrame4PetFrame = {}
 ArenaEnemyMatchFrame4PetFrame["topPadding"] = -15 -- inherited
 ArenaEnemyMatchFrame4PetFrame["leftPadding"] = 10 -- inherited
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L258)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L257)
 --- child of ArenaEnemyMatchFrame4 (created in template ArenaEnemyPrepFrameTemplate)
 --- @type ArenaEnemyPrepFrameTemplate_HealthBar
 ArenaEnemyMatchFrame4HealthBar = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L281)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L280)
 --- child of ArenaEnemyMatchFrame4 (created in template ArenaEnemyPrepFrameTemplate)
 --- @type ArenaEnemyPrepFrameTemplate_ManaBar
 ArenaEnemyMatchFrame4ManaBar = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L302)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L301)
 --- child of ArenaEnemyMatchFrame4 (created in template ArenaEnemyPrepFrameTemplate)
 --- @type ArenaEnemyPrepFrameTemplate_CastingBar
 ArenaEnemyMatchFrame4CastingBar = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L156)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L155)
 --- child of ArenaEnemyMatchFrame4 (created in template ArenaEnemyPrepFrameTemplate)
 --- @type Texture
 ArenaEnemyMatchFrame4ClassPortrait = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L162)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L161)
 --- child of ArenaEnemyMatchFrame4 (created in template ArenaEnemyPrepFrameTemplate)
 --- @type Texture
 ArenaEnemyMatchFrame4Background = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L431)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L430)
 --- Explicitly protected
 --- child of ArenaEnemyMatchFramesContainer
 --- @class ArenaEnemyMatchFrame4 : Button, ArenaEnemyMatchFrameTemplate
@@ -514,27 +514,27 @@ ArenaEnemyMatchFrame4["petFrame"] = ArenaEnemyMatchFrame4PetFrame -- inherited
 ArenaEnemyMatchFrame4["CastingBar"] = ArenaEnemyMatchFrame4CastingBar -- inherited
 ArenaEnemyMatchFrame4["classPortrait"] = ArenaEnemyMatchFrame4ClassPortrait -- inherited
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L115)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L114)
 --- child of ArenaEnemyMatchFrame5PetFrame (created in template ArenaEnemyPetFrameTemplate)
 --- @type ArenaEnemyPetFrameTemplate_HealthBar
 ArenaEnemyMatchFrame5PetFrameHealthBar = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L130)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L129)
 --- child of ArenaEnemyMatchFrame5PetFrame (created in template ArenaEnemyPetFrameTemplate)
 --- @type ArenaEnemyPetFrameTemplate_ManaBar
 ArenaEnemyMatchFrame5PetFrameManaBar = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L78)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L77)
 --- child of ArenaEnemyMatchFrame5PetFrame (created in template ArenaEnemyPetFrameTemplate)
 --- @type Texture
 ArenaEnemyMatchFrame5PetFrameFlash = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L84)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L83)
 --- child of ArenaEnemyMatchFrame5PetFrame (created in template ArenaEnemyPetFrameTemplate)
 --- @type Texture
 ArenaEnemyMatchFrame5PetFramePortrait = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L335)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L334)
 --- Explicitly protected
 --- child of ArenaEnemyMatchFrame5 (created in template ArenaEnemyMatchFrameTemplate)
 --- @type ArenaEnemyMatchFrameTemplate_PetFrame
@@ -542,32 +542,32 @@ ArenaEnemyMatchFrame5PetFrame = {}
 ArenaEnemyMatchFrame5PetFrame["topPadding"] = -15 -- inherited
 ArenaEnemyMatchFrame5PetFrame["leftPadding"] = 10 -- inherited
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L258)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L257)
 --- child of ArenaEnemyMatchFrame5 (created in template ArenaEnemyPrepFrameTemplate)
 --- @type ArenaEnemyPrepFrameTemplate_HealthBar
 ArenaEnemyMatchFrame5HealthBar = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L281)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L280)
 --- child of ArenaEnemyMatchFrame5 (created in template ArenaEnemyPrepFrameTemplate)
 --- @type ArenaEnemyPrepFrameTemplate_ManaBar
 ArenaEnemyMatchFrame5ManaBar = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L302)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L301)
 --- child of ArenaEnemyMatchFrame5 (created in template ArenaEnemyPrepFrameTemplate)
 --- @type ArenaEnemyPrepFrameTemplate_CastingBar
 ArenaEnemyMatchFrame5CastingBar = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L156)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L155)
 --- child of ArenaEnemyMatchFrame5 (created in template ArenaEnemyPrepFrameTemplate)
 --- @type Texture
 ArenaEnemyMatchFrame5ClassPortrait = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L162)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L161)
 --- child of ArenaEnemyMatchFrame5 (created in template ArenaEnemyPrepFrameTemplate)
 --- @type Texture
 ArenaEnemyMatchFrame5Background = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L436)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L435)
 --- Explicitly protected
 --- child of ArenaEnemyMatchFramesContainer
 --- @class ArenaEnemyMatchFrame5 : Button, ArenaEnemyMatchFrameTemplate
@@ -578,7 +578,7 @@ ArenaEnemyMatchFrame5["petFrame"] = ArenaEnemyMatchFrame5PetFrame -- inherited
 ArenaEnemyMatchFrame5["CastingBar"] = ArenaEnemyMatchFrame5CastingBar -- inherited
 ArenaEnemyMatchFrame5["classPortrait"] = ArenaEnemyMatchFrame5ClassPortrait -- inherited
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L408)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L407)
 --- Implicitly protected
 --- child of ArenaEnemyFramesContainer
 --- @class ArenaEnemyMatchFramesContainer : Frame, VerticalLayoutFrame, ArenaEnemyMatchFramesContainerMixin
@@ -587,7 +587,7 @@ ArenaEnemyMatchFrame5["classPortrait"] = ArenaEnemyMatchFrame5ClassPortrait -- i
 ArenaEnemyMatchFramesContainer = {}
 ArenaEnemyMatchFramesContainer["spacing"] = 10
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L360)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Deprecated_ArenaUI/Deprecated_ArenaUI.xml#L359)
 --- Implicitly protected
 --- @class ArenaEnemyFramesContainer : Frame, ResizeLayoutFrame, RightManagedFrameTemplate, ArenaEnemyFramesContainerMixin
 --- @field layoutIndex number # 12

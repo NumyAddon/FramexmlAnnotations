@@ -1,18 +1,18 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/SpellActivationOverlay.xml#L5)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/SpellActivationOverlay.xml#L7)
 --- child of SpellActivationOverlayTemplate
 --- @class SpellActivationOverlayTemplate_animIn : AnimationGroup, SpellActivationOverlayFadeInAnimMixin
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/SpellActivationOverlay.xml#L12)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/SpellActivationOverlay.xml#L14)
 --- child of SpellActivationOverlayTemplate
 --- @class SpellActivationOverlayTemplate_animOut : AnimationGroup, SpellActivationOverlayFadeOutAnimMixin
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/SpellActivationOverlay.xml#L18)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/SpellActivationOverlay.xml#L20)
 --- child of SpellActivationOverlayTemplate
 --- @class SpellActivationOverlayTemplate_pulse : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/SpellActivationOverlay.xml#L3)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/SpellActivationOverlay.xml#L2)
 --- Template
 --- @class SpellActivationOverlayTemplate : Frame, SpellActivationOverlayTextureMixin
 --- @field texture Texture
@@ -20,7 +20,7 @@
 --- @field animOut SpellActivationOverlayTemplate_animOut
 --- @field pulse SpellActivationOverlayTemplate_pulse
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/SpellActivationOverlay.xml#L32)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/SpellActivationOverlay.xml#L34)
 --- @class SpellActivationOverlayFrame : Frame, SpellActivationOverlayMixin
 SpellActivationOverlayFrame = {}
 

@@ -1,6 +1,6 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuraContainer/Blizzard_AuraButton.xml#L5)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuraContainer/Blizzard_AuraButton.xml#L4)
 --- Intrinsic
 --- @class AuraButton : Button, AuraButtonInboundMixin
 --- @field tooltipAnchorPoint string # ANCHOR_BOTTOMLEFT

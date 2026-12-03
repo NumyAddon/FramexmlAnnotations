@@ -1,22 +1,22 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_EncounterTimeline/EncounterTimelineTimerEvent.xml#L31)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_EncounterTimeline/EncounterTimelineTimerEvent.xml#L30)
 --- child of EncounterTimelineTimerEventTemplate
 --- @class EncounterTimelineTimerEventTemplate_IndicatorContainer : Frame, EncounterTimelineIndicatorIconGridTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_EncounterTimeline/EncounterTimelineTimerEvent.xml#L35)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_EncounterTimeline/EncounterTimelineTimerEvent.xml#L34)
 --- child of EncounterTimelineTimerEventTemplate
 --- @class EncounterTimelineTimerEventTemplate_IconContainer : Frame, EncounterTimelineEventIconTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_EncounterTimeline/EncounterTimelineTimerEvent.xml#L54)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_EncounterTimeline/EncounterTimelineTimerEvent.xml#L53)
 --- child of EncounterTimelineTimerEventTemplate_Bar
 --- @class EncounterTimelineTimerEventTemplate_Bar_Duration : FontString, NumberFontNormal
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_EncounterTimeline/EncounterTimelineTimerEvent.xml#L57)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_EncounterTimeline/EncounterTimelineTimerEvent.xml#L56)
 --- child of EncounterTimelineTimerEventTemplate_Bar
 --- @class EncounterTimelineTimerEventTemplate_Bar_Name : FontString, NumberFontNormal
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_EncounterTimeline/EncounterTimelineTimerEvent.xml#L39)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_EncounterTimeline/EncounterTimelineTimerEvent.xml#L38)
 --- child of EncounterTimelineTimerEventTemplate
 --- @class EncounterTimelineTimerEventTemplate_Bar : StatusBar
 --- @field BarBG Texture
@@ -24,7 +24,7 @@
 --- @field Duration EncounterTimelineTimerEventTemplate_Bar_Duration
 --- @field Name EncounterTimelineTimerEventTemplate_Bar_Name
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_EncounterTimeline/EncounterTimelineTimerEvent.xml#L4)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_EncounterTimeline/EncounterTimelineTimerEvent.xml#L3)
 --- Template
 --- @class EncounterTimelineTimerEventTemplate : Frame, EncounterTimelineEventFrameTemplate, EncounterTimelineTimerEventMixin
 --- @field cancelAnimationDuration number # 0.35

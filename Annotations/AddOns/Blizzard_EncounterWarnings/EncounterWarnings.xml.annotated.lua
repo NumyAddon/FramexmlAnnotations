@@ -1,15 +1,15 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_EncounterWarnings/EncounterWarnings.xml#L10)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_EncounterWarnings/EncounterWarnings.xml#L9)
 --- child of EncounterWarningsSystemFrameTemplate
 --- @class EncounterWarningsSystemFrameTemplate_View : Frame, EncounterWarningsViewTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_EncounterWarnings/EncounterWarnings.xml#L4)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_EncounterWarnings/EncounterWarnings.xml#L3)
 --- Template
 --- @class EncounterWarningsSystemFrameTemplate : Frame, EditModeEncounterEventsSystemTemplate, EncounterWarningsSystemFrameMixin
 --- @field View EncounterWarningsSystemFrameTemplate_View
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_EncounterWarnings/EncounterWarnings.xml#L24)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_EncounterWarnings/EncounterWarnings.xml#L23)
 --- @class CriticalEncounterWarnings : Frame, EncounterWarningsSystemFrameTemplate
 --- @field systemIndex any # Enum.EditModeEncounterEventsSystemIndices.CriticalWarnings
 --- @field systemNameString any # HUD_EDIT_MODE_SYSTEM_ENCOUNTER_CRITICAL_WARNINGS
@@ -19,7 +19,7 @@ CriticalEncounterWarnings["systemNameString"] = HUD_EDIT_MODE_SYSTEM_ENCOUNTER_C
 CriticalEncounterWarnings["system"] = Enum.EditModeSystem.EncounterEvents -- inherited
 CriticalEncounterWarnings["defaultHideSelection"] = true -- inherited
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_EncounterWarnings/EncounterWarnings.xml#L32)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_EncounterWarnings/EncounterWarnings.xml#L31)
 --- @class MediumEncounterWarnings : Frame, EncounterWarningsSystemFrameTemplate
 --- @field systemIndex any # Enum.EditModeEncounterEventsSystemIndices.MediumWarnings
 --- @field systemNameString any # HUD_EDIT_MODE_SYSTEM_ENCOUNTER_MEDIUM_WARNINGS
@@ -29,7 +29,7 @@ MediumEncounterWarnings["systemNameString"] = HUD_EDIT_MODE_SYSTEM_ENCOUNTER_MED
 MediumEncounterWarnings["system"] = Enum.EditModeSystem.EncounterEvents -- inherited
 MediumEncounterWarnings["defaultHideSelection"] = true -- inherited
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_EncounterWarnings/EncounterWarnings.xml#L40)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_EncounterWarnings/EncounterWarnings.xml#L39)
 --- @class MinorEncounterWarnings : Frame, EncounterWarningsSystemFrameTemplate
 --- @field systemIndex any # Enum.EditModeEncounterEventsSystemIndices.NormalWarnings
 --- @field systemNameString any # HUD_EDIT_MODE_SYSTEM_ENCOUNTER_NORMAL_WARNINGS

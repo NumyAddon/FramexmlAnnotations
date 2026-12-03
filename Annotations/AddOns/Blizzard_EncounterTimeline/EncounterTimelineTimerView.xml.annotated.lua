@@ -1,20 +1,20 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_EncounterTimeline/EncounterTimelineTimerView.xml#L28)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_EncounterTimeline/EncounterTimelineTimerView.xml#L27)
 --- child of EncounterTimelineTimerViewTemplate_TrackDivider
 --- @class EncounterTimelineTimerViewTemplate_TrackDivider_ShowAnimation : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_EncounterTimeline/EncounterTimelineTimerView.xml#L31)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_EncounterTimeline/EncounterTimelineTimerView.xml#L30)
 --- child of EncounterTimelineTimerViewTemplate_TrackDivider
 --- @class EncounterTimelineTimerViewTemplate_TrackDivider_HideAnimation : AnimationGroup, TargetsHiddenOnFinishedAnimGroupTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_EncounterTimeline/EncounterTimelineTimerView.xml#L24)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_EncounterTimeline/EncounterTimelineTimerView.xml#L23)
 --- child of EncounterTimelineTimerViewTemplate
 --- @class EncounterTimelineTimerViewTemplate_TrackDivider : Line, EncounterTimelineTimerViewTrackDividerMixin
 --- @field ShowAnimation EncounterTimelineTimerViewTemplate_TrackDivider_ShowAnimation
 --- @field HideAnimation EncounterTimelineTimerViewTemplate_TrackDivider_HideAnimation
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_EncounterTimeline/EncounterTimelineTimerView.xml#L3)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_EncounterTimeline/EncounterTimelineTimerView.xml#L2)
 --- Template
 --- @class EncounterTimelineTimerViewTemplate : Frame, EncounterTimelineTimerViewMixin
 --- @field timerTemplate string # EncounterTimelineTimerEventTemplate

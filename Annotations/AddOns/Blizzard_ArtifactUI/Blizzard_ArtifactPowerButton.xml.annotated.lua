@@ -1,55 +1,55 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArtifactUI/Blizzard_ArtifactPowerButton.xml#L58)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArtifactUI/Blizzard_ArtifactPowerButton.xml#L57)
 --- child of ArtifactPowerButtonTemplate
 --- @class ArtifactPowerButtonTemplate_Rank : FontString, GameFontNormal
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArtifactUI/Blizzard_ArtifactPowerButton.xml#L273)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArtifactUI/Blizzard_ArtifactPowerButton.xml#L272)
 --- child of ArtifactPowerButtonTemplate
 --- @class ArtifactPowerButtonTemplate_FirstPointWaitingAnimation : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArtifactUI/Blizzard_ArtifactPowerButton.xml#L284)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArtifactUI/Blizzard_ArtifactPowerButton.xml#L283)
 --- child of ArtifactPowerButtonTemplate
 --- @class ArtifactPowerButtonTemplate_PointSpentAnim : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArtifactUI/Blizzard_ArtifactPowerButton.xml#L303)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArtifactUI/Blizzard_ArtifactPowerButton.xml#L302)
 --- child of ArtifactPowerButtonTemplate
 --- @class ArtifactPowerButtonTemplate_FinalPointSpentAnim : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArtifactUI/Blizzard_ArtifactPowerButton.xml#L338)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArtifactUI/Blizzard_ArtifactPowerButton.xml#L337)
 --- child of ArtifactPowerButtonTemplate
 --- @class ArtifactPowerButtonTemplate_GoldPointSpentAnim : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArtifactUI/Blizzard_ArtifactPowerButton.xml#L377)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArtifactUI/Blizzard_ArtifactPowerButton.xml#L376)
 --- child of ArtifactPowerButtonTemplate
 --- @class ArtifactPowerButtonTemplate_PowerUnlockedAnim : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArtifactUI/Blizzard_ArtifactPowerButton.xml#L386)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArtifactUI/Blizzard_ArtifactPowerButton.xml#L385)
 --- child of ArtifactPowerButtonTemplate
 --- @class ArtifactPowerButtonTemplate_FinalPowerShownAnim : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArtifactUI/Blizzard_ArtifactPowerButton.xml#L417)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArtifactUI/Blizzard_ArtifactPowerButton.xml#L416)
 --- child of ArtifactPowerButtonTemplate
 --- @class ArtifactPowerButtonTemplate_FinalPowerUnlockedAnim : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArtifactUI/Blizzard_ArtifactPowerButton.xml#L452)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArtifactUI/Blizzard_ArtifactPowerButton.xml#L451)
 --- child of ArtifactPowerButtonTemplate
 --- @class ArtifactPowerButtonTemplate_GoldPowerUnlockedAnim : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArtifactUI/Blizzard_ArtifactPowerButton.xml#L461)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArtifactUI/Blizzard_ArtifactPowerButton.xml#L460)
 --- child of ArtifactPowerButtonTemplate
 --- @class ArtifactPowerButtonTemplate_RelicAppliedAnim : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArtifactUI/Blizzard_ArtifactPowerButton.xml#L468)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArtifactUI/Blizzard_ArtifactPowerButton.xml#L467)
 --- child of ArtifactPowerButtonTemplate
 --- @class ArtifactPowerButtonTemplate_RevealAnim : AnimationGroup
 --- @field Start Alpha
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArtifactUI/Blizzard_ArtifactPowerButton.xml#L494)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArtifactUI/Blizzard_ArtifactPowerButton.xml#L493)
 --- child of ArtifactPowerButtonTemplate
 --- @class ArtifactPowerButtonTemplate_Tier2FinalPowerSparks : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArtifactUI/Blizzard_ArtifactPowerButton.xml#L5)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArtifactUI/Blizzard_ArtifactPowerButton.xml#L4)
 --- Template
 --- @class ArtifactPowerButtonTemplate : Button, ArtifactPowerButtonMixin
 --- @field Icon Texture

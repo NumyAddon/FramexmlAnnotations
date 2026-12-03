@@ -1,26 +1,26 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIWidgets/Blizzard_UIWidgetTemplateTugOfWar.xml#L63)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIWidgets/Blizzard_UIWidgetTemplateTugOfWar.xml#L62)
 --- child of UIWidgetTemplateTugOfWar
 --- @class UIWidgetTemplateTugOfWar_LeftIcon : Frame, UIWidgetBaseIconTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIWidgets/Blizzard_UIWidgetTemplateTugOfWar.xml#L68)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIWidgets/Blizzard_UIWidgetTemplateTugOfWar.xml#L67)
 --- child of UIWidgetTemplateTugOfWar
 --- @class UIWidgetTemplateTugOfWar_RightIcon : Frame, UIWidgetBaseIconTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIWidgets/Blizzard_UIWidgetTemplateTugOfWar.xml#L75)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIWidgets/Blizzard_UIWidgetTemplateTugOfWar.xml#L74)
 --- child of UIWidgetTemplateTugOfWar
 --- @class UIWidgetTemplateTugOfWar_LeftArrowAnim : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIWidgets/Blizzard_UIWidgetTemplateTugOfWar.xml#L79)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIWidgets/Blizzard_UIWidgetTemplateTugOfWar.xml#L78)
 --- child of UIWidgetTemplateTugOfWar
 --- @class UIWidgetTemplateTugOfWar_RightArrowAnim : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIWidgets/Blizzard_UIWidgetTemplateTugOfWar.xml#L83)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIWidgets/Blizzard_UIWidgetTemplateTugOfWar.xml#L82)
 --- child of UIWidgetTemplateTugOfWar
 --- @class UIWidgetTemplateTugOfWar_NeutralFillGlowPulseAnim : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIWidgets/Blizzard_UIWidgetTemplateTugOfWar.xml#L3)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIWidgets/Blizzard_UIWidgetTemplateTugOfWar.xml#L2)
 --- Template
 --- @class UIWidgetTemplateTugOfWar : Frame, UIWidgetBaseTemplate, UIWidgetTemplateTugOfWarMixin
 --- @field LeftIcon UIWidgetTemplateTugOfWar_LeftIcon

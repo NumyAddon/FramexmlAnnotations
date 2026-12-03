@@ -1,37 +1,37 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UnitFrame/Shared/CompactPartyFrame.xml#L4)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UnitFrame/Shared/CompactPartyFrame.xml#L3)
 --- Explicitly protected
 --- Template
 --- Adds itself to the parent inside the array `petUnitFrames`
 --- @class CompactPartyPetUnitFrameTemplate : Button, CompactUnitFrameTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UnitFrame/Shared/CompactPartyFrame.xml#L15)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UnitFrame/Shared/CompactPartyFrame.xml#L14)
 --- Explicitly protected
 --- child of CompactPartyFrameTemplate
 --- @class CompactPartyFrameTemplate_Pet1 : Button, CompactPartyPetUnitFrameTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UnitFrame/Shared/CompactPartyFrame.xml#L20)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UnitFrame/Shared/CompactPartyFrame.xml#L19)
 --- Explicitly protected
 --- child of CompactPartyFrameTemplate
 --- @class CompactPartyFrameTemplate_Pet2 : Button, CompactPartyPetUnitFrameTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UnitFrame/Shared/CompactPartyFrame.xml#L25)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UnitFrame/Shared/CompactPartyFrame.xml#L24)
 --- Explicitly protected
 --- child of CompactPartyFrameTemplate
 --- @class CompactPartyFrameTemplate_Pet3 : Button, CompactPartyPetUnitFrameTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UnitFrame/Shared/CompactPartyFrame.xml#L30)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UnitFrame/Shared/CompactPartyFrame.xml#L29)
 --- Explicitly protected
 --- child of CompactPartyFrameTemplate
 --- @class CompactPartyFrameTemplate_Pet4 : Button, CompactPartyPetUnitFrameTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UnitFrame/Shared/CompactPartyFrame.xml#L35)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UnitFrame/Shared/CompactPartyFrame.xml#L34)
 --- Explicitly protected
 --- child of CompactPartyFrameTemplate
 --- @class CompactPartyFrameTemplate_Pet5 : Button, CompactPartyPetUnitFrameTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UnitFrame/Shared/CompactPartyFrame.xml#L6)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UnitFrame/Shared/CompactPartyFrame.xml#L5)
 --- Implicitly protected
 --- Template
 --- @class CompactPartyFrameTemplate : Frame, CompactRaidGroupTemplate, CompactPartyFrameMixin

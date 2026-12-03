@@ -1,34 +1,34 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_PlayerSpells/SpellBook/Blizzard_SpellBookItem.xml#L14)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_PlayerSpells/SpellBook/Blizzard_SpellBookItem.xml#L13)
 --- child of SpellBookItemAutoCastTemplate_Shine
 --- @class SpellBookItemAutoCastTemplate_Shine_Anim : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_PlayerSpells/SpellBook/Blizzard_SpellBookItem.xml#L8)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_PlayerSpells/SpellBook/Blizzard_SpellBookItem.xml#L7)
 --- child of SpellBookItemAutoCastTemplate
 --- @class SpellBookItemAutoCastTemplate_Shine : Texture
 --- @field Anim SpellBookItemAutoCastTemplate_Shine_Anim
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_PlayerSpells/SpellBook/Blizzard_SpellBookItem.xml#L5)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_PlayerSpells/SpellBook/Blizzard_SpellBookItem.xml#L4)
 --- Template
 --- @class SpellBookItemAutoCastTemplate : Frame, AutoCastOverlayMixin
 --- @field Shine SpellBookItemAutoCastTemplate_Shine
 --- @field Mask MaskTexture
 --- @field Corners Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_PlayerSpells/SpellBook/Blizzard_SpellBookItem.xml#L74)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_PlayerSpells/SpellBook/Blizzard_SpellBookItem.xml#L73)
 --- child of SpellBookItemTemplate_TextContainer
 --- @class SpellBookItemTemplate_TextContainer_Name : FontString, SystemFont_Large
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_PlayerSpells/SpellBook/Blizzard_SpellBookItem.xml#L81)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_PlayerSpells/SpellBook/Blizzard_SpellBookItem.xml#L80)
 --- child of SpellBookItemTemplate_TextContainer
 --- @class SpellBookItemTemplate_TextContainer_SubName : FontString, SystemFont_Med1
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_PlayerSpells/SpellBook/Blizzard_SpellBookItem.xml#L88)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_PlayerSpells/SpellBook/Blizzard_SpellBookItem.xml#L87)
 --- child of SpellBookItemTemplate_TextContainer
 --- @class SpellBookItemTemplate_TextContainer_RequiredLevel : FontString, SystemFont_Med1
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_PlayerSpells/SpellBook/Blizzard_SpellBookItem.xml#L65)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_PlayerSpells/SpellBook/Blizzard_SpellBookItem.xml#L64)
 --- child of SpellBookItemTemplate
 --- @class SpellBookItemTemplate_TextContainer : Frame, ResizeLayoutFrame
 --- @field Name SpellBookItemTemplate_TextContainer_Name
@@ -67,14 +67,15 @@
 --- @class SpellBookItemTemplate_Button_ActionBarHighlight : Texture
 --- @field Anim SpellBookItemTemplate_Button_ActionBarHighlight_Anim
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_PlayerSpells/SpellBook/Blizzard_SpellBookItem.xml#L98)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_PlayerSpells/SpellBook/Blizzard_SpellBookItem.xml#L97)
 --- child of SpellBookItemTemplate
 --- @class SpellBookItemTemplate_Button : Button, FlyoutButtonTemplate, SpellBookItemButtonMixin
 --- @field popupDirection string # RIGHT
---- @field popupOffset number # -4
+--- @field popupOffset number # 9
 --- @field popupCrossAxisSize number # 42
 --- @field openArrowOffset number # 2
 --- @field closedArrowOffset number # 4
+--- @field buttonContext string # ButtonContext_SpellButton
 --- @field AutoCastOverlay SpellBookItemTemplate_Button_AutoCastOverlay
 --- @field Cooldown SpellBookItemTemplate_Button_Cooldown
 --- @field FxModelScene SpellBookItemTemplate_Button_FxModelScene
@@ -106,7 +107,7 @@
 --- child of SpellBookItemTemplate
 --- @class SpellBookItemTemplate_GlyphActivateAnim : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_PlayerSpells/SpellBook/Blizzard_SpellBookItem.xml#L41)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_PlayerSpells/SpellBook/Blizzard_SpellBookItem.xml#L40)
 --- Template
 --- @class SpellBookItemTemplate : Frame, SpellBookItemMixin
 --- @field cellSize number # 1
@@ -121,4 +122,8 @@
 --- @field Backplate Texture
 --- @field GlyphHighlightAnim SpellBookItemTemplate_GlyphHighlightAnim
 --- @field GlyphActivateAnim SpellBookItemTemplate_GlyphActivateAnim
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_PlayerSpells/SpellBook/Blizzard_SpellBookItem.xml#L308)
+--- Template
+--- @class SpellBookOutfitItemTemplate : Frame, SpellBookItemTemplate, SpellBookOutfitItemMixin
 

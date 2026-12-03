@@ -1,22 +1,22 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/ArtifactToasts.xml#L145)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/ArtifactToasts.xml#L144)
 --- child of ArtifactLevelUpToast
 --- @class ArtifactLevelUpToast_ArtifactName : FontString, QuestFont_Enormous
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/ArtifactToasts.xml#L158)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/ArtifactToasts.xml#L157)
 --- child of ArtifactLevelUpToast
 --- @class ArtifactLevelUpToast_NewTrait : FontString, GameFontNormal
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/ArtifactToasts.xml#L165)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/ArtifactToasts.xml#L164)
 --- child of ArtifactLevelUpToast
 --- @class ArtifactLevelUpToast_UnlockTrait : FontString, GameFontNormal
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/ArtifactToasts.xml#L175)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/ArtifactToasts.xml#L174)
 --- child of ArtifactLevelUpToast
 --- @class ArtifactLevelUpToast_ArtifactLevelUpAnim : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/ArtifactToasts.xml#L3)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/ArtifactToasts.xml#L2)
 --- @class ArtifactLevelUpToast : Frame, ArtifactLevelUpToastMixin
 --- @field ToastBG Texture
 --- @field GlowLine Texture

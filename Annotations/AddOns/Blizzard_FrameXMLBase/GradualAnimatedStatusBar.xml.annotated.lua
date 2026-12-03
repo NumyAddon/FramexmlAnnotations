@@ -1,22 +1,22 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXMLBase/GradualAnimatedStatusBar.xml#L35)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXMLBase/GradualAnimatedStatusBar.xml#L34)
 --- child of GradualAnimatedStatusBarTemplate
 --- @class GradualAnimatedStatusBarTemplate_GainFlareAnimation : AnimationGroup, GainFlareAnimationMixin
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXMLBase/GradualAnimatedStatusBar.xml#L42)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXMLBase/GradualAnimatedStatusBar.xml#L41)
 --- child of GradualAnimatedStatusBarTemplate
 --- @class GradualAnimatedStatusBarTemplate_LevelUpRolloverAnimation : AnimationGroup, LevelUpRolloverAnimationMixin
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXMLBase/GradualAnimatedStatusBar.xml#L50)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXMLBase/GradualAnimatedStatusBar.xml#L49)
 --- child of GradualAnimatedStatusBarTemplate
 --- @class GradualAnimatedStatusBarTemplate_LevelUpMaxAnimation : AnimationGroup, LevelUpMaxAnimationMixin
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXMLBase/GradualAnimatedStatusBar.xml#L58)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXMLBase/GradualAnimatedStatusBar.xml#L57)
 --- child of GradualAnimatedStatusBarTemplate
 --- @class GradualAnimatedStatusBarTemplate_LevelUpMaxAlphaAnimation : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXMLBase/GradualAnimatedStatusBar.xml#L3)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXMLBase/GradualAnimatedStatusBar.xml#L2)
 --- Template
 --- @class GradualAnimatedStatusBarTemplate : StatusBar, GradualAnimatedStatusBarMixin
 --- @field gainAnimationDurationPerDistance number # 0.008

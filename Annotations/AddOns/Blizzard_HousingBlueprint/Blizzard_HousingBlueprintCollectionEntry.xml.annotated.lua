@@ -1,10 +1,10 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintCollectionEntry.xml#L13)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintCollectionEntry.xml#L12)
 --- child of HousingBlueprintCollectionEntryTemplate
 --- @class HousingBlueprintCollectionEntryTemplate_Text : FontString, GameFontHighlight
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintCollectionEntry.xml#L3)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintCollectionEntry.xml#L2)
 --- Template
 --- @class HousingBlueprintCollectionEntryTemplate : Button, HousingBlueprintCollectionEntryMixin
 --- @field expand boolean # true

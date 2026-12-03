@@ -1,22 +1,22 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GroupFinder/Shared/LFGReadyCheck.xml#L17)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GroupFinder/Shared/LFGReadyCheck.xml#L16)
 --- child of LFGReadyCheckPopup
 --- @class LFGReadyCheckPopup_Border : Frame, DialogBorderTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GroupFinder/Shared/LFGReadyCheck.xml#L18)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GroupFinder/Shared/LFGReadyCheck.xml#L17)
 --- child of LFGReadyCheckPopup
 --- @class LFGReadyCheckPopup_YesButton : Button, UIPanelButtonTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GroupFinder/Shared/LFGReadyCheck.xml#L31)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GroupFinder/Shared/LFGReadyCheck.xml#L30)
 --- child of LFGReadyCheckPopup
 --- @class LFGReadyCheckPopup_NoButton : Button, UIPanelButtonTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GroupFinder/Shared/LFGReadyCheck.xml#L8)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GroupFinder/Shared/LFGReadyCheck.xml#L7)
 --- child of LFGReadyCheckPopup
 --- @class LFGReadyCheckPopup_Text : FontString, GameFontHighlight
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GroupFinder/Shared/LFGReadyCheck.xml#L4)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GroupFinder/Shared/LFGReadyCheck.xml#L3)
 --- @class LFGReadyCheckPopup : Frame, LFGReadyCheckPopupMixin
 --- @field Border LFGReadyCheckPopup_Border
 --- @field YesButton LFGReadyCheckPopup_YesButton

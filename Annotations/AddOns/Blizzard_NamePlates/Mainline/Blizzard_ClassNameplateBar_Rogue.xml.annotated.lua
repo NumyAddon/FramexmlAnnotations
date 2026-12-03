@@ -1,6 +1,6 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_NamePlates/Mainline/Blizzard_ClassNameplateBar_Rogue.xml#L4)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_NamePlates/Mainline/Blizzard_ClassNameplateBar_Rogue.xml#L3)
 --- @class ClassNameplateBarRogueFrame : Frame, RogueComboPointBarTemplate, ClassNameplateBarFrame, ClassNameplateBar, ClassNameplateBarRogue
 --- @field resourceBarMixin any # ClassNameplateBar
 --- @field unit string # player
@@ -16,8 +16,7 @@ ClassNameplateBarRogueFrame["powerType"] = Enum.PowerType.ComboPoints -- inherit
 ClassNameplateBarRogueFrame["tooltip1"] = COMBO_POINTS_POWER -- inherited
 ClassNameplateBarRogueFrame["tooltip2"] = COMBO_POINTS_ROGUE_TOOLTIP -- inherited
 ClassNameplateBarRogueFrame["resourcePointTemplate"] = "RogueComboPointTemplate" -- inherited
-ClassNameplateBarRogueFrame["resourcePointSetupFunc"] = RogueComboPointMixin.Setup -- inherited
-ClassNameplateBarRogueFrame["resourcePointReleaseFunc"] = RogueComboPointMixin.OnRelease -- inherited
+ClassNameplateBarRogueFrame["resourcePointMixin"] = RogueComboPointMixin -- inherited
 ClassNameplateBarRogueFrame["spacing"] = 4 -- inherited
 ClassNameplateBarRogueFrame["class"] = "ROGUE" -- inherited
 ClassNameplateBarRogueFrame["maxUsablePoints"] = 5 -- inherited

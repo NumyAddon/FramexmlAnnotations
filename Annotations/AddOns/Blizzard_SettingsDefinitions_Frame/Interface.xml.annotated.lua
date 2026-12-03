@@ -1,12 +1,12 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SettingsDefinitions_Frame/Interface.xml#L6)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SettingsDefinitions_Frame/Interface.xml#L5)
 --- Explicitly protected
 --- child of RaidFramePreviewTemplate
 --- @class RaidFramePreviewTemplate_RaidFrameSettingsPreviewFrame : Button, CompactUnitFrameTemplate
 --- @field ignoreCUFNameRequirement boolean # true
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SettingsDefinitions_Frame/Interface.xml#L3)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SettingsDefinitions_Frame/Interface.xml#L2)
 --- Implicitly protected
 --- Template
 --- @class RaidFramePreviewTemplate : Frame, RaidFramePreviewMixin

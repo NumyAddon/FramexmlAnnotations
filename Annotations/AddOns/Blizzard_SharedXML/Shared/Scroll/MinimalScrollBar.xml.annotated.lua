@@ -1,6 +1,6 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/Scroll/MinimalScrollBar.xml#L3)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/Scroll/MinimalScrollBar.xml#L2)
 --- Template
 --- @class MinimalScrollBarStepperScripts : Frame, MinimalScrollBarStepperScriptsMixin
 
@@ -51,11 +51,12 @@
 --- @field mouseDownSoundKitID any # SOUNDKIT.SCROLLBAR_STEP
 --- @field Texture Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/Scroll/MinimalScrollBar.xml#L15)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/Scroll/MinimalScrollBar.xml#L14)
 --- Template
 --- @class MinimalScrollBar : EventFrame, VerticalScrollBarTemplate
 --- @field thumbAnchor string # TOP
 --- @field minThumbExtent number # 23
+--- @field smartNavigationIgnored boolean # true
 --- @field Track MinimalScrollBar_Track
 --- @field Back MinimalScrollBar_Back
 --- @field Forward MinimalScrollBar_Forward

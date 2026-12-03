@@ -1,43 +1,43 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UnitFrame/Mainline/CompactArenaFrame.xml#L4)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UnitFrame/Mainline/CompactArenaFrame.xml#L3)
 --- Template
 --- @class ArenaUnitFrameCooldownTemplate : Cooldown, CooldownFrameTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UnitFrame/Mainline/CompactArenaFrame.xml#L28)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UnitFrame/Mainline/CompactArenaFrame.xml#L27)
 --- child of ArenaUnitFrameDebuffTemplate
 --- @class ArenaUnitFrameDebuffTemplate_Cooldown : Cooldown, ArenaUnitFrameCooldownTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UnitFrame/Mainline/CompactArenaFrame.xml#L10)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UnitFrame/Mainline/CompactArenaFrame.xml#L9)
 --- Template
 --- @class ArenaUnitFrameDebuffTemplate : Frame, ArenaUnitFrameDebuffMixin
 --- @field Cooldown ArenaUnitFrameDebuffTemplate_Cooldown
 --- @field Icon Texture
 --- @field Border Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UnitFrame/Mainline/CompactArenaFrame.xml#L51)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UnitFrame/Mainline/CompactArenaFrame.xml#L50)
 --- child of ArenaUnitFrameCcRemoverTemplate
 --- @class ArenaUnitFrameCcRemoverTemplate_Cooldown : Cooldown, ArenaUnitFrameCooldownTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UnitFrame/Mainline/CompactArenaFrame.xml#L43)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UnitFrame/Mainline/CompactArenaFrame.xml#L42)
 --- Template
 --- @class ArenaUnitFrameCcRemoverTemplate : Frame, ArenaUnitFrameCcRemoverMixin
 --- @field Cooldown ArenaUnitFrameCcRemoverTemplate_Cooldown
 --- @field Icon Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UnitFrame/Mainline/CompactArenaFrame.xml#L61)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UnitFrame/Mainline/CompactArenaFrame.xml#L60)
 --- Template
 --- @class ArenaUnitFrameCastingBarTemplate : StatusBar, SmallCastingBarFrameTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UnitFrame/Mainline/CompactArenaFrame.xml#L106)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UnitFrame/Mainline/CompactArenaFrame.xml#L105)
 --- child of PreMatchArenaUnitFrameTemplate
 --- @class PreMatchArenaUnitFrameTemplate_SpecNameText : FontString, GameFontHighlightSmall
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UnitFrame/Mainline/CompactArenaFrame.xml#L114)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UnitFrame/Mainline/CompactArenaFrame.xml#L113)
 --- child of PreMatchArenaUnitFrameTemplate
 --- @class PreMatchArenaUnitFrameTemplate_ClassNameText : FontString, GameFontNormalSmall
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UnitFrame/Mainline/CompactArenaFrame.xml#L65)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UnitFrame/Mainline/CompactArenaFrame.xml#L64)
 --- Template
 --- Adds itself to the parent inside the array `preMatchUnitFrames`
 --- @class PreMatchArenaUnitFrameTemplate : Frame, PreMatchArenaUnitFrameMixin
@@ -49,11 +49,11 @@
 --- @field SpecNameText PreMatchArenaUnitFrameTemplate_SpecNameText
 --- @field ClassNameText PreMatchArenaUnitFrameTemplate_ClassNameText
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UnitFrame/Mainline/CompactArenaFrame.xml#L158)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UnitFrame/Mainline/CompactArenaFrame.xml#L157)
 --- child of StealthedArenaUnitFrameTemplate
 --- @class StealthedArenaUnitFrameTemplate_NameText : FontString, GameFontHighlightSmall
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UnitFrame/Mainline/CompactArenaFrame.xml#L125)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UnitFrame/Mainline/CompactArenaFrame.xml#L124)
 --- Template
 --- Adds itself to the parent inside the array `stealthedUnitFrames`
 --- @class StealthedArenaUnitFrameTemplate : Frame, StealthedArenaUnitFrameMixin
@@ -63,11 +63,11 @@
 --- @field RoleIconTexture Texture
 --- @field NameText StealthedArenaUnitFrameTemplate_NameText
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UnitFrame/Mainline/CompactArenaFrame.xml#L176)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UnitFrame/Mainline/CompactArenaFrame.xml#L175)
 --- child of CompactArenaFrameTemplate
 --- @class CompactArenaFrameTemplate_PreMatchFramesContainer : Frame, ArenaPreMatchFramesContainerMixin
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UnitFrame/Mainline/CompactArenaFrame.xml#L169)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UnitFrame/Mainline/CompactArenaFrame.xml#L168)
 --- Implicitly protected
 --- Template
 --- @class CompactArenaFrameTemplate : Frame, CompactPartyFrameTemplate, RightManagedFrameTemplate, EditModeArenaUnitFrameSystemTemplate, CompactArenaFrameMixin

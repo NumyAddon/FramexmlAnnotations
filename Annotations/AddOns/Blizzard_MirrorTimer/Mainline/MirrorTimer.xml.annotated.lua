@@ -1,10 +1,10 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_MirrorTimer/Mainline/MirrorTimer.xml#L37)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_MirrorTimer/Mainline/MirrorTimer.xml#L36)
 --- child of MirrorTimerTemplate
 --- @class MirrorTimerTemplate_Text : FontString, GameFontHighlightSmall
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_MirrorTimer/Mainline/MirrorTimer.xml#L3)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_MirrorTimer/Mainline/MirrorTimer.xml#L2)
 --- Template
 --- Adds itself to the parent inside the array `mirrorTimers`
 --- @class MirrorTimerTemplate : Frame, MirrorTimerMixin
@@ -13,7 +13,7 @@
 --- @field Text MirrorTimerTemplate_Text
 --- @field Border Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_MirrorTimer/Mainline/MirrorTimer.xml#L57)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_MirrorTimer/Mainline/MirrorTimer.xml#L56)
 --- @class MirrorTimerContainer : Frame, EditModeTimerBarsSystemTemplate, VerticalLayoutFrame, MirrorTimerContainerMixin
 --- @field mirrorTimers table<number, MirrorTimerTemplate>
 MirrorTimerContainer = {}

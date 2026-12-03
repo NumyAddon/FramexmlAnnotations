@@ -1,17 +1,17 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ActionBar/Mainline/PetActionBar.xml#L15)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ActionBar/Mainline/PetActionBar.xml#L14)
 --- child of PetActionButtonTemplate
 --- @class PetActionButtonTemplate_SpellHighlightAnim : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ActionBar/Mainline/PetActionBar.xml#L3)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ActionBar/Mainline/PetActionBar.xml#L2)
 --- Explicitly protected
 --- Template
 --- @class PetActionButtonTemplate : CheckButton, QuickKeybindButtonTemplate, SecureFrameTemplate, SmallActionButtonTemplate, PetActionButtonMixin
 --- @field SpellHighlightTexture Texture
 --- @field SpellHighlightAnim PetActionButtonTemplate_SpellHighlightAnim
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ActionBar/Mainline/PetActionBar.xml#L33)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ActionBar/Mainline/PetActionBar.xml#L31)
 --- @class PetActionBar : Frame, EditModeActionBarTemplate, PetActionBarMixin
 --- @field buttonTemplate string # PetActionButtonTemplate
 --- @field commandNamePrefix string # BONUSACTION
@@ -26,6 +26,7 @@
 --- @field systemNameString any # HUD_EDIT_MODE_PET_ACTION_BAR_LABEL
 --- @field defaultHideSelection boolean # true
 --- @field skipAutomaticPositioning any # ACTION_BARS_SKIP_AUTOMATIC_POSITIONING
+--- @field customGamepadModeVisibilityHandling boolean # true
 PetActionBar = {}
 PetActionBar["buttonTemplate"] = "PetActionButtonTemplate"
 PetActionBar["commandNamePrefix"] = "BONUSACTION"
@@ -40,6 +41,7 @@ PetActionBar["systemIndex"] = Enum.EditModeActionBarSystemIndices.PetActionBar
 PetActionBar["systemNameString"] = HUD_EDIT_MODE_PET_ACTION_BAR_LABEL
 PetActionBar["defaultHideSelection"] = true
 PetActionBar["skipAutomaticPositioning"] = ACTION_BARS_SKIP_AUTOMATIC_POSITIONING
+PetActionBar["customGamepadModeVisibilityHandling"] = true
 PetActionBar["system"] = Enum.EditModeSystem.ActionBar -- inherited
 PetActionBar["addSystemIndexToName"] = true -- inherited
 

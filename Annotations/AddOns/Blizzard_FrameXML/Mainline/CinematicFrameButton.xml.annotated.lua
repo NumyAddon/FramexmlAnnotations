@@ -1,6 +1,6 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/Mainline/CinematicFrameButton.xml#L3)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/Mainline/CinematicFrameButton.xml#L2)
 --- Template
 --- @class CinematicDialogButtonTemplate : Button, SharedButtonSmallTemplate
 

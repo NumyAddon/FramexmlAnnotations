@@ -1,6 +1,6 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_NamePlates/Mainline/Blizzard_ClassNameplateBar_Dracthyr.xml#L4)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_NamePlates/Mainline/Blizzard_ClassNameplateBar_Dracthyr.xml#L3)
 --- @class ClassNameplateBarDracthyrFrame : Frame, EssencePlayerFrameTemplate, ClassNameplateBarFrame, ClassNameplateBar, ClassNameplateBarDracthyr
 --- @field shouldShowBarFunc any # ClassNameplateBarDracthyr.SetupDracthyr
 --- @field resourceBarMixin any # ClassNameplateBar
@@ -18,6 +18,7 @@ ClassNameplateBarDracthyrFrame["powerType"] = Enum.PowerType.Essence -- inherite
 ClassNameplateBarDracthyrFrame["tooltip1"] = POWER_TYPE_ESSENCE -- inherited
 ClassNameplateBarDracthyrFrame["tooltip2"] = ESSENCE_TOOLTIP -- inherited
 ClassNameplateBarDracthyrFrame["resourcePointTemplate"] = "EssencePointButtonTemplate" -- inherited
+ClassNameplateBarDracthyrFrame["resourcePointMixin"] = EssencePointButtonMixin -- inherited
 ClassNameplateBarDracthyrFrame["spacing"] = -1 -- inherited
 ClassNameplateBarDracthyrFrame["maxUsablePoints"] = 5 -- inherited
 ClassNameplateBarDracthyrFrame["layoutIndex"] = 1 -- inherited
@@ -31,7 +32,7 @@ ClassNameplateBarDracthyrFrame["scale"] = ".75" -- inherited
 ClassNameplateBarDracthyrFrame["showBarFunc"] = ClassNameplateBar.ShowNameplateBar -- inherited
 ClassNameplateBarDracthyrFrame["hideBarFunc"] = ClassNameplateBar.HideNameplateBar -- inherited
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_NamePlates/Mainline/Blizzard_ClassNameplateBar_Dracthyr.xml#L15)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_NamePlates/Mainline/Blizzard_ClassNameplateBar_Dracthyr.xml#L14)
 --- @class ClassNameplateEbonMightBarFrame : StatusBar, ClassNameplateAlternatePowerBarBaseTemplate, EvokerEbonMightBarTemplate, ClassNameplateEbonMightBar
 --- @field scale string # 1
 --- @field unit string # player

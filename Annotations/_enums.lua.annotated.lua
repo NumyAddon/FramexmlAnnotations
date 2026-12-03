@@ -53,14 +53,14 @@ local CraftingQualityStatLine = {
     ["Concentration"] = 3,
 }
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXMLBase/IconDataProvider.lua#L45)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXMLBase/IconDataProvider.lua#L47)
  --- @enum IconDataProviderIconType
 local IconDataProviderIconType = {
     ["Spell"] = 1,
     ["Item"] = 2,
 }
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Mainline/SharedUIPanelTemplates.lua#L1682)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Mainline/SharedUIPanelTemplates.lua#L1684)
  --- @enum IconSelectorPopupFrameIconFilterTypes
 local IconSelectorPopupFrameIconFilterTypes = {
     ["All"] = 1,
@@ -68,11 +68,19 @@ local IconSelectorPopupFrameIconFilterTypes = {
     ["Item"] = 3,
 }
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Mainline/SharedUIPanelTemplates.lua#L1677)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Mainline/SharedUIPanelTemplates.lua#L1679)
  --- @enum IconSelectorPopupFrameModes
 local IconSelectorPopupFrameModes = {
     ["New"] = 1,
     ["Edit"] = 2,
+}
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ItemButton/Mainline/ItemButtonTemplate.lua#L507)
+ --- @enum ItemSlotDropState
+local ItemSlotDropState = {
+    ["None"] = 1,
+    ["Permitted"] = 2,
+    ["Restricted"] = 3,
 }
 
 --- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedMapDataProviders/SharedMapPoiTemplates.lua#L286)
@@ -136,7 +144,7 @@ local ObjectiveTrackerModuleState = {
     ["ShownFully"] = 5, -- all objectives are shown, or header is collapsed and at least 1 objective could have shown
 }
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ObjectiveTracker/Blizzard_ObjectiveTrackerShared.lua#L366)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ObjectiveTracker/Blizzard_ObjectiveTrackerShared.lua#L374)
  --- @enum ObjectiveTrackerSlidingState
 local ObjectiveTrackerSlidingState = {
     ["None"] = 1,
@@ -144,7 +152,7 @@ local ObjectiveTrackerSlidingState = {
     ["SlideOut"] = 3,
 }
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_PVPUI/Mainline/Blizzard_PVPUI.lua#L1816)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_PVPUI/Mainline/Blizzard_PVPUI.lua#L1802)
  --- @enum PVPUIHonorInsetPanelType
 local PVPUIHonorInsetPanelType = {
     ["Casual"] = 1,
@@ -183,7 +191,7 @@ local ProfessionsCustomerOrdersMode = {
     ["Orders"] = 2,
 }
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ProfessionsTemplates/Blizzard_Professions.lua#L1551)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ProfessionsTemplates/Blizzard_Professions.lua#L1614)
  --- @enum ProfessionsSortOrder
 local ProfessionsSortOrder = {
     ["Name"] = 1,
@@ -248,10 +256,9 @@ local SettingsLayoutMixin_LayoutType = {
 --- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SocialUIShared/SocialUISharedConstants.lua#L10)
  --- @enum SocialUISideWindowType
 local SocialUISideWindowType = {
-    ["BattleNetBroadcastFrame"] = 1,
-    ["BattleNetUnavailableNoticeFrame"] = 2,
-    ["IgnoreListFrame"] = 3,
-    ["RaidInfoFrame"] = 4,
+    ["BattleNetUnavailableNoticeFrame"] = 1,
+    ["IgnoreListFrame"] = 2,
+    ["RaidInfoFrame"] = 3,
 }
 
 --- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SocialUIShared/SocialUISharedConstants.lua#L1)
@@ -265,7 +272,7 @@ local SocialUITabType = {
     ["RecentAllies"] = 6,
 }
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ActionBar/Shared/SpellFlyout.lua#L6)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ActionBar/Shared/SpellFlyout.lua#L4)
  --- @enum SpellFlyoutOpenReason
 local SpellFlyoutOpenReason = {
     ["GlyphPending"] = 1,

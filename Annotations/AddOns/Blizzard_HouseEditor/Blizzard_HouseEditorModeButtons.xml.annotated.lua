@@ -1,14 +1,14 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorModeButtons.xml#L25)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorModeButtons.xml#L24)
 --- child of HouseEditorModeButtonTemplate
 --- @class HouseEditorModeButtonTemplate_ControlText : FontString, NumberFontNormal
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorModeButtons.xml#L43)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorModeButtons.xml#L42)
 --- child of HouseEditorModeButtonTemplate
 --- @class HouseEditorModeButtonTemplate_ModeSwitchFlipbookAnim : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorModeButtons.xml#L4)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorModeButtons.xml#L3)
 --- Template
 --- Adds itself to the parent inside the array `Buttons`
 --- @class HouseEditorModeButtonTemplate : Button, BaseHousingModeButtonTemplate, HouseEditorModeButtonMixin
@@ -21,11 +21,11 @@
 --- @field HoverIcon Texture
 --- @field ModeSwitchFlipbookAnim HouseEditorModeButtonTemplate_ModeSwitchFlipbookAnim
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorModeButtons.xml#L64)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorModeButtons.xml#L63)
 --- child of HouseEditorOLDSubmodeButtonTemplate
 --- @class HouseEditorOLDSubmodeButtonTemplate_ControlText : FontString, NumberFont_Shadow_Tiny
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorModeButtons.xml#L51)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorModeButtons.xml#L50)
 --- Template
 --- Adds itself to the parent inside the array `Buttons`
 --- @class HouseEditorOLDSubmodeButtonTemplate : Button, BaseHousingModeButtonTemplate, HouseEditorOLDSubmodeButtonMixin
@@ -36,16 +36,16 @@
 --- @field ControlText HouseEditorOLDSubmodeButtonTemplate_ControlText
 --- @field HoverIcon Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorModeButtons.xml#L97)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorModeButtons.xml#L96)
 --- child of HouseEditorSubmodeButtonTemplate
 --- @class HouseEditorSubmodeButtonTemplate_ControlText : FontString, NumberFont_Shadow_Tiny
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorModeButtons.xml#L131)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorModeButtons.xml#L130)
 --- child of HouseEditorSubmodeButtonTemplate
 --- @class HouseEditorSubmodeButtonTemplate_ActiveGlowAnim : AnimationGroup, SyncedAnimGroupTemplate
 --- @field syncKey string # HousingSubModeActiveAnims
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorModeButtons.xml#L83)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorModeButtons.xml#L82)
 --- Template
 --- Adds itself to the parent inside the array `Buttons`
 --- @class HouseEditorSubmodeButtonTemplate : Button, BaseHousingModeButtonTemplate, HouseEditorSubmodeButtonMixin
@@ -60,18 +60,18 @@
 --- @field ActiveGlowMask MaskTexture
 --- @field ActiveGlowAnim HouseEditorSubmodeButtonTemplate_ActiveGlowAnim
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorModeButtons.xml#L149)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorModeButtons.xml#L148)
 --- child of HouseEditorSubmodesBarTemplate
 --- @class HouseEditorSubmodesBarTemplate_Arrow : Texture
 --- @field ignoreInLayout boolean # true
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorModeButtons.xml#L143)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorModeButtons.xml#L142)
 --- Template
 --- @class HouseEditorSubmodesBarTemplate : Frame, HorizontalLayoutFrame, HouseEditorSubmodesBarMixin
 --- @field spacing number # -12
 --- @field Arrow HouseEditorSubmodesBarTemplate_Arrow
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorModeButtons.xml#L227)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorModeButtons.xml#L226)
 --- child of HouseEditorModesBarTemplate
 --- @class HouseEditorModesBarTemplate_BasicDecorModeButton : Button, HouseEditorModeButtonTemplate
 --- @field layoutIndex number # 1
@@ -84,7 +84,7 @@
 --- @field enabledTooltip any # HOUSE_EDITOR_MODE_BASIC_DECOR_BUTTON
 --- @field enabledTooltipKeybind any # HOUSE_EDITOR_MODE_BASIC_DECOR_BUTTON_FMT
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorModeButtons.xml#L240)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorModeButtons.xml#L239)
 --- child of HouseEditorModesBarTemplate
 --- @class HouseEditorModesBarTemplate_ExpertDecorModeButton : Button, HouseEditorModeButtonTemplate
 --- @field layoutIndex number # 2
@@ -97,7 +97,7 @@
 --- @field enabledTooltip any # HOUSE_EDITOR_MODE_EXPERT_DECOR_BUTTON
 --- @field enabledTooltipKeybind any # HOUSE_EDITOR_MODE_EXPERT_DECOR_BUTTON_FMT
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorModeButtons.xml#L253)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorModeButtons.xml#L252)
 --- child of HouseEditorModesBarTemplate
 --- @class HouseEditorModesBarTemplate_CustomizeModeButton : Button, HouseEditorModeButtonTemplate
 --- @field layoutIndex number # 3
@@ -110,7 +110,7 @@
 --- @field enabledTooltip any # HOUSE_EDITOR_MODE_CUSTOMIZE_BUTTON
 --- @field enabledTooltipKeybind any # HOUSE_EDITOR_MODE_CUSTOMIZE_BUTTON_FMT
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorModeButtons.xml#L266)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorModeButtons.xml#L265)
 --- child of HouseEditorModesBarTemplate
 --- @class HouseEditorModesBarTemplate_CleanupModeButton : Button, HouseEditorModeButtonTemplate
 --- @field layoutIndex number # 4
@@ -123,7 +123,7 @@
 --- @field enabledTooltip any # HOUSE_EDITOR_MODE_CLEANUP_BUTTON
 --- @field enabledTooltipKeybind any # HOUSE_EDITOR_MODE_CLEANUP_BUTTON_FMT
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorModeButtons.xml#L280)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorModeButtons.xml#L279)
 --- child of HouseEditorModesBarTemplate
 --- @class HouseEditorModesBarTemplate_LayoutModeButton : Button, HouseEditorModeButtonTemplate
 --- @field layoutIndex number # 6
@@ -137,7 +137,7 @@
 --- @field enabledTooltipKeybind any # HOUSE_EDITOR_MODE_LAYOUT_BUTTON_FMT
 --- @field shouldPlayActivateAnim boolean # true
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorModeButtons.xml#L295)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorModeButtons.xml#L294)
 --- child of HouseEditorModesBarTemplate
 --- @class HouseEditorModesBarTemplate_ExteriorCustomizationModeButton : Button, HouseEditorModeButtonTemplate
 --- @field layoutIndex number # 7
@@ -151,34 +151,34 @@
 --- @field enabledTooltipKeybind any # HOUSE_EDITOR_MODE_EXTERIOR_CUSTOMIZATION_BUTTON_FMT
 --- @field shouldPlayActivateAnim boolean # true
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorModeButtons.xml#L174)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorModeButtons.xml#L173)
 --- child of HouseEditorModesBarTemplate
 --- @class HouseEditorModesBarTemplate_GradientBackground : Texture
 --- @field ignoreInLayout boolean # true
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorModeButtons.xml#L185)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorModeButtons.xml#L184)
 --- child of HouseEditorModesBarTemplate
 --- @class HouseEditorModesBarTemplate_Background : Texture
 --- @field ignoreInLayout boolean # true
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorModeButtons.xml#L196)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorModeButtons.xml#L195)
 --- child of HouseEditorModesBarTemplate
 --- @class HouseEditorModesBarTemplate_BookendLeft : Texture
 --- @field ignoreInLayout boolean # true
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorModeButtons.xml#L205)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorModeButtons.xml#L204)
 --- child of HouseEditorModesBarTemplate
 --- @class HouseEditorModesBarTemplate_BookendRight : Texture
 --- @field ignoreInLayout boolean # true
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorModeButtons.xml#L216)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorModeButtons.xml#L215)
 --- child of HouseEditorModesBarTemplate
 --- @class HouseEditorModesBarTemplate_Divider : Texture
 --- @field layoutIndex number # 5
 --- @field align string # bottom
 --- @field bottomPadding number # 5
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorModeButtons.xml#L168)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorModeButtons.xml#L167)
 --- Template
 --- @class HouseEditorModesBarTemplate : Frame, HorizontalLayoutFrame, HouseEditorModesBarMixin
 --- @field spacing number # 0

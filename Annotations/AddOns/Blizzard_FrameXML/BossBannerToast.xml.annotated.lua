@@ -1,6 +1,6 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/BossBannerToast.xml#L49)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/BossBannerToast.xml#L48)
 --- child of BossBannerLootFrameTemplate
 --- @class BossBannerLootFrameTemplate_IconHitBox : Frame
 --- @field IconBorder Texture
@@ -9,27 +9,27 @@
 --- @field IconOverlay Texture
 --- @field IconOverlay2 Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/BossBannerToast.xml#L22)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/BossBannerToast.xml#L21)
 --- child of BossBannerLootFrameTemplate
 --- @class BossBannerLootFrameTemplate_Count : FontString, NumberFontNormal
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/BossBannerToast.xml#L27)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/BossBannerToast.xml#L26)
 --- child of BossBannerLootFrameTemplate
 --- @class BossBannerLootFrameTemplate_ItemName : FontString, GameFontNormalMed2
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/BossBannerToast.xml#L33)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/BossBannerToast.xml#L32)
 --- child of BossBannerLootFrameTemplate
 --- @class BossBannerLootFrameTemplate_SetName : FontString, GameFontHighlight
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/BossBannerToast.xml#L40)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/BossBannerToast.xml#L39)
 --- child of BossBannerLootFrameTemplate
 --- @class BossBannerLootFrameTemplate_PlayerName : FontString, GameFontNormal
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/BossBannerToast.xml#L103)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/BossBannerToast.xml#L102)
 --- child of BossBannerLootFrameTemplate
 --- @class BossBannerLootFrameTemplate_Anim : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/BossBannerToast.xml#L3)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/BossBannerToast.xml#L2)
 --- Template
 --- Adds itself to the parent inside the array `LootFrames`
 --- @class BossBannerLootFrameTemplate : Frame
@@ -42,27 +42,27 @@
 --- @field PlayerName BossBannerLootFrameTemplate_PlayerName
 --- @field Anim BossBannerLootFrameTemplate_Anim
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/BossBannerToast.xml#L219)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/BossBannerToast.xml#L218)
 --- child of BossBanner
 --- @class BossBanner_Title : FontString, QuestFont_Enormous
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/BossBannerToast.xml#L225)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/BossBannerToast.xml#L224)
 --- child of BossBanner
 --- @class BossBanner_SubTitle : FontString, GameFontNormalLarge
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/BossBannerToast.xml#L267)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/BossBannerToast.xml#L266)
 --- child of BossBanner
 --- @class BossBanner_AnimIn : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/BossBannerToast.xml#L334)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/BossBannerToast.xml#L333)
 --- child of BossBanner
 --- @class BossBanner_AnimSwitch : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/BossBannerToast.xml#L340)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/BossBannerToast.xml#L339)
 --- child of BossBanner
 --- @class BossBanner_AnimOut : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/BossBannerToast.xml#L139)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/BossBannerToast.xml#L138)
 --- @class BossBanner : Frame
 --- @field BannerTop Texture
 --- @field BannerTopGlow Texture

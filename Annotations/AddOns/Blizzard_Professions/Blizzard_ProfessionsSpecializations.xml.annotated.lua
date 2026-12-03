@@ -1,34 +1,34 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsSpecializations.xml#L20)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsSpecializations.xml#L19)
 --- child of ProfessionsSpecPageTemplate
 --- @class ProfessionsSpecPageTemplate_PanelFooter : Frame
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsSpecializations.xml#L36)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsSpecializations.xml#L35)
 --- child of ProfessionsSpecPageTemplate
 --- @class ProfessionsSpecPageTemplate_ApplyButton : Button, UIPanelButtonNoTooltipTemplate, UIButtonTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsSpecializations.xml#L43)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsSpecializations.xml#L42)
 --- child of ProfessionsSpecPageTemplate
 --- @class ProfessionsSpecPageTemplate_UnlockTabButton : Button, UIPanelButtonTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsSpecializations.xml#L51)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsSpecializations.xml#L50)
 --- child of ProfessionsSpecPageTemplate
 --- @class ProfessionsSpecPageTemplate_ViewTreeButton : Button, UIPanelButtonTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsSpecializations.xml#L59)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsSpecializations.xml#L58)
 --- child of ProfessionsSpecPageTemplate
 --- @class ProfessionsSpecPageTemplate_BackToPreviewButton : Button, UIPanelButtonTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsSpecializations.xml#L66)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsSpecializations.xml#L65)
 --- child of ProfessionsSpecPageTemplate
 --- @class ProfessionsSpecPageTemplate_ViewPreviewButton : Button, UIPanelButtonTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsSpecializations.xml#L73)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsSpecializations.xml#L72)
 --- child of ProfessionsSpecPageTemplate
 --- @class ProfessionsSpecPageTemplate_BackToFullTreeButton : Button, UIPanelButtonTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsSpecializations.xml#L80)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsSpecializations.xml#L79)
 --- child of ProfessionsSpecPageTemplate
 --- @class ProfessionsSpecPageTemplate_UndoButton : Button, IconButtonTemplate
 --- @field iconAtlas string # talents-button-undo
@@ -37,34 +37,34 @@
 --- @field tooltipText any # TALENT_FRAME_DISCARD_CHANGES_BUTTON_TOOLTIP
 --- @field tooltipTextColor any # HIGHLIGHT_FONT_COLOR
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsSpecializations.xml#L104)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsSpecializations.xml#L103)
 --- child of ProfessionsSpecPageTemplate_TreeView
 --- @class ProfessionsSpecPageTemplate_TreeView_TreeName : FontString, GameFontHighlightLarge
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsSpecializations.xml#L110)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsSpecializations.xml#L109)
 --- child of ProfessionsSpecPageTemplate_TreeView
 --- @class ProfessionsSpecPageTemplate_TreeView_TreeDescription : FontString, GameFontNormal
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsSpecializations.xml#L94)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsSpecializations.xml#L93)
 --- child of ProfessionsSpecPageTemplate
 --- @class ProfessionsSpecPageTemplate_TreeView : Frame
 --- @field Background Texture
 --- @field TreeName ProfessionsSpecPageTemplate_TreeView_TreeName
 --- @field TreeDescription ProfessionsSpecPageTemplate_TreeView_TreeDescription
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsSpecializations.xml#L225)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsSpecializations.xml#L224)
 --- child of ProfessionsSpecPageTemplate_DetailedView_Path
 --- @class ProfessionsSpecPageTemplate_DetailedView_Path_LockInAnimation : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsSpecializations.xml#L256)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsSpecializations.xml#L255)
 --- child of ProfessionsSpecPageTemplate_DetailedView_Path
 --- @class ProfessionsSpecPageTemplate_DetailedView_Path_CompleteDialAnimation : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsSpecializations.xml#L268)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsSpecializations.xml#L267)
 --- child of ProfessionsSpecPageTemplate_DetailedView_Path
 --- @class ProfessionsSpecPageTemplate_DetailedView_Path_AddKnowledgeAnim : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsSpecializations.xml#L126)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsSpecializations.xml#L125)
 --- child of ProfessionsSpecPageTemplate_DetailedView
 --- @class ProfessionsSpecPageTemplate_DetailedView_Path : Button, ProfessionsSpecPathTemplate, ProfessionsDetailedSpecPathMixin
 --- @field iconSize number # 63
@@ -91,34 +91,34 @@
 --- @field CompleteDialAnimation ProfessionsSpecPageTemplate_DetailedView_Path_CompleteDialAnimation
 --- @field AddKnowledgeAnim ProfessionsSpecPageTemplate_DetailedView_Path_AddKnowledgeAnim
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsSpecializations.xml#L274)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsSpecializations.xml#L273)
 --- child of ProfessionsSpecPageTemplate_DetailedView
 --- @class ProfessionsSpecPageTemplate_DetailedView_SpendPointsButton : Button, UIPanelButtonTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsSpecializations.xml#L280)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsSpecializations.xml#L279)
 --- child of ProfessionsSpecPageTemplate_DetailedView
 --- @class ProfessionsSpecPageTemplate_DetailedView_UnlockPathButton : Button, UIPanelButtonTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsSpecializations.xml#L309)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsSpecializations.xml#L308)
 --- child of ProfessionsSpecPageTemplate_DetailedView_UnspentPoints
 --- @class ProfessionsSpecPageTemplate_DetailedView_UnspentPoints_Count : FontString, GameFontHighlight
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsSpecializations.xml#L286)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsSpecializations.xml#L285)
 --- child of ProfessionsSpecPageTemplate_DetailedView
 --- @class ProfessionsSpecPageTemplate_DetailedView_UnspentPoints : Frame
 --- @field CurrencyBackground Texture
 --- @field Icon Texture
 --- @field Count ProfessionsSpecPageTemplate_DetailedView_UnspentPoints_Count
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsSpecializations.xml#L327)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsSpecializations.xml#L326)
 --- child of ProfessionsSpecPageTemplate_DetailedView
 --- @class ProfessionsSpecPageTemplate_DetailedView_PathName : FontString, GameFontHighlightLarge
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsSpecializations.xml#L333)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsSpecializations.xml#L332)
 --- child of ProfessionsSpecPageTemplate_DetailedView
 --- @class ProfessionsSpecPageTemplate_DetailedView_PointsText : FontString, GameFontHighlightHuge
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsSpecializations.xml#L120)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsSpecializations.xml#L119)
 --- child of ProfessionsSpecPageTemplate
 --- @class ProfessionsSpecPageTemplate_DetailedView : Frame
 --- @field Path ProfessionsSpecPageTemplate_DetailedView_Path
@@ -129,50 +129,50 @@
 --- @field PathName ProfessionsSpecPageTemplate_DetailedView_PathName
 --- @field PointsText ProfessionsSpecPageTemplate_DetailedView_PointsText
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsSpecializations.xml#L343)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsSpecializations.xml#L342)
 --- child of ProfessionsSpecPageTemplate
 --- @class ProfessionsSpecPageTemplate_VerticalDivider : Frame
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsSpecializations.xml#L359)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsSpecializations.xml#L358)
 --- child of ProfessionsSpecPageTemplate
 --- @class ProfessionsSpecPageTemplate_TopDivider : Frame
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsSpecializations.xml#L415)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsSpecializations.xml#L414)
 --- child of ProfessionsSpecPageTemplate_TreePreview
 --- @class ProfessionsSpecPageTemplate_TreePreview_PathIcon : Frame
 --- @field Ring Texture
 --- @field Icon Texture
 --- @field CircleMask MaskTexture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsSpecializations.xml#L447)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsSpecializations.xml#L446)
 --- child of ProfessionsSpecPageTemplate_TreePreview
 --- @class ProfessionsSpecPageTemplate_TreePreview_Highlight1 : Frame, ProfessionSpecHighlightTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsSpecializations.xml#L452)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsSpecializations.xml#L451)
 --- child of ProfessionsSpecPageTemplate_TreePreview
 --- @class ProfessionsSpecPageTemplate_TreePreview_Highlight2 : Frame, ProfessionSpecHighlightTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsSpecializations.xml#L457)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsSpecializations.xml#L456)
 --- child of ProfessionsSpecPageTemplate_TreePreview
 --- @class ProfessionsSpecPageTemplate_TreePreview_Highlight3 : Frame, ProfessionSpecHighlightTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsSpecializations.xml#L462)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsSpecializations.xml#L461)
 --- child of ProfessionsSpecPageTemplate_TreePreview
 --- @class ProfessionsSpecPageTemplate_TreePreview_Highlight4 : Frame, ProfessionSpecHighlightTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsSpecializations.xml#L388)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsSpecializations.xml#L387)
 --- child of ProfessionsSpecPageTemplate_TreePreview
 --- @class ProfessionsSpecPageTemplate_TreePreview_Title : FontString, GameFontHighlightHuge
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsSpecializations.xml#L394)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsSpecializations.xml#L393)
 --- child of ProfessionsSpecPageTemplate_TreePreview
 --- @class ProfessionsSpecPageTemplate_TreePreview_Description : FontString, GameFontNormalMed3
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsSpecializations.xml#L406)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsSpecializations.xml#L405)
 --- child of ProfessionsSpecPageTemplate_TreePreview
 --- @class ProfessionsSpecPageTemplate_TreePreview_HighlightsHeader : FontString, GameFontHighlight
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsSpecializations.xml#L378)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsSpecializations.xml#L377)
 --- child of ProfessionsSpecPageTemplate
 --- @class ProfessionsSpecPageTemplate_TreePreview : Frame
 --- @field PathIcon ProfessionsSpecPageTemplate_TreePreview_PathIcon
@@ -187,11 +187,11 @@
 --- @field HighlightsHeader ProfessionsSpecPageTemplate_TreePreview_HighlightsHeader
 --- @field Highlights table<number, ProfessionsSpecPageTemplate_TreePreview_Highlight1 | ProfessionsSpecPageTemplate_TreePreview_Highlight2 | ProfessionsSpecPageTemplate_TreePreview_Highlight3 | ProfessionsSpecPageTemplate_TreePreview_Highlight4>
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsSpecializations.xml#L470)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsSpecializations.xml#L469)
 --- child of ProfessionsSpecPageTemplate
 --- @class ProfessionsSpecPageTemplate_FxModelScene : ModelScene, ScriptAnimatedModelSceneTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsSpecializations.xml#L5)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsSpecializations.xml#L4)
 --- Template
 --- @class ProfessionsSpecPageTemplate : Frame, TalentFrameBaseTemplate, ProfessionsSpecFrameMixin
 --- @field enableZoomAndPan boolean # false

@@ -1,14 +1,14 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafting.xml#L17)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafting.xml#L15)
 --- child of CraftingSearchSMTemplate
 --- @class CraftingSearchSMTemplate_IconFrame : Texture, UI_Common_SearchIconFrameLg
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafting.xml#L31)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafting.xml#L29)
 --- child of CraftingSearchSMTemplate
 --- @class CraftingSearchSMTemplate_Name : FontString, GameFontNormalSmall
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafting.xml#L5)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafting.xml#L3)
 --- Template
 --- @class CraftingSearchSMTemplate : Button, SearchBoxListElementMixin
 --- @field selectedTexture Texture
@@ -16,167 +16,167 @@
 --- @field Icon Texture
 --- @field Name CraftingSearchSMTemplate_Name
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafting.xml#L49)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafting.xml#L47)
 --- Template
 --- @class CraftingSearchAllSMTemplate : Button, SearchBoxListAllButtonTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafting.xml#L55)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafting.xml#L53)
 --- child of CraftingSearchLGTemplate
 --- @class CraftingSearchLGTemplate_IconFrame : Texture, UI_Common_SearchIconFrameLg
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafting.xml#L68)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafting.xml#L66)
 --- child of CraftingSearchLGTemplate
 --- @class CraftingSearchLGTemplate_Name : FontString, GameFontNormalLarge
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafting.xml#L51)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafting.xml#L49)
 --- Template
 --- @class CraftingSearchLGTemplate : Button, CraftingSearchLGMixin
 --- @field IconFrame CraftingSearchLGTemplate_IconFrame
 --- @field Icon Texture
 --- @field Name CraftingSearchLGTemplate_Name
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafting.xml#L86)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafting.xml#L84)
 --- Template
 --- Adds itself to the parent inside the array `InventorySlots`
 --- @class ProfessionsGearSlotTemplate : ItemButton, ProfessionsGearSlotTemplateMixin
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafting.xml#L124)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafting.xml#L122)
 --- child of ProfessionsCraftingPageTemplate
 --- @class ProfessionsCraftingPageTemplate_ConcentrationDisplay : Frame, ProfessionsCurrencyTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafting.xml#L130)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafting.xml#L128)
 --- child of ProfessionsCraftingPageTemplate
 --- @class ProfessionsCraftingPageTemplate_TutorialButton : Button, MainHelpPlateButton
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafting.xml#L136)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafting.xml#L134)
 --- child of ProfessionsCraftingPageTemplate
 --- @class ProfessionsCraftingPageTemplate_RecipeList : Frame, ProfessionsRecipeListTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafting.xml#L163)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafting.xml#L160)
 --- child of ProfessionsCraftingPageTemplate_SchematicForm
 --- @class ProfessionsCraftingPageTemplate_SchematicForm_NineSlice : Frame, NineSlicePanelTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafting.xml#L144)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafting.xml#L142)
 --- child of ProfessionsCraftingPageTemplate
---- @class ProfessionsCraftingPageTemplate_SchematicForm : Frame, ProfessionsRecipeSchematicFormTemplate
+--- @class ProfessionsCraftingPageTemplate_SchematicForm : Frame, SchematicFormCraftingTemplate
 --- @field layoutType string # InsetFrameTemplate
 --- @field NineSlice ProfessionsCraftingPageTemplate_SchematicForm_NineSlice
 --- @field Background Texture
 --- @field MinimalBackground Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafting.xml#L167)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafting.xml#L164)
 --- child of ProfessionsCraftingPageTemplate
 --- @class ProfessionsCraftingPageTemplate_MinimizedSearchBox : EditBox, SearchBoxListTemplate
 --- @field buttonTemplate string # CraftingSearchSMTemplate
 --- @field showAllButtonTemplate string # CraftingSearchAllSMTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafting.xml#L184)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafting.xml#L181)
 --- child of ProfessionsCraftingPageTemplate_MinimizedSearchResults
 --- @class ProfessionsCraftingPageTemplate_MinimizedSearchResults_ScrollBox : Frame, WowScrollBoxList
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafting.xml#L190)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafting.xml#L187)
 --- child of ProfessionsCraftingPageTemplate_MinimizedSearchResults
 --- @class ProfessionsCraftingPageTemplate_MinimizedSearchResults_ScrollBar : EventFrame, MinimalScrollBar
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafting.xml#L178)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafting.xml#L175)
 --- child of ProfessionsCraftingPageTemplate
 --- @class ProfessionsCraftingPageTemplate_MinimizedSearchResults : Frame, ButtonFrameTemplate
 --- @field ScrollBox ProfessionsCraftingPageTemplate_MinimizedSearchResults_ScrollBox
 --- @field ScrollBar ProfessionsCraftingPageTemplate_MinimizedSearchResults_ScrollBar
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafting.xml#L199)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafting.xml#L196)
 --- child of ProfessionsCraftingPageTemplate
 --- @class ProfessionsCraftingPageTemplate_RankBar : Frame, ProfessionsRankBarTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafting.xml#L205)
---- child of ProfessionsCraftingPageTemplate
---- @class ProfessionsCraftingPageTemplate_CreateButton : Button, UIPanelButtonTemplate
-
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafting.xml#L209)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafting.xml#L202)
 --- child of ProfessionsCraftingPageTemplate
 --- @class ProfessionsCraftingPageTemplate_CreateMultipleInputBox : EditBox, NumericInputSpinnerTemplate
 --- @field clampIfInputExceedsRange boolean # true
 --- @field highlightIfInputExceedsRange boolean # true
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafting.xml#L219)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafting.xml#L209)
 --- child of ProfessionsCraftingPageTemplate
---- @class ProfessionsCraftingPageTemplate_CreateAllButton : Button, UIPanelButtonTemplate
+--- @class ProfessionsCraftingPageTemplate_GamepadCreateMultiple : Frame, InputPromptOneIconWithTextTemplate
+--- @field Icon1 any # GAMEPAD_STICK_RIGHT_PRESS
+--- @field Text string # Set Amount
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafting.xml#L226)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafting.xml#L219)
 --- child of ProfessionsCraftingPageTemplate
 --- @class ProfessionsCraftingPageTemplate_ViewGuildCraftersButton : Button, UIPanelButtonTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafting.xml#L233)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafting.xml#L226)
 --- child of ProfessionsCraftingPageTemplate
 --- @class ProfessionsCraftingPageTemplate_GuildFrame : Frame, ProfessionsGuildListingTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafting.xml#L239)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafting.xml#L232)
 --- child of ProfessionsCraftingPageTemplate
 --- @class ProfessionsCraftingPageTemplate_CraftingOutputLog : Frame, ProfessionsCraftingOutputLogTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafting.xml#L245)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafting.xml#L238)
 --- child of ProfessionsCraftingPageTemplate
 --- @class ProfessionsCraftingPageTemplate_Prof0ToolSlot : ItemButton, ProfessionsGearSlotTemplate
 --- @field slotName string # Prof0ToolSlot
 --- @field slotID number # 20
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafting.xml#L254)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafting.xml#L247)
 --- child of ProfessionsCraftingPageTemplate
 --- @class ProfessionsCraftingPageTemplate_Prof0Gear0Slot : ItemButton, ProfessionsGearSlotTemplate
 --- @field slotName string # Prof0Gear0Slot
 --- @field slotID number # 21
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafting.xml#L263)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafting.xml#L256)
 --- child of ProfessionsCraftingPageTemplate
 --- @class ProfessionsCraftingPageTemplate_Prof0Gear1Slot : ItemButton, ProfessionsGearSlotTemplate
 --- @field slotName string # Prof0Gear1Slot
 --- @field slotID number # 22
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafting.xml#L273)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafting.xml#L266)
 --- child of ProfessionsCraftingPageTemplate
 --- @class ProfessionsCraftingPageTemplate_Prof1ToolSlot : ItemButton, ProfessionsGearSlotTemplate
 --- @field slotName string # Prof1ToolSlot
 --- @field slotID number # 23
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafting.xml#L282)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafting.xml#L275)
 --- child of ProfessionsCraftingPageTemplate
 --- @class ProfessionsCraftingPageTemplate_Prof1Gear0Slot : ItemButton, ProfessionsGearSlotTemplate
 --- @field slotName string # Prof1Gear0Slot
 --- @field slotID number # 24
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafting.xml#L291)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafting.xml#L284)
 --- child of ProfessionsCraftingPageTemplate
 --- @class ProfessionsCraftingPageTemplate_Prof1Gear1Slot : ItemButton, ProfessionsGearSlotTemplate
 --- @field slotName string # Prof1Gear1Slot
 --- @field slotID number # 25
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafting.xml#L301)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafting.xml#L294)
 --- child of ProfessionsCraftingPageTemplate
 --- @class ProfessionsCraftingPageTemplate_CookingToolSlot : ItemButton, ProfessionsGearSlotTemplate
 --- @field slotName string # CookingToolSlot
 --- @field slotID number # 26
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafting.xml#L310)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafting.xml#L303)
 --- child of ProfessionsCraftingPageTemplate
 --- @class ProfessionsCraftingPageTemplate_CookingGear0Slot : ItemButton, ProfessionsGearSlotTemplate
 --- @field slotName string # CookingGear0Slot
 --- @field slotID number # 27
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafting.xml#L320)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafting.xml#L313)
 --- child of ProfessionsCraftingPageTemplate
 --- @class ProfessionsCraftingPageTemplate_FishingToolSlot : ItemButton, ProfessionsGearSlotTemplate
 --- @field slotName string # FishingToolSlot
 --- @field slotID number # 28
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafting.xml#L350)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafting.xml#L343)
 --- child of ProfessionsCraftingPageTemplate
 --- @class ProfessionsCraftingPageTemplate_GearSlotDivider : Frame
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafting.xml#L362)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafting.xml#L355)
 --- child of ProfessionsCraftingPageTemplate
---- @class ProfessionsCraftingPageTemplate_LinkButton : DropdownButton
+--- @class ProfessionsCraftingPageTemplate_LinkButton : DropdownButton, ProfessionsLinkButtonMixin
+--- @field Background Texture
+--- @field Icon Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafting.xml#L122)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafting.xml#L120)
 --- Template
 --- @class ProfessionsCraftingPageTemplate : Frame, ProfessionsCraftingPageMixin
 --- @field ConcentrationDisplay ProfessionsCraftingPageTemplate_ConcentrationDisplay
@@ -186,9 +186,8 @@
 --- @field MinimizedSearchBox ProfessionsCraftingPageTemplate_MinimizedSearchBox
 --- @field MinimizedSearchResults ProfessionsCraftingPageTemplate_MinimizedSearchResults
 --- @field RankBar ProfessionsCraftingPageTemplate_RankBar
---- @field CreateButton ProfessionsCraftingPageTemplate_CreateButton
 --- @field CreateMultipleInputBox ProfessionsCraftingPageTemplate_CreateMultipleInputBox
---- @field CreateAllButton ProfessionsCraftingPageTemplate_CreateAllButton
+--- @field GamepadCreateMultiple ProfessionsCraftingPageTemplate_GamepadCreateMultiple
 --- @field ViewGuildCraftersButton ProfessionsCraftingPageTemplate_ViewGuildCraftersButton
 --- @field GuildFrame ProfessionsCraftingPageTemplate_GuildFrame
 --- @field CraftingOutputLog ProfessionsCraftingPageTemplate_CraftingOutputLog
@@ -205,4 +204,8 @@
 --- @field LinkButton ProfessionsCraftingPageTemplate_LinkButton
 --- @field OverlayCastBarAnchor Frame
 --- @field InventorySlots table<number, ProfessionsCraftingPageTemplate_Prof0ToolSlot | ProfessionsCraftingPageTemplate_Prof0Gear0Slot | ProfessionsCraftingPageTemplate_Prof0Gear1Slot | ProfessionsCraftingPageTemplate_Prof1ToolSlot | ProfessionsCraftingPageTemplate_Prof1Gear0Slot | ProfessionsCraftingPageTemplate_Prof1Gear1Slot | ProfessionsCraftingPageTemplate_CookingToolSlot | ProfessionsCraftingPageTemplate_CookingGear0Slot | ProfessionsCraftingPageTemplate_FishingToolSlot>
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafting.xml#L396)
+--- Template
+--- @class ProfessionsBookPageTemplate : Frame, ProfessionsBookFrameTemplate, ProfessionsBookPageFrameMixin
 

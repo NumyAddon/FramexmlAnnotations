@@ -1,30 +1,30 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/AnimationTemplates.xml#L4)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/AnimationTemplates.xml#L3)
 --- Template
 --- @class VisibleWhilePlayingAnimGroupTemplate : AnimationGroup, VisibleWhilePlayingAnimGroupMixin
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/AnimationTemplates.xml#L14)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/AnimationTemplates.xml#L13)
 --- Template
 --- @class TargetsVisibleWhilePlayingAnimGroupTemplate : AnimationGroup, TargetsVisibleWhilePlayingAnimGroupMixin
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/AnimationTemplates.xml#L24)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/AnimationTemplates.xml#L23)
 --- Template
 --- @class TargetsHiddenOnFinishedAnimGroupTemplate : AnimationGroup, TargetsVisibleWhilePlayingAnimGroupMixin
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/AnimationTemplates.xml#L33)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/AnimationTemplates.xml#L32)
 --- Template
 --- @class SyncedAnimGroupTemplate : AnimationGroup, SyncedAnimGroupMixin
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/AnimationTemplates.xml#L43)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/AnimationTemplates.xml#L42)
 --- Template
 --- @class AnimateWhileShownTemplate : Frame, AnimateWhileShownMixin
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/AnimationTemplates.xml#L51)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/AnimationTemplates.xml#L50)
 --- Template
 --- @class EasyFrameAnimationsTemplate : Frame, AnimateWhileShownTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/AnimationTemplates.xml#L57)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/AnimationTemplates.xml#L56)
 --- Template
 --- @class PointsOffsetAnimationTemplate : Animation, PointsOffsetAnimationMixin
 --- @field offsetFromX number # 0

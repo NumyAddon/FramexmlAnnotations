@@ -1,38 +1,38 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AccountStore/Blizzard_AccountStore.xml#L30)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AccountStore/Blizzard_AccountStore.xml#L29)
 --- child of AccountStoreInsetFrameTemplate
 --- @class AccountStoreInsetFrameTemplate_InsetBorderTopLeft : Texture, UI_Frame_InnerTopLeft
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AccountStore/Blizzard_AccountStore.xml#L35)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AccountStore/Blizzard_AccountStore.xml#L34)
 --- child of AccountStoreInsetFrameTemplate
 --- @class AccountStoreInsetFrameTemplate_InsetBorderTopRight : Texture, UI_Frame_InnerTopRight
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AccountStore/Blizzard_AccountStore.xml#L40)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AccountStore/Blizzard_AccountStore.xml#L39)
 --- child of AccountStoreInsetFrameTemplate
 --- @class AccountStoreInsetFrameTemplate_InsetBorderBottomLeft : Texture, UI_Frame_InnerBotLeftCorner
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AccountStore/Blizzard_AccountStore.xml#L45)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AccountStore/Blizzard_AccountStore.xml#L44)
 --- child of AccountStoreInsetFrameTemplate
 --- @class AccountStoreInsetFrameTemplate_InsetBorderBottomRight : Texture, UI_Frame_InnerBotRight
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AccountStore/Blizzard_AccountStore.xml#L50)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AccountStore/Blizzard_AccountStore.xml#L49)
 --- child of AccountStoreInsetFrameTemplate
 --- @class AccountStoreInsetFrameTemplate_InsetBorderTop : Texture, _UI_Frame_InnerTopTile
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AccountStore/Blizzard_AccountStore.xml#L56)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AccountStore/Blizzard_AccountStore.xml#L55)
 --- child of AccountStoreInsetFrameTemplate
 --- @class AccountStoreInsetFrameTemplate_InsetBorderBottom : Texture, _UI_Frame_InnerBotTile
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AccountStore/Blizzard_AccountStore.xml#L62)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AccountStore/Blizzard_AccountStore.xml#L61)
 --- child of AccountStoreInsetFrameTemplate
 --- @class AccountStoreInsetFrameTemplate_InsetBorderLeft : Texture, _UI_Frame_InnerLeftTile
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AccountStore/Blizzard_AccountStore.xml#L68)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AccountStore/Blizzard_AccountStore.xml#L67)
 --- child of AccountStoreInsetFrameTemplate
 --- @class AccountStoreInsetFrameTemplate_InsetBorderRight : Texture, _UI_Frame_InnerRightTile
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AccountStore/Blizzard_AccountStore.xml#L5)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AccountStore/Blizzard_AccountStore.xml#L4)
 --- Template
 --- @class AccountStoreInsetFrameTemplate : Frame
 --- @field Bg Texture
@@ -45,90 +45,90 @@
 --- @field InsetBorderLeft AccountStoreInsetFrameTemplate_InsetBorderLeft
 --- @field InsetBorderRight AccountStoreInsetFrameTemplate_InsetBorderRight
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AccountStore/Blizzard_AccountStore.xml#L93)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AccountStore/Blizzard_AccountStore.xml#L92)
 --- child of AccountStoreFrame
 --- @class AccountStoreFrame_LeftInset : Frame, AccountStoreInsetFrameTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AccountStore/Blizzard_AccountStore.xml#L100)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AccountStore/Blizzard_AccountStore.xml#L99)
 --- child of AccountStoreFrame
 --- @class AccountStoreFrame_RightInset : Frame, AccountStoreInsetFrameTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AccountStore/Blizzard_AccountStore.xml#L106)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AccountStore/Blizzard_AccountStore.xml#L105)
 --- child of AccountStoreFrame
 --- @class AccountStoreFrame_LeftDisplay : Frame
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AccountStore/Blizzard_AccountStore.xml#L166)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AccountStore/Blizzard_AccountStore.xml#L165)
 --- child of AccountStoreFrame_RightDisplay_ShadowOverlay (created in template ShadowOverlayTemplate)
 --- @type Texture
 AccountStoreFrameTopLeft = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AccountStore/Blizzard_AccountStore.xml#L171)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AccountStore/Blizzard_AccountStore.xml#L170)
 --- child of AccountStoreFrame_RightDisplay_ShadowOverlay (created in template ShadowOverlayTemplate)
 --- @type Texture
 AccountStoreFrameTopRight = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AccountStore/Blizzard_AccountStore.xml#L179)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AccountStore/Blizzard_AccountStore.xml#L178)
 --- child of AccountStoreFrame_RightDisplay_ShadowOverlay (created in template ShadowOverlayTemplate)
 --- @type Texture
 AccountStoreFrameBottomLeft = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AccountStore/Blizzard_AccountStore.xml#L187)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AccountStore/Blizzard_AccountStore.xml#L186)
 --- child of AccountStoreFrame_RightDisplay_ShadowOverlay (created in template ShadowOverlayTemplate)
 --- @type Texture
 AccountStoreFrameBottomRight = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AccountStore/Blizzard_AccountStore.xml#L195)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AccountStore/Blizzard_AccountStore.xml#L194)
 --- child of AccountStoreFrame_RightDisplay_ShadowOverlay (created in template ShadowOverlayTemplate)
 --- @type Texture
 AccountStoreFrameTop = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AccountStore/Blizzard_AccountStore.xml#L201)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AccountStore/Blizzard_AccountStore.xml#L200)
 --- child of AccountStoreFrame_RightDisplay_ShadowOverlay (created in template ShadowOverlayTemplate)
 --- @type Texture
 AccountStoreFrameBottom = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AccountStore/Blizzard_AccountStore.xml#L207)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AccountStore/Blizzard_AccountStore.xml#L206)
 --- child of AccountStoreFrame_RightDisplay_ShadowOverlay (created in template ShadowOverlayTemplate)
 --- @type Texture
 AccountStoreFrameLeft = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AccountStore/Blizzard_AccountStore.xml#L213)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AccountStore/Blizzard_AccountStore.xml#L212)
 --- child of AccountStoreFrame_RightDisplay_ShadowOverlay (created in template ShadowOverlayTemplate)
 --- @type Texture
 AccountStoreFrameRight = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AccountStore/Blizzard_AccountStore.xml#L125)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AccountStore/Blizzard_AccountStore.xml#L124)
 --- child of AccountStoreFrame_RightDisplay
 --- @class AccountStoreFrame_RightDisplay_ShadowOverlay : Frame, ShadowOverlayTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AccountStore/Blizzard_AccountStore.xml#L119)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AccountStore/Blizzard_AccountStore.xml#L118)
 --- child of AccountStoreFrame
 --- @class AccountStoreFrame_RightDisplay : Frame
 --- @field ShadowOverlay AccountStoreFrame_RightDisplay_ShadowOverlay
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AccountStore/Blizzard_AccountStore.xml#L128)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AccountStore/Blizzard_AccountStore.xml#L127)
 --- child of AccountStoreFrame
 --- @class AccountStoreFrame_CategoryList : Frame, AccountStoreCategoryListTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AccountStore/Blizzard_AccountStore.xml#L135)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AccountStore/Blizzard_AccountStore.xml#L134)
 --- child of AccountStoreFrame
 --- @class AccountStoreFrame_StoreDisplay : Frame, AccountStoreItemDisplayTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AccountStore/Blizzard_AccountStore.xml#L85)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AccountStore/Blizzard_AccountStore.xml#L84)
 --- child of AccountStoreFrame
 --- @class AccountStoreFrame_PageText : FontString, GameFontHighlight
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AccountStore/Blizzard_AccountStore.xml#L633)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AccountStore/Blizzard_AccountStore.xml#L659)
 --- child of AccountStoreFrame (created in template PortraitFrameTemplate)
 --- @type PortraitFrameTemplate_CloseButton
 AccountStoreFrameCloseButton = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AccountStore/Blizzard_AccountStore.xml#L600)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AccountStore/Blizzard_AccountStore.xml#L626)
 --- child of AccountStoreFrame (created in template PortraitFrameTexturedBaseTemplate)
 --- @type Texture
 AccountStoreFrameBg = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AccountStore/Blizzard_AccountStore.xml#L78)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AccountStore/Blizzard_AccountStore.xml#L77)
 --- @class AccountStoreFrame : Frame, PortraitFrameTemplate, PingReceiverAttributeTemplate, AccountStoreMixin
 --- @field LeftInset AccountStoreFrame_LeftInset
 --- @field RightInset AccountStoreFrame_RightInset
@@ -142,11 +142,11 @@ AccountStoreFrame["CloseButton"] = AccountStoreFrameCloseButton -- inherited
 AccountStoreFrame["Bg"] = AccountStoreFrameBg -- inherited
 AccountStoreFrame["layoutType"] = "PortraitFrameTemplate" -- inherited
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AccountStore/Blizzard_AccountStore.xml#L167)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AccountStore/Blizzard_AccountStore.xml#L166)
 --- child of FullscreenAccountStoreContainer
 --- @class FullscreenAccountStoreContainer_LeaveStoreButton : Button, BigRedThreeSliceButtonTemplate, FullscreenLeaveAccountStoreButtonMixin
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AccountStore/Blizzard_AccountStore.xml#L149)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AccountStore/Blizzard_AccountStore.xml#L148)
 --- @class FullscreenAccountStoreContainer : Frame, FullscreenAccountStoreContainerMixin
 --- @field LeaveStoreButton FullscreenAccountStoreContainer_LeaveStoreButton
 --- @field FullscreenBackground Texture

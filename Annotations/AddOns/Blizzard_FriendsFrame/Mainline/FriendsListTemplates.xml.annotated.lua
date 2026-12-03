@@ -1,10 +1,10 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FriendsFrame/Mainline/FriendsListTemplates.xml#L3)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FriendsFrame/Mainline/FriendsListTemplates.xml#L2)
 --- Template
 --- @class FriendsListSocialViewTemplate : Frame, SocialUIContactsFrameTemplate, FriendsListSocialViewMixin
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FriendsFrame/Mainline/FriendsListTemplates.xml#L12)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FriendsFrame/Mainline/FriendsListTemplates.xml#L11)
 --- Template
 --- @class FriendsListSocialCardFavoriteDisplayTemplate : Frame, UserScaledFrameTemplate, FriendsListSocialCardFavoriteDisplayMixin
 --- @field baseWidth number # 19
@@ -14,11 +14,11 @@
 --- @field scaleWeight number # 0.5
 --- @field Icon Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FriendsFrame/Mainline/FriendsListTemplates.xml#L40)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FriendsFrame/Mainline/FriendsListTemplates.xml#L39)
 --- child of FriendsListSocialCardStateDisplayTemplate
 --- @class FriendsListSocialCardStateDisplayTemplate_FavoriteDisplay : Frame, FriendsListSocialCardFavoriteDisplayTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FriendsFrame/Mainline/FriendsListTemplates.xml#L31)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FriendsFrame/Mainline/FriendsListTemplates.xml#L30)
 --- Template
 --- @class FriendsListSocialCardStateDisplayTemplate : Frame, UserScaledFrameTemplate, FriendsListSocialCardStateDisplayMixin
 --- @field baseWidth number # 19
@@ -28,20 +28,20 @@
 --- @field scaleWeight number # 0.5
 --- @field FavoriteDisplay FriendsListSocialCardStateDisplayTemplate_FavoriteDisplay
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FriendsFrame/Mainline/FriendsListTemplates.xml#L48)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FriendsFrame/Mainline/FriendsListTemplates.xml#L47)
 --- Template
 --- @class FriendsListSocialCardGameIconHolderTemplate : Frame
 --- @field Icon Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FriendsFrame/Mainline/FriendsListTemplates.xml#L57)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FriendsFrame/Mainline/FriendsListTemplates.xml#L56)
 --- Template
 --- @class FriendsListSocialCardPartyButtonTemplate : Button, SocialCardActionButtonTemplate, FriendsListSocialCardPartyButtonMixin
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FriendsFrame/Mainline/FriendsListTemplates.xml#L75)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FriendsFrame/Mainline/FriendsListTemplates.xml#L74)
 --- child of FriendsListSocialCardRAFSummonButtonTemplate
 --- @class FriendsListSocialCardRAFSummonButtonTemplate_Cooldown : Cooldown, CooldownFrameTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FriendsFrame/Mainline/FriendsListTemplates.xml#L63)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FriendsFrame/Mainline/FriendsListTemplates.xml#L62)
 --- Template
 --- @class FriendsListSocialCardRAFSummonButtonTemplate : Button, SocialCardActionButtonTemplate, FriendsListSocialCardRAFSummonButtonMixin
 --- @field Cooldown FriendsListSocialCardRAFSummonButtonTemplate_Cooldown
@@ -54,36 +54,37 @@
 --- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FriendsFrame/Mainline/FriendsListTemplates.xml#L121)
 --- child of FriendsListSocialCardTemplate
 --- @class FriendsListSocialCardTemplate_PartyButton : Button, FriendsListSocialCardPartyButtonTemplate
+--- @field smartNavigationIgnored boolean # true
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FriendsFrame/Mainline/FriendsListTemplates.xml#L131)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FriendsFrame/Mainline/FriendsListTemplates.xml#L134)
 --- child of FriendsListSocialCardTemplate
 --- @class FriendsListSocialCardTemplate_GameIconHolder : Frame, FriendsListSocialCardGameIconHolderTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FriendsFrame/Mainline/FriendsListTemplates.xml#L141)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FriendsFrame/Mainline/FriendsListTemplates.xml#L144)
 --- child of FriendsListSocialCardTemplate
 --- @class FriendsListSocialCardTemplate_StateDisplay : Frame, FriendsListSocialCardStateDisplayTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FriendsFrame/Mainline/FriendsListTemplates.xml#L150)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FriendsFrame/Mainline/FriendsListTemplates.xml#L153)
 --- child of FriendsListSocialCardTemplate
 --- @class FriendsListSocialCardTemplate_FriendName : FontString, UserScaledFontHeader
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FriendsFrame/Mainline/FriendsListTemplates.xml#L155)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FriendsFrame/Mainline/FriendsListTemplates.xml#L158)
 --- child of FriendsListSocialCardTemplate
 --- @class FriendsListSocialCardTemplate_Name : FontString, UserScaledFontBody
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FriendsFrame/Mainline/FriendsListTemplates.xml#L160)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FriendsFrame/Mainline/FriendsListTemplates.xml#L163)
 --- child of FriendsListSocialCardTemplate
 --- @class FriendsListSocialCardTemplate_Level : FontString, UserScaledFontBody
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FriendsFrame/Mainline/FriendsListTemplates.xml#L166)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FriendsFrame/Mainline/FriendsListTemplates.xml#L169)
 --- child of FriendsListSocialCardTemplate
 --- @class FriendsListSocialCardTemplate_Class : FontString, UserScaledFontBody
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FriendsFrame/Mainline/FriendsListTemplates.xml#L173)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FriendsFrame/Mainline/FriendsListTemplates.xml#L176)
 --- child of FriendsListSocialCardTemplate
 --- @class FriendsListSocialCardTemplate_Location : FontString, UserScaledFontBody
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FriendsFrame/Mainline/FriendsListTemplates.xml#L93)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FriendsFrame/Mainline/FriendsListTemplates.xml#L92)
 --- Template
 --- @class FriendsListSocialCardTemplate : Button, FriendsListSocialCardMixin
 --- @field baseHeight number # 70
@@ -99,6 +100,7 @@
 --- @field lineSpacing number # 4
 --- @field secondaryTextIndent number # 1
 --- @field stateDisplayXOffset number # 2
+--- @field buttonContext string # ButtonContext_FriendsListCard
 --- @field PresenceHolder FriendsListSocialCardTemplate_PresenceHolder
 --- @field PartyButton FriendsListSocialCardTemplate_PartyButton
 --- @field GameIconHolder FriendsListSocialCardTemplate_GameIconHolder

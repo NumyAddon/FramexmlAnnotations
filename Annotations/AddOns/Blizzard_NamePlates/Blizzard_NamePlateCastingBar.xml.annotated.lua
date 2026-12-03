@@ -1,18 +1,18 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_NamePlates/Blizzard_NamePlateCastingBar.xml#L37)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_NamePlates/Blizzard_NamePlateCastingBar.xml#L36)
 --- child of NamePlateCastingBarTemplate
 --- @class NamePlateCastingBarTemplate_Text : FontString, SystemFont_NamePlateCastBar
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_NamePlates/Blizzard_NamePlateCastingBar.xml#L42)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_NamePlates/Blizzard_NamePlateCastingBar.xml#L41)
 --- child of NamePlateCastingBarTemplate
 --- @class NamePlateCastingBarTemplate_CastTargetNameText : FontString, SystemFont_NamePlateCastBar
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_NamePlates/Blizzard_NamePlateCastingBar.xml#L67)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_NamePlates/Blizzard_NamePlateCastingBar.xml#L66)
 --- child of NamePlateCastingBarTemplate
 --- @class NamePlateCastingBarTemplate_ImportantCastFlashAnim : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_NamePlates/Blizzard_NamePlateCastingBar.xml#L4)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_NamePlates/Blizzard_NamePlateCastingBar.xml#L3)
 --- Template
 --- @class NamePlateCastingBarTemplate : StatusBar, CastingBarFrameAnimsTemplate, NamePlateCastingBarMixin
 --- @field HideIconWhenNotInterruptible boolean # true

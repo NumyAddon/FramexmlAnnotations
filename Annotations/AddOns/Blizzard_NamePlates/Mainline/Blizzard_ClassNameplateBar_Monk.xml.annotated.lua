@@ -1,6 +1,6 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_NamePlates/Mainline/Blizzard_ClassNameplateBar_Monk.xml#L4)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_NamePlates/Mainline/Blizzard_ClassNameplateBar_Monk.xml#L3)
 --- @class ClassNameplateBarWindwalkerMonkFrame : Frame, MonkHarmonyBarFrameTemplate, ClassNameplateBarFrame, ClassNameplateBar, ClassNameplateBarWindwalkerMonk
 --- @field resourceBarMixin any # ClassNameplateBar
 --- @field unit string # player
@@ -13,8 +13,7 @@ ClassNameplateBarWindwalkerMonkFrame["powerToken"] = "CHI" -- inherited
 ClassNameplateBarWindwalkerMonkFrame["powerToken2"] = "DARK_FORCE" -- inherited
 ClassNameplateBarWindwalkerMonkFrame["powerType"] = Enum.PowerType.Chi -- inherited
 ClassNameplateBarWindwalkerMonkFrame["resourcePointTemplate"] = "MonkLightEnergyTemplate" -- inherited
-ClassNameplateBarWindwalkerMonkFrame["resourcePointSetupFunc"] = MonkLightEnergyMixin.Setup -- inherited
-ClassNameplateBarWindwalkerMonkFrame["resourcePointReleaseFunc"] = MonkLightEnergyMixin.OnRelease -- inherited
+ClassNameplateBarWindwalkerMonkFrame["resourcePointMixin"] = MonkLightEnergyMixin -- inherited
 ClassNameplateBarWindwalkerMonkFrame["spacing"] = 2 -- inherited
 ClassNameplateBarWindwalkerMonkFrame["class"] = "MONK" -- inherited
 ClassNameplateBarWindwalkerMonkFrame["spec"] = SPEC_MONK_WINDWALKER -- inherited
@@ -29,7 +28,7 @@ ClassNameplateBarWindwalkerMonkFrame["isManagedFrame"] = true -- inherited
 ClassNameplateBarWindwalkerMonkFrame["showBarFunc"] = ClassNameplateBar.ShowNameplateBar -- inherited
 ClassNameplateBarWindwalkerMonkFrame["hideBarFunc"] = ClassNameplateBar.HideNameplateBar -- inherited
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_NamePlates/Mainline/Blizzard_ClassNameplateBar_Monk.xml#L13)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_NamePlates/Mainline/Blizzard_ClassNameplateBar_Monk.xml#L12)
 --- @class ClassNameplateBrewmasterBarFrame : StatusBar, ClassNameplateAlternatePowerBarBaseTemplate, MonkStaggerBarTemplate, ClassNameplateBarBrewmasterMonk
 --- @field scale string # 1
 --- @field unit string # player

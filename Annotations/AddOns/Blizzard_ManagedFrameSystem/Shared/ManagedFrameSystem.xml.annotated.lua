@@ -1,11 +1,11 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ManagedFrameSystem/Shared/ManagedFrameSystem.xml#L3)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ManagedFrameSystem/Shared/ManagedFrameSystem.xml#L2)
 --- Template
 --- @class ManagedFrameTemplate : Frame, ManagedFrameMixin
 --- @field isManagedFrame boolean # true
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ManagedFrameSystem/Shared/ManagedFrameSystem.xml#L13)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ManagedFrameSystem/Shared/ManagedFrameSystem.xml#L12)
 --- Template
 --- @class BottomManagedFrameTemplate : Frame, ManagedFrameTemplate
 --- @field layoutParent any # BottomManagedFrameContainer
@@ -14,7 +14,7 @@
 --- @field ignoreInLayoutWhenActionBarIsOverriden boolean # false
 --- @field isBottomManagedFrame boolean # true
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ManagedFrameSystem/Shared/ManagedFrameSystem.xml#L23)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ManagedFrameSystem/Shared/ManagedFrameSystem.xml#L22)
 --- Template
 --- @class RightManagedFrameTemplate : Frame, ManagedFrameTemplate
 --- @field layoutParent any # RightManagedFrameContainer
@@ -22,13 +22,13 @@
 --- @field hideWhenActionBarIsOverriden boolean # false
 --- @field isRightManagedFrame boolean # true
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ManagedFrameSystem/Shared/ManagedFrameSystem.xml#L37)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ManagedFrameSystem/Shared/ManagedFrameSystem.xml#L36)
 --- child of ManagedFrameContainerBaseTemplate
 --- @class ManagedFrameContainerBaseTemplate_BottomManagedLayoutContainer : Frame, HorizontalLayoutFrame
 --- @field layoutIndex number # 500
 --- @field spacing number # 12
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ManagedFrameSystem/Shared/ManagedFrameSystem.xml#L32)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ManagedFrameSystem/Shared/ManagedFrameSystem.xml#L31)
 --- Template
 --- @class ManagedFrameContainerBaseTemplate : Frame, VerticalLayoutFrame, ManagedFrameContainerMixin
 --- @field respectChildScale boolean # true

@@ -1,15 +1,15 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/QuestSession.xml#L12)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/QuestSession.xml#L11)
 --- child of QuestSessionMemberTemplate
 --- @class QuestSessionMemberTemplate_Name : FontString, GameFontNormal
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/QuestSession.xml#L27)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/QuestSession.xml#L26)
 --- child of QuestSessionMemberTemplate
 --- @class QuestSessionMemberTemplate_ShadowIcon : Texture
 --- @field ignoreInLayout boolean # true
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/QuestSession.xml#L3)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/QuestSession.xml#L2)
 --- Template
 --- @class QuestSessionMemberTemplate : Frame, QuestSessionMemberMixin
 --- @field PortraitRing Texture
@@ -18,25 +18,25 @@
 --- @field ShadowIcon QuestSessionMemberTemplate_ShadowIcon
 --- @field Portrait Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/QuestSession.xml#L47)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/QuestSession.xml#L46)
 --- Template
 --- @class QuestSessionDialogButtonTemplate : Button, StaticPopupButtonTemplate, QuestSessionDialogButtonMixin
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/QuestSession.xml#L57)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/QuestSession.xml#L56)
 --- Template
 --- @class QuestSessionDialogMinimizeButtonTemplate : Button, UIPanelHideButtonNoScripts, QuestSessionDialogMinimizeButtonMixin
 --- @field ignoreInLayout boolean # true
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/QuestSession.xml#L71)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/QuestSession.xml#L70)
 --- child of QuestSessionDialogButtonContainerTemplate
 --- @class QuestSessionDialogButtonContainerTemplate_Confirm : Button, QuestSessionDialogButtonTemplate
 --- @field isConfirm boolean # true
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/QuestSession.xml#L79)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/QuestSession.xml#L78)
 --- child of QuestSessionDialogButtonContainerTemplate
 --- @class QuestSessionDialogButtonContainerTemplate_Decline : Button, QuestSessionDialogButtonTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/QuestSession.xml#L66)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/QuestSession.xml#L65)
 --- Template
 --- @class QuestSessionDialogButtonContainerTemplate : Frame, ResizeLayoutFrame
 --- @field heightPadding number # 20
@@ -44,52 +44,52 @@
 --- @field Decline QuestSessionDialogButtonContainerTemplate_Decline
 --- @field Buttons table<number, QuestSessionDialogButtonContainerTemplate_Confirm | QuestSessionDialogButtonContainerTemplate_Decline>
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/QuestSession.xml#L95)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/QuestSession.xml#L94)
 --- child of QuestSessionDialogTitleTemplate
 --- @class QuestSessionDialogTitleTemplate_Text : FontString, GameFontHighlightLeft
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/QuestSession.xml#L87)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/QuestSession.xml#L86)
 --- Template
 --- @class QuestSessionDialogTitleTemplate : Frame, ResizeLayoutFrame, QuestSessionDialogTitleMixin
 --- @field Icon Texture
 --- @field Text QuestSessionDialogTitleTemplate_Text
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/QuestSession.xml#L104)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/QuestSession.xml#L103)
 --- Template
 --- @class QuestSessionDialogBodyTemplate : Frame, QuestSessionDialogTitleTemplate, QuestSessionDialogBodyMixin
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/QuestSession.xml#L141)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/QuestSession.xml#L140)
 --- child of QuestSessionDialogTemplate
 --- @class QuestSessionDialogTemplate_Border : Frame, DialogBorderTemplate
 --- @field ignoreInLayout boolean # true
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/QuestSession.xml#L146)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/QuestSession.xml#L145)
 --- child of QuestSessionDialogTemplate
 --- @class QuestSessionDialogTemplate_Title : Frame, QuestSessionDialogTitleTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/QuestSession.xml#L151)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/QuestSession.xml#L150)
 --- child of QuestSessionDialogTemplate
 --- @class QuestSessionDialogTemplate_PlayerContainer : Frame, ResizeLayoutFrame
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/QuestSession.xml#L172)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/QuestSession.xml#L171)
 --- child of QuestSessionDialogTemplate
 --- @class QuestSessionDialogTemplate_Body : Frame, QuestSessionDialogBodyTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/QuestSession.xml#L177)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/QuestSession.xml#L176)
 --- child of QuestSessionDialogTemplate
 --- @class QuestSessionDialogTemplate_ButtonContainer : Frame, QuestSessionDialogButtonContainerTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/QuestSession.xml#L120)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/QuestSession.xml#L119)
 --- child of QuestSessionDialogTemplate
 --- @class QuestSessionDialogTemplate_BG : Texture
 --- @field ignoreInLayout boolean # true
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/QuestSession.xml#L159)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/QuestSession.xml#L158)
 --- child of QuestSessionDialogTemplate
 --- @class QuestSessionDialogTemplate_Divider : Texture
 --- @field ignoreInLayout boolean # true
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/QuestSession.xml#L106)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/QuestSession.xml#L105)
 --- Template
 --- Adds itself to the parent inside the array `SessionManagementDialogs`
 --- @class QuestSessionDialogTemplate : Frame, ResizeLayoutFrame, QuestSessionDialogMixin
@@ -104,23 +104,23 @@
 --- @field InvisibleRule Texture
 --- @field Divider QuestSessionDialogTemplate_Divider
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/QuestSession.xml#L193)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/QuestSession.xml#L192)
 --- child of QuestSessionDialogMinimizeTemplate
 --- @class QuestSessionDialogMinimizeTemplate_MinimizeButton : Button, QuestSessionDialogMinimizeButtonTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/QuestSession.xml#L191)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/QuestSession.xml#L190)
 --- Template
 --- @class QuestSessionDialogMinimizeTemplate : Frame, QuestSessionDialogTemplate
 --- @field MinimizeButton QuestSessionDialogMinimizeTemplate_MinimizeButton
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/QuestSession.xml#L203)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/QuestSession.xml#L202)
 --- child of QuestSessionManager
 --- @class QuestSessionManager_CheckStartDialog : Frame, QuestSessionDialogTemplate, QuestSessionCheckStartDialogMixin
 --- @field confirmText any # QUEST_SESSION_CHECK_START_SESSION_BUTTON
 --- @field cancelText any # CANCEL
 --- @field requiresValidateDialog boolean # true
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/QuestSession.xml#L211)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/QuestSession.xml#L210)
 --- child of QuestSessionManager
 --- @class QuestSessionManager_StartDialog : Frame, QuestSessionDialogMinimizeTemplate, QuestSessionStartDialogMixin
 --- @field confirmText any # QUEST_SESSION_I_AM_READY
@@ -128,37 +128,37 @@
 --- @field showDivider boolean # true
 --- @field requiresValidateDialog boolean # true
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/QuestSession.xml#L223)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/QuestSession.xml#L222)
 --- child of QuestSessionManager
 --- @class QuestSessionManager_CheckStopDialog : Frame, QuestSessionDialogTemplate, QuestSessionCheckStopDialogMixin
 --- @field confirmText any # QUEST_SESSION_CHECK_STOP_DIALOG_CONFIRM
 --- @field cancelText any # CANCEL
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/QuestSession.xml#L230)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/QuestSession.xml#L229)
 --- child of QuestSessionManager
 --- @class QuestSessionManager_CheckLeavePartyDialog : Frame, QuestSessionDialogTemplate, QuestSessionCheckLeavePartyDialogMixin
 --- @field confirmText any # QUEST_SESSION_CHECK_LEAVE_PARTY_CONFIRM
 --- @field cancelText any # CANCEL
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/QuestSession.xml#L237)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/QuestSession.xml#L236)
 --- child of QuestSessionManager
 --- @class QuestSessionManager_CheckConvertToRaidDialog : Frame, QuestSessionDialogTemplate, QuestSessionCheckConvertToRaidDialogMixin
 --- @field confirmText any # QUEST_SESSION_CHECK_CONVERT_TO_RAID_CONFIRM
 --- @field cancelText any # CANCEL
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/QuestSession.xml#L245)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/QuestSession.xml#L244)
 --- child of QuestSessionManager
 --- @class QuestSessionManager_ConfirmJoinGroupRequestDialog : Frame, QuestSessionDialogTemplate, ConfirmJoinGroupRequestDialogMixin
 --- @field confirmText any # ACCEPT
 --- @field cancelText any # CANCEL
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/QuestSession.xml#L253)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/QuestSession.xml#L252)
 --- child of QuestSessionManager
 --- @class QuestSessionManager_ConfirmInviteToGroupDialog : Frame, QuestSessionDialogTemplate, ConfirmInviteToGroupDialogMixin
 --- @field confirmText any # QUEST_SESSION_CHECK_DIRECT_GROUP_INVITE_CONFIRM_BUTTON
 --- @field cancelText any # CANCEL
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/QuestSession.xml#L261)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/QuestSession.xml#L260)
 --- child of QuestSessionManager
 --- @class QuestSessionManager_ConfirmInviteToGroupReceivedDialog : Frame, QuestSessionDialogTemplate, ConfirmInviteToGroupReceivedDialogMixin
 --- @field minimumWidth number # 0
@@ -166,7 +166,7 @@
 --- @field confirmText any # ACCEPT
 --- @field cancelText any # DECLINE
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/QuestSession.xml#L274)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/QuestSession.xml#L273)
 --- child of QuestSessionManager
 --- @class QuestSessionManager_ConfirmRequestToJoinGroupDialog : Frame, QuestSessionDialogTemplate, ConfirmRequestToJoinGroupDialogMixin
 --- @field minimumWidth number # 0
@@ -174,7 +174,7 @@
 --- @field confirmText any # ACCEPT
 --- @field cancelText any # DECLINE
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/QuestSession.xml#L284)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/QuestSession.xml#L283)
 --- child of QuestSessionManager
 --- @class QuestSessionManager_ConfirmBNJoinGroupRequestDialog : Frame, QuestSessionDialogTemplate, ConfirmBNJoinGroupRequestDialogMixin
 --- @field minimumWidth number # 0
@@ -182,7 +182,7 @@
 --- @field confirmText any # ACCEPT
 --- @field cancelText any # CANCEL
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/QuestSession.xml#L294)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/QuestSession.xml#L293)
 --- child of QuestSessionManager
 --- @class QuestSessionManager_ConfirmInviteTravelPassConfirmationDialog : Frame, QuestSessionDialogTemplate, ConfirmInviteTravelPassConfirmationDialogMixin
 --- @field minimumWidth number # 0
@@ -190,7 +190,7 @@
 --- @field confirmText any # ACCEPT
 --- @field cancelText any # CANCEL
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/QuestSession.xml#L201)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/QuestSession.xml#L200)
 --- @class QuestSessionManager : Frame, QuestSessionManagerMixin
 --- @field CheckStartDialog QuestSessionManager_CheckStartDialog
 --- @field StartDialog QuestSessionManager_StartDialog

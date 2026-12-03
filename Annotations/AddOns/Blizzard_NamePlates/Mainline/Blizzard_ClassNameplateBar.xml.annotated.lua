@@ -1,6 +1,6 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_NamePlates/Mainline/Blizzard_ClassNameplateBar.xml#L4)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_NamePlates/Mainline/Blizzard_ClassNameplateBar.xml#L3)
 --- Template
 --- Adds itself to the parent with key `NameplateBar`
 --- @class ClassNameplateBarFrame : Frame
@@ -8,19 +8,19 @@
 --- @field showBarFunc any # ClassNameplateBar.ShowNameplateBar
 --- @field hideBarFunc any # ClassNameplateBar.HideNameplateBar
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_NamePlates/Mainline/Blizzard_ClassNameplateBar.xml#L35)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_NamePlates/Mainline/Blizzard_ClassNameplateBar.xml#L34)
 --- child of ClassNameplateManaBarFrame
 --- @class ClassNameplateManaBarFrame_Border : Frame, NamePlateSecondaryBarBorderTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_NamePlates/Mainline/Blizzard_ClassNameplateBar.xml#L36)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_NamePlates/Mainline/Blizzard_ClassNameplateBar.xml#L35)
 --- child of ClassNameplateManaBarFrame
 --- @class ClassNameplateManaBarFrame_FeedbackFrame : Frame, BuilderSpenderFrame
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_NamePlates/Mainline/Blizzard_ClassNameplateBar.xml#L37)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_NamePlates/Mainline/Blizzard_ClassNameplateBar.xml#L36)
 --- child of ClassNameplateManaBarFrame
 --- @class ClassNameplateManaBarFrame_FullPowerFrame : Frame, FullResourcePulseFrame
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_NamePlates/Mainline/Blizzard_ClassNameplateBar.xml#L17)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_NamePlates/Mainline/Blizzard_ClassNameplateBar.xml#L16)
 --- @class ClassNameplateManaBarFrame : StatusBar, ClassNameplateBar, ClassNameplateManaBar
 --- @field scale string # 1
 --- @field Border ClassNameplateManaBarFrame_Border

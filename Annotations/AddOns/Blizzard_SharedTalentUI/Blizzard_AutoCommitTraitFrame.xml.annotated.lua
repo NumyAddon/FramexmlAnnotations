@@ -1,10 +1,10 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedTalentUI/Blizzard_AutoCommitTraitFrame.xml#L14)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedTalentUI/Blizzard_AutoCommitTraitFrame.xml#L13)
 --- child of AutoCommitTraitFrameTemplate
 --- @class AutoCommitTraitFrameTemplate_FxModelScene : ModelScene, ScriptAnimatedModelSceneTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedTalentUI/Blizzard_AutoCommitTraitFrame.xml#L4)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedTalentUI/Blizzard_AutoCommitTraitFrame.xml#L3)
 --- Template
 --- @class AutoCommitTraitFrameTemplate : Frame, TalentFrameBaseTemplate, AutoCommitTraitFrameMixin
 --- @field disabledOverlayAlpha number # 0

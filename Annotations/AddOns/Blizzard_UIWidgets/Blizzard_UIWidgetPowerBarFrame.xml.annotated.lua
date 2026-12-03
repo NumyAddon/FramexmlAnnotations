@@ -1,6 +1,6 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIWidgets/Blizzard_UIWidgetPowerBarFrame.xml#L3)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIWidgets/Blizzard_UIWidgetPowerBarFrame.xml#L2)
 --- @class UIWidgetPowerBarContainerFrame : Frame, UIWidgetContainerTemplate, UIWidgetPowerBarContainerMixin
 --- @field layoutIndex number # 5
 --- @field align string # center

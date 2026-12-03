@@ -1,23 +1,23 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorCustomizationPetTemplates.xml#L40)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorCustomizationPetTemplates.xml#L39)
 --- child of CustomizeDecorPetFrameTemplate
 --- @class CustomizeDecorPetFrameTemplate_SearchBox : EditBox, SearchBoxTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorCustomizationPetTemplates.xml#L48)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorCustomizationPetTemplates.xml#L47)
 --- child of CustomizeDecorPetFrameTemplate
 --- @class CustomizeDecorPetFrameTemplate_Filters : DropdownButton, WowStyle1FilterDropdownTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorCustomizationPetTemplates.xml#L70)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorCustomizationPetTemplates.xml#L69)
 --- child of CustomizeDecorPetFrameTemplate_OptionsContainer
 --- @class CustomizeDecorPetFrameTemplate_OptionsContainer_ScrollBox : Frame, WowScrollBoxList
 --- @field wheelPanScalar number # 1
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorCustomizationPetTemplates.xml#L80)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorCustomizationPetTemplates.xml#L79)
 --- child of CustomizeDecorPetFrameTemplate_OptionsContainer
 --- @class CustomizeDecorPetFrameTemplate_OptionsContainer_ScrollBar : EventFrame, MinimalScrollBar
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorCustomizationPetTemplates.xml#L56)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorCustomizationPetTemplates.xml#L55)
 --- child of CustomizeDecorPetFrameTemplate
 --- @class CustomizeDecorPetFrameTemplate_OptionsContainer : Frame
 --- @field horizontalSpacing number # 5
@@ -29,17 +29,17 @@
 --- @field ScrollBox CustomizeDecorPetFrameTemplate_OptionsContainer_ScrollBox
 --- @field ScrollBar CustomizeDecorPetFrameTemplate_OptionsContainer_ScrollBar
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorCustomizationPetTemplates.xml#L90)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorCustomizationPetTemplates.xml#L89)
 --- child of CustomizeDecorPetFrameTemplate
 --- @class CustomizeDecorPetFrameTemplate_LoadingSpinner : Frame, SpinnerTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorCustomizationPetTemplates.xml#L97)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorCustomizationPetTemplates.xml#L96)
 --- child of CustomizeDecorPetFrameTemplate
 --- @class CustomizeDecorPetFrameTemplate_CollapseButton : Button
 --- @field Icon Texture
 --- @field OverlayIcon Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorCustomizationPetTemplates.xml#L4)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorCustomizationPetTemplates.xml#L3)
 --- Template
 --- @class CustomizeDecorPetFrameTemplate : Frame, CustomizeDecorPetFrameMixin
 --- @field InputBlocker Button
@@ -52,23 +52,23 @@
 --- @field HeaderBackground Texture
 --- @field CornerBorder Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorCustomizationPetTemplates.xml#L137)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorCustomizationPetTemplates.xml#L136)
 --- child of DecorPetCustomizationTemplate_AssignPetContainer
 --- @class DecorPetCustomizationTemplate_AssignPetContainer_AssignPetText : FontString, GameFontHighlight
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorCustomizationPetTemplates.xml#L142)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorCustomizationPetTemplates.xml#L141)
 --- child of DecorPetCustomizationTemplate_AssignPetContainer
 --- @class DecorPetCustomizationTemplate_AssignPetContainer_PetCustomName : FontString, GameFontHighlight
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorCustomizationPetTemplates.xml#L147)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorCustomizationPetTemplates.xml#L146)
 --- child of DecorPetCustomizationTemplate_AssignPetContainer
 --- @class DecorPetCustomizationTemplate_AssignPetContainer_PetName : FontString, GameFontNormalSmall
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorCustomizationPetTemplates.xml#L160)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorCustomizationPetTemplates.xml#L159)
 --- child of DecorPetCustomizationTemplate_AssignPetContainer
 --- @class DecorPetCustomizationTemplate_AssignPetContainer_PetApplyDescription : FontString, GameFontNormalSmall
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorCustomizationPetTemplates.xml#L124)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorCustomizationPetTemplates.xml#L123)
 --- child of DecorPetCustomizationTemplate
 --- @class DecorPetCustomizationTemplate_AssignPetContainer : Frame
 --- @field PetIconSlot Texture
@@ -78,26 +78,26 @@
 --- @field PetIcon Texture
 --- @field PetApplyDescription DecorPetCustomizationTemplate_AssignPetContainer_PetApplyDescription
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorCustomizationPetTemplates.xml#L170)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorCustomizationPetTemplates.xml#L169)
 --- child of DecorPetCustomizationTemplate
 --- @class DecorPetCustomizationTemplate_BehaviorDropdown : DropdownButton, WowStyle2DropdownTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorCustomizationPetTemplates.xml#L179)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorCustomizationPetTemplates.xml#L178)
 --- child of DecorPetCustomizationTemplate
 --- @class DecorPetCustomizationTemplate_BehaviorLabel : FontString, GameFontHighlight
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorCustomizationPetTemplates.xml#L121)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorCustomizationPetTemplates.xml#L120)
 --- Template
 --- @class DecorPetCustomizationTemplate : Frame, DecorPetCustomizationMixin
 --- @field AssignPetContainer DecorPetCustomizationTemplate_AssignPetContainer
 --- @field BehaviorDropdown DecorPetCustomizationTemplate_BehaviorDropdown
 --- @field BehaviorLabel DecorPetCustomizationTemplate_BehaviorLabel
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorCustomizationPetTemplates.xml#L217)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorCustomizationPetTemplates.xml#L216)
 --- child of HousingPetEntryTemplate
 --- @class HousingPetEntryTemplate_ModelScene : ModelScene, NonInteractableModelSceneMixinTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorCustomizationPetTemplates.xml#L191)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HouseEditor/Blizzard_HouseEditorCustomizationPetTemplates.xml#L190)
 --- Template
 --- @class HousingPetEntryTemplate : Button, HousingPetEntryMixin
 --- @field backgroundDefault string # house-chest-list-Item-default

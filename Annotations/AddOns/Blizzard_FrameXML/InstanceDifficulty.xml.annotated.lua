@@ -1,46 +1,46 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/InstanceDifficulty.xml#L13)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/InstanceDifficulty.xml#L12)
 --- child of InstanceDifficultyTemplate_Default
 --- @class InstanceDifficultyTemplate_Default_Background : Texture
 --- @field ignoreInLayout boolean # true
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/InstanceDifficulty.xml#L23)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/InstanceDifficulty.xml#L22)
 --- child of InstanceDifficultyTemplate_Default
 --- @class InstanceDifficultyTemplate_Default_Border : Texture
 --- @field ignoreInLayout boolean # true
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/InstanceDifficulty.xml#L31)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/InstanceDifficulty.xml#L30)
 --- child of InstanceDifficultyTemplate_Default
 --- @class InstanceDifficultyTemplate_Default_NormalTexture : Texture
 --- @field layoutIndex number # 0
 --- @field align string # center
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/InstanceDifficulty.xml#L37)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/InstanceDifficulty.xml#L36)
 --- child of InstanceDifficultyTemplate_Default
 --- @class InstanceDifficultyTemplate_Default_HeroicTexture : Texture
 --- @field layoutIndex number # 1
 --- @field align string # center
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/InstanceDifficulty.xml#L43)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/InstanceDifficulty.xml#L42)
 --- child of InstanceDifficultyTemplate_Default
 --- @class InstanceDifficultyTemplate_Default_MythicTexture : Texture
 --- @field layoutIndex number # 2
 --- @field align string # center
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/InstanceDifficulty.xml#L49)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/InstanceDifficulty.xml#L48)
 --- child of InstanceDifficultyTemplate_Default
 --- @class InstanceDifficultyTemplate_Default_WalkInTexture : Texture
 --- @field layoutIndex number # 3
 --- @field align string # center
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/InstanceDifficulty.xml#L55)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/InstanceDifficulty.xml#L54)
 --- child of InstanceDifficultyTemplate_Default
 --- @class InstanceDifficultyTemplate_Default_Text : FontString, GameFontNormalSmall
 --- @field layoutIndex number # 4
 --- @field align string # center
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/InstanceDifficulty.xml#L6)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/InstanceDifficulty.xml#L5)
 --- child of InstanceDifficultyTemplate
 --- @class InstanceDifficultyTemplate_Default : Frame, VerticalLayoutFrame
 --- @field topPadding number # 4
@@ -54,43 +54,43 @@
 --- @field Text InstanceDifficultyTemplate_Default_Text
 --- @field DifficultyTextures table<number, InstanceDifficultyTemplate_Default_NormalTexture | InstanceDifficultyTemplate_Default_HeroicTexture | InstanceDifficultyTemplate_Default_MythicTexture | InstanceDifficultyTemplate_Default_WalkInTexture>
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/InstanceDifficulty.xml#L106)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/InstanceDifficulty.xml#L105)
 --- child of InstanceDifficultyTemplate_Guild_Instance
 --- @class InstanceDifficultyTemplate_Guild_Instance_NormalTexture : Texture
 --- @field layoutIndex number # 0
 --- @field align string # center
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/InstanceDifficulty.xml#L112)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/InstanceDifficulty.xml#L111)
 --- child of InstanceDifficultyTemplate_Guild_Instance
 --- @class InstanceDifficultyTemplate_Guild_Instance_HeroicTexture : Texture
 --- @field layoutIndex number # 1
 --- @field align string # center
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/InstanceDifficulty.xml#L118)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/InstanceDifficulty.xml#L117)
 --- child of InstanceDifficultyTemplate_Guild_Instance
 --- @class InstanceDifficultyTemplate_Guild_Instance_MythicTexture : Texture
 --- @field layoutIndex number # 2
 --- @field align string # center
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/InstanceDifficulty.xml#L124)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/InstanceDifficulty.xml#L123)
 --- child of InstanceDifficultyTemplate_Guild_Instance
 --- @class InstanceDifficultyTemplate_Guild_Instance_ChallengeModeTexture : Texture
 --- @field layoutIndex number # 3
 --- @field align string # center
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/InstanceDifficulty.xml#L131)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/InstanceDifficulty.xml#L130)
 --- child of InstanceDifficultyTemplate_Guild_Instance
 --- @class InstanceDifficultyTemplate_Guild_Instance_WalkInTexture : Texture
 --- @field layoutIndex number # 4
 --- @field align string # center
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/InstanceDifficulty.xml#L137)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/InstanceDifficulty.xml#L136)
 --- child of InstanceDifficultyTemplate_Guild_Instance
 --- @class InstanceDifficultyTemplate_Guild_Instance_Text : FontString, GameFontNormalSmall
 --- @field layoutIndex number # 5
 --- @field align string # center
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/InstanceDifficulty.xml#L98)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/InstanceDifficulty.xml#L97)
 --- child of InstanceDifficultyTemplate_Guild
 --- @class InstanceDifficultyTemplate_Guild_Instance : Frame, HorizontalLayoutFrame
 --- @field spacing number # 1
@@ -104,23 +104,23 @@
 --- @field Text InstanceDifficultyTemplate_Guild_Instance_Text
 --- @field DifficultyTextures table<number, InstanceDifficultyTemplate_Guild_Instance_NormalTexture | InstanceDifficultyTemplate_Guild_Instance_HeroicTexture | InstanceDifficultyTemplate_Guild_Instance_MythicTexture | InstanceDifficultyTemplate_Guild_Instance_ChallengeModeTexture | InstanceDifficultyTemplate_Guild_Instance_WalkInTexture>
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/InstanceDifficulty.xml#L70)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/InstanceDifficulty.xml#L69)
 --- child of InstanceDifficultyTemplate_Guild
 --- @class InstanceDifficultyTemplate_Guild_Background : Texture
 --- @field ignoreInLayout boolean # true
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/InstanceDifficulty.xml#L80)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/InstanceDifficulty.xml#L79)
 --- child of InstanceDifficultyTemplate_Guild
 --- @class InstanceDifficultyTemplate_Guild_Border : Texture
 --- @field ignoreInLayout boolean # true
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/InstanceDifficulty.xml#L88)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/InstanceDifficulty.xml#L87)
 --- child of InstanceDifficultyTemplate_Guild
 --- @class InstanceDifficultyTemplate_Guild_Emblem : Texture
 --- @field layoutIndex number # 1
 --- @field align string # center
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/InstanceDifficulty.xml#L64)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/InstanceDifficulty.xml#L63)
 --- child of InstanceDifficultyTemplate
 --- @class InstanceDifficultyTemplate_Guild : Frame, VerticalLayoutFrame, GuildInstanceDifficultyMixin
 --- @field topPadding number # 4
@@ -129,14 +129,14 @@
 --- @field Border InstanceDifficultyTemplate_Guild_Border
 --- @field Emblem InstanceDifficultyTemplate_Guild_Emblem
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/InstanceDifficulty.xml#L152)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/InstanceDifficulty.xml#L151)
 --- child of InstanceDifficultyTemplate
 --- @class InstanceDifficultyTemplate_ChallengeMode : Frame
 --- @field Background Texture
 --- @field Border Texture
 --- @field ChallengeModeTexture Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/InstanceDifficulty.xml#L3)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/InstanceDifficulty.xml#L2)
 --- Template
 --- @class InstanceDifficultyTemplate : Frame, InstanceDifficultyMixin
 --- @field Default InstanceDifficultyTemplate_Default

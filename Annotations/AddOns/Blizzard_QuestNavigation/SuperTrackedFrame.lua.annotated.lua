@@ -22,26 +22,26 @@ function SuperTrackedFrameMixin:PingNavFrame() end
 --- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_QuestNavigation/SuperTrackedFrame.lua#L200)
 function SuperTrackedFrameMixin:UpdateDistanceText() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_QuestNavigation/SuperTrackedFrame.lua#L212)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_QuestNavigation/SuperTrackedFrame.lua#L216)
 function SuperTrackedFrameMixin:UpdateIconSize() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_QuestNavigation/SuperTrackedFrame.lua#L228)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_QuestNavigation/SuperTrackedFrame.lua#L232)
 function SuperTrackedFrameMixin:UpdateIcon() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_QuestNavigation/SuperTrackedFrame.lua#L272)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_QuestNavigation/SuperTrackedFrame.lua#L276)
 function SuperTrackedFrameMixin:ShouldClearSuperTrackWhenDestinationReached(isWaypoint) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_QuestNavigation/SuperTrackedFrame.lua#L281)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_QuestNavigation/SuperTrackedFrame.lua#L285)
 function SuperTrackedFrameMixin:OnDestinationReached(isWaypoint) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_QuestNavigation/SuperTrackedFrame.lua#L289)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_QuestNavigation/SuperTrackedFrame.lua#L293)
 function SuperTrackedFrameMixin:InitializeNavigationFrame() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_QuestNavigation/SuperTrackedFrame.lua#L301)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_QuestNavigation/SuperTrackedFrame.lua#L305)
 function SuperTrackedFrameMixin:SetEllipticalRadii(major, minor) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_QuestNavigation/SuperTrackedFrame.lua#L309)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_QuestNavigation/SuperTrackedFrame.lua#L313)
 function SuperTrackedFrameMixin:CheckInitializeNavigationFrame() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_QuestNavigation/SuperTrackedFrame.lua#L315)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_QuestNavigation/SuperTrackedFrame.lua#L319)
 function SuperTrackedFrameMixin:ShutdownNavigationFrame() end

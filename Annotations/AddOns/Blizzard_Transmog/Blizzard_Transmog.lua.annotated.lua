@@ -1,10 +1,10 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L666)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1828)
  --- @class ShowEquippedGearSpellFrameMixin
 ShowEquippedGearSpellFrameMixin = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L708)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1872)
  --- @class TransmogOutfitPopupMixin
 TransmogOutfitPopupMixin = {}
 
@@ -40,7 +40,7 @@ TransmogFrameMixin = {
 	};
 }
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L369)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1461)
  --- @class TransmogOutfitCollectionMixin
 TransmogOutfitCollectionMixin = {
 	DYNAMIC_EVENTS = {
@@ -77,14 +77,14 @@ TransmogOutfitCollectionMixin = {
 	};
 }
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L787)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1966)
  --- @class TransmogCharacterMixin
 TransmogCharacterMixin = {
 	DYNAMIC_EVENTS = {
 		"VIEWED_TRANSMOG_OUTFIT_SLOT_SAVE_SUCCESS",
 		"VIEWED_TRANSMOG_OUTFIT_CHANGED",
 		"VIEWED_TRANSMOG_OUTFIT_SLOT_REFRESH",
-		"VIEWED_TRANSMOG_OUTFIT_SLOT_WEAPON_OPTION_CHANGED",
+		"VIEWED_TRANSMOG_OUTFIT_SLOT_OPTION_CHANGED",
 		"VIEWED_TRANSMOG_OUTFIT_SECONDARY_SLOTS_CHANGED",
 		"TRANSMOG_DISPLAYED_OUTFIT_CHANGED",
 		"PLAYER_EQUIPMENT_CHANGED"
@@ -101,7 +101,7 @@ TransmogCharacterMixin = {
 	};
 }
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1425)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2746)
  --- @class TransmogWardrobeMixin
 TransmogWardrobeMixin = {
 	HELPTIP_INFO = {
@@ -156,7 +156,7 @@ TransmogWardrobeMixin = {
 	};
 }
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1575)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2928)
  --- @class TransmogWardrobeItemsMixin
 TransmogWardrobeItemsMixin = {
 	DYNAMIC_EVENTS = {
@@ -178,7 +178,7 @@ TransmogWardrobeItemsMixin = {
 	WEAPON_SHEATHE_DROPDOWN_WIDTH = 190;
 }
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2605)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L3954)
  --- @class TransmogWardrobeSetsMixin
 TransmogWardrobeSetsMixin = {
 	DYNAMIC_EVENTS = {
@@ -194,7 +194,7 @@ TransmogWardrobeSetsMixin = {
 	};
 }
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2798)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L4147)
  --- @class TransmogWardrobeCustomSetsMixin
 TransmogWardrobeCustomSetsMixin = {
 	DYNAMIC_EVENTS = {
@@ -209,7 +209,7 @@ TransmogWardrobeCustomSetsMixin = {
 	};
 }
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L3028)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L4377)
  --- @class TransmogWardrobeSituationsMixin
 TransmogWardrobeSituationsMixin = {
 	DYNAMIC_EVENTS = {
@@ -217,473 +217,608 @@ TransmogWardrobeSituationsMixin = {
 	};
 }
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L112)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L118)
 function TransmogFrameMixin:OnLoad() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L142)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L150)
 function TransmogFrameMixin:OnShow() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L152)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L160)
 function TransmogFrameMixin:OnHide() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L175)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L187)
 function TransmogFrameMixin:OnEvent(event, ...) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L196)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L208)
 function TransmogFrameMixin:RefreshOutfits(selectActiveOutfit) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L237)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L249)
 function TransmogFrameMixin:RefreshSlots() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L247)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L259)
 function TransmogFrameMixin:RefreshHelpPlate() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L277)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L289)
 function TransmogFrameMixin:UpdateCostDisplay() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L345)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L363)
 function TransmogFrameMixin:SelectSlot(slotFrame, forceRefresh) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L360)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L378)
 function TransmogFrameMixin:GetViewedOutfitIcons() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L364)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L382)
 function TransmogFrameMixin:ToggleSheathe() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L404)
-function TransmogOutfitCollectionMixin:OnLoad() end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L388)
+function TransmogFrameMixin:NavigateSection(x, y, directionHandlers) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L443)
-function TransmogOutfitCollectionMixin:InitSaveOutfitElements() end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L432)
+function TransmogFrameMixin:GetNavigationSections() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L478)
-function TransmogOutfitCollectionMixin:OnShow() end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L440)
+function TransmogFrameMixin:FocusSection(sectionIndex, isStickNavigation, direction) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L487)
-function TransmogOutfitCollectionMixin:OnHide() end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L477)
+function TransmogFrameMixin:UpdatePagedContentNavigation(pagedContent, tabID) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L491)
-function TransmogOutfitCollectionMixin:OnEvent(event, ...) end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L556)
+function TransmogFrameMixin:NavigateHorizontalSection(direction, isStickNavigation) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L508)
-function TransmogOutfitCollectionMixin:Refresh(dataProvider, selectActiveOutfit) end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L587)
+function TransmogFrameMixin:NavigateVerticalSection(direction) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L540)
-function TransmogOutfitCollectionMixin:RefreshUsableDiscountText() end
-
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L544)
-function TransmogOutfitCollectionMixin:CheckShowHelptips() end
-
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L562)
-function TransmogOutfitCollectionMixin:UpdateShowEquippedGearButton() end
-
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L579)
-function TransmogOutfitCollectionMixin:UpdateSelectedOutfit() end
-
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L596)
-function TransmogOutfitCollectionMixin:ScrollToOutfit(outfitID, alignment) end
-
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L607)
-function TransmogOutfitCollectionMixin:AnimateViewedOutfitSaved() end
-
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L629)
-function TransmogOutfitCollectionMixin:AnimateOutfitAdded(outfitID) end
-
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L641)
-function TransmogOutfitCollectionMixin:GetOutfitSavedState() end
-
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L645)
-function TransmogOutfitCollectionMixin:SetOutfitSavedState(outfitSaved) end
-
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L649)
-function TransmogOutfitCollectionMixin:GetSaveOutfitDisabledTooltip() end
-
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L653)
-function TransmogOutfitCollectionMixin:SetSaveOutfitDisabledTooltip(tooltip) end
-
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L657)
-function TransmogOutfitCollectionMixin:GetCostModifierTooltip() end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L656)
+function TransmogFrameMixin:NavigatePreviousSection(isStickNavigation) end
 
 --- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L661)
-function TransmogOutfitCollectionMixin:SetCostModifierTooltip(tooltip) end
+function TransmogFrameMixin:NavigateNextSection(isStickNavigation) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L668)
-function ShowEquippedGearSpellFrameMixin:OnLoad() end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L666)
+function TransmogFrameMixin:NavigateUp() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L683)
-function ShowEquippedGearSpellFrameMixin:ApplyOverrides() end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L671)
+function TransmogFrameMixin:NavigateDown() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L687)
-function ShowEquippedGearSpellFrameMixin:OnIconClick(_button, buttonName) end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L676)
+function TransmogFrameMixin:SetUpNavigation() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L702)
-function ShowEquippedGearSpellFrameMixin:OnIconDragStart() end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L703)
+function TransmogFrameMixin:SetUpTabbing() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L711)
-function TransmogOutfitPopupMixin:OnShow() end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L714)
+function TransmogFrameMixin:RefreshTabIndicators() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L726)
+function TransmogFrameMixin:SetWardrobePageIconsShown(show) end
 
 --- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L732)
-function TransmogOutfitPopupMixin:OnHide() end
+function TransmogFrameMixin:SetUpCursorRotation() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L739)
-function TransmogOutfitPopupMixin:Update() end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L740)
+function TransmogFrameMixin:SetUpOutfitBindings() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L763)
-function TransmogOutfitPopupMixin:OkayButton_OnClick() end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L894)
+function TransmogFrameMixin:SetUpCharacterPreviewBindings() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L809)
-function TransmogCharacterMixin:OnLoad() end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1030)
+function TransmogFrameMixin:SetUpWardrobeBindings() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L827)
-function TransmogCharacterMixin:InitToggleOptions() end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1220)
+function TransmogFrameMixin:SetUpCameraBindings() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L883)
-function TransmogCharacterMixin:InitClearAllPendingButton() end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1244)
+function TransmogFrameMixin:SetUpSearch() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L905)
-function TransmogCharacterMixin:OnShow() end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1301)
+function TransmogFrameMixin:SetUpGamepad() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L920)
-function TransmogCharacterMixin:OnHide() end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1329)
+function TransmogFrameMixin:FocusOutfit() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L927)
-function TransmogCharacterMixin:OnEvent(event, ...) end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1334)
+function TransmogFrameMixin:FocusCharacter() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L965)
-function TransmogCharacterMixin:Refresh() end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1339)
+function TransmogFrameMixin:FocusWardrobe() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L970)
-function TransmogCharacterMixin:HandleFormChanged() end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1344)
+function TransmogFrameMixin:IsOutfitFocused() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L980)
-function TransmogCharacterMixin:ToggleSheathe() end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1348)
+function TransmogFrameMixin:IsCharacterFocused() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L990)
-function TransmogCharacterMixin:SetupSlots() end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1352)
+function TransmogFrameMixin:IsWardrobeFocused() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1021)
-function TransmogCharacterMixin:SetupSlotSection(groupData) end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1356)
+function TransmogFrameMixin:ClearSectionBindings() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1085)
-function TransmogCharacterMixin:RefreshHideIgnoredToggle() end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1370)
+function TransmogFrameMixin:ClearBindings() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1091)
-function TransmogCharacterMixin:RefreshSheatheWeaponToggle() end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1378)
+function TransmogFrameMixin:FocusGamepad() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1101)
-function TransmogCharacterMixin:RefreshPreviewedWeaponToggle() end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1399)
+function TransmogFrameMixin:UnfocusGamepad() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1112)
-function TransmogCharacterMixin:RefreshPlayerModel() end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1403)
+function TransmogFrameMixin:SetUpPagingArt(tabContentFrame) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1129)
-function TransmogCharacterMixin:RefreshSlotWeaponOptions(clearCurrentWeaponOptionInfo) end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1432)
+function TransmogFrameMixin:InitializeGamepad() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1139)
-function TransmogCharacterMixin:RefreshSlots() end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1455)
+function TransmogFrameMixin:RegisterForTransitions() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1249)
-function TransmogCharacterMixin:RefreshSelectedSlot() end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1496)
+function TransmogOutfitCollectionMixin:OnLoad() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1261)
-function TransmogCharacterMixin:SetInitialSelectedSlot() end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1555)
+function TransmogOutfitCollectionMixin:InitSaveOutfitElements() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1286)
-function TransmogCharacterMixin:ShouldForceRefreshOnSlotUpdate(slotData) end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1590)
+function TransmogOutfitCollectionMixin:OnShow() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1308)
-function TransmogCharacterMixin:UpdateSlot(slotData, forceRefresh) end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1599)
+function TransmogOutfitCollectionMixin:OnHide() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1349)
-function TransmogCharacterMixin:GetSelectedSlotData() end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1603)
+function TransmogOutfitCollectionMixin:OnEvent(event, ...) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1353)
-function TransmogCharacterMixin:SetSelectedSlotData(slotData) end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1620)
+function TransmogOutfitCollectionMixin:Refresh(dataProvider, selectActiveOutfit) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1357)
-function TransmogCharacterMixin:GetSlotFrame(slot, type) end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1652)
+function TransmogOutfitCollectionMixin:RefreshUsableDiscountText() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1373)
-function TransmogCharacterMixin:GetCurrentTransmogInfo() end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1656)
+function TransmogOutfitCollectionMixin:CheckShowHelptips() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1402)
-function TransmogCharacterMixin:GetCurrentTransmogIcons() end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1674)
+function TransmogOutfitCollectionMixin:UpdateShowEquippedGearButton() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1415)
-function TransmogCharacterMixin:GetItemTransmogInfoList() end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1691)
+function TransmogOutfitCollectionMixin:UpdateSelectedOutfit() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1478)
-function TransmogWardrobeMixin:OnLoad() end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1708)
+function TransmogOutfitCollectionMixin:ScrollToOutfit(outfitID, alignment) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1493)
-function TransmogWardrobeMixin:OnShow() end
-
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1501)
-function TransmogWardrobeMixin:OnHide() end
-
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1505)
-function TransmogWardrobeMixin:UpdateTabs() end
-
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1512)
-function TransmogWardrobeMixin:SetToDefaultAvailableTab() end
-
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1516)
-function TransmogWardrobeMixin:SetToItemsTab() end
-
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1522)
-function TransmogWardrobeMixin:SetTab(tabID) end
-
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1528)
-function TransmogWardrobeMixin:CheckShowHelptips(tabID) end
-
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1569)
-function TransmogWardrobeMixin:UpdateSlot(slotData, forceRefresh) end
-
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1595)
-function TransmogWardrobeItemsMixin:OnLoad() end
-
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1664)
-function TransmogWardrobeItemsMixin:OnShow() end
-
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1675)
-function TransmogWardrobeItemsMixin:OnHide() end
-
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1680)
-function TransmogWardrobeItemsMixin:OnEvent(event, ...) end
-
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1729)
-function TransmogWardrobeItemsMixin:OnKeyDown(key) end
-
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1737)
-function TransmogWardrobeItemsMixin:Init(wardrobeCollection) end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1719)
+function TransmogOutfitCollectionMixin:AnimateViewedOutfitSaved() end
 
 --- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1741)
-function TransmogWardrobeItemsMixin:InitFilterButton() end
+function TransmogOutfitCollectionMixin:AnimateOutfitAdded(outfitID) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1781)
-function TransmogWardrobeItemsMixin:Reset() end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1753)
+function TransmogOutfitCollectionMixin:GetOutfitSavedState() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1791)
-function TransmogWardrobeItemsMixin:HandleFormChanged() end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1757)
+function TransmogOutfitCollectionMixin:SetOutfitSavedState(outfitSaved) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1801)
-function TransmogWardrobeItemsMixin:Refresh() end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1761)
+function TransmogOutfitCollectionMixin:GetSaveOutfitDisabledTooltip() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1811)
-function TransmogWardrobeItemsMixin:RefreshActiveSlotTitle() end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1765)
+function TransmogOutfitCollectionMixin:SetSaveOutfitDisabledTooltip(tooltip) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1837)
-function TransmogWardrobeItemsMixin:RefreshFilterButtons() end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1769)
+function TransmogOutfitCollectionMixin:GetCostModifierTooltip() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1852)
-function TransmogWardrobeItemsMixin:RefreshWeaponDropdown() end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1773)
+function TransmogOutfitCollectionMixin:SetCostModifierTooltip(tooltip) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1908)
-function TransmogWardrobeItemsMixin:RefreshDisplayTypeButtons() end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1777)
+function TransmogOutfitCollectionMixin:GetCurrentlyViewedOutfitEntry() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2038)
-function TransmogWardrobeItemsMixin:RefreshSecondaryAppearanceToggle() end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1793)
+function TransmogOutfitCollectionMixin:GetFirstButtonForSection() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2056)
-function TransmogWardrobeItemsMixin:RefreshWeaponSheatheDropdown() end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1799)
+function TransmogOutfitCollectionMixin:RefreshSmartNavJumps() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2103)
-function TransmogWardrobeItemsMixin:RefreshCollectionEntries() end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1830)
+function ShowEquippedGearSpellFrameMixin:OnLoad() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2118)
-function TransmogWardrobeItemsMixin:RefreshCameras() end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1847)
+function ShowEquippedGearSpellFrameMixin:ApplyOverrides() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2124)
-function TransmogWardrobeItemsMixin:RefreshPagedEntry() end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1851)
+function ShowEquippedGearSpellFrameMixin:OnIconClick(_button, buttonName) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2138)
-function TransmogWardrobeItemsMixin:SelectVisual(visualID) end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1866)
+function ShowEquippedGearSpellFrameMixin:OnIconDragStart() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2179)
-function TransmogWardrobeItemsMixin:UpdateSelectedVisualFromKeyPress(key) end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1875)
+function TransmogOutfitPopupMixin:OnShow() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2283)
-function TransmogWardrobeItemsMixin:GetAnAppearanceSourceFromVisual(visualID, mustBeUsable) end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1911)
+function TransmogOutfitPopupMixin:OnHide() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2302)
-function TransmogWardrobeItemsMixin:GetChosenVisualSource(visualID) end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1918)
+function TransmogOutfitPopupMixin:Update() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2306)
-function TransmogWardrobeItemsMixin:SetChosenVisualSource(visualID, sourceID) end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1942)
+function TransmogOutfitPopupMixin:OkayButton_OnClick() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L1988)
+function TransmogCharacterMixin:OnLoad() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2011)
+function TransmogCharacterMixin:InitToggleOptions() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2067)
+function TransmogCharacterMixin:InitClearAllPendingButton() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2089)
+function TransmogCharacterMixin:OnShow() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2107)
+function TransmogCharacterMixin:OnHide() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2115)
+function TransmogCharacterMixin:OnEvent(event, ...) end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2155)
+function TransmogCharacterMixin:Refresh() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2160)
+function TransmogCharacterMixin:HandleFormChanged() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2170)
+function TransmogCharacterMixin:ToggleSheathe() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2180)
+function TransmogCharacterMixin:SetupSlots() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2222)
+function TransmogCharacterMixin:SetupSlotSection(groupData) end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2294)
+function TransmogCharacterMixin:RefreshHideIgnoredToggle() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2300)
+function TransmogCharacterMixin:RefreshSheatheWeaponToggle() end
 
 --- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2310)
-function TransmogWardrobeItemsMixin:ValidateChosenVisualSources() end
+function TransmogCharacterMixin:RefreshPreviewedWeaponToggle() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2326)
-function TransmogWardrobeItemsMixin:IsAppearanceUsableForActiveCategory(appearanceInfo) end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2321)
+function TransmogCharacterMixin:RefreshPlayerModel() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2335)
-function TransmogWardrobeItemsMixin:GetAppearanceNameTextAndColor(appearanceInfo) end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2343)
+function TransmogCharacterMixin:ApplyAuraVisualKits(actor) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2344)
-function TransmogWardrobeItemsMixin:SetAppearanceTooltip(frame) end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2360)
+function TransmogCharacterMixin:QueueAuraVisualKitRefresh() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2351)
-function TransmogWardrobeItemsMixin:RefreshAppearanceTooltip() end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2374)
+function TransmogCharacterMixin:RefreshSlotOptions(clearCurrentOptionInfo) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2372)
-function TransmogWardrobeItemsMixin:ClearAppearanceTooltip() end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2384)
+function TransmogCharacterMixin:RefreshSlots() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2378)
-function TransmogWardrobeItemsMixin:SetCollectionEntries(entries, retainCurrentPage) end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2505)
+function TransmogCharacterMixin:RefreshSelectedSlot() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2433)
-function TransmogWardrobeItemsMixin:UpdateSlot(slotData, forceRefresh) end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2517)
+function TransmogCharacterMixin:RefreshSmartNavJumps() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2464)
-function TransmogWardrobeItemsMixin:GetActiveSlotInfo() end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2553)
+function TransmogCharacterMixin:SetInitialSelectedSlot() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2468)
-function TransmogWardrobeItemsMixin:SetActiveSlot(transmogLocation, forceRefresh) end
-
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2506)
-function TransmogWardrobeItemsMixin:IsValidWeaponCategoryForSlot(categoryID) end
-
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2516)
-function TransmogWardrobeItemsMixin:PageToTransmogID(transmogID) end
-
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2534)
-function TransmogWardrobeItemsMixin:GetActiveCategory() end
-
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2538)
-function TransmogWardrobeItemsMixin:SetActiveCategory(categoryID) end
-
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2559)
-function TransmogWardrobeItemsMixin:GetTransmogLocation() end
-
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2563)
-function TransmogWardrobeItemsMixin:SetTransmogLocation(transmogLocation) end
-
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2567)
-function TransmogWardrobeItemsMixin:GetWeaponSheatheCategory() end
-
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2571)
-function TransmogWardrobeItemsMixin:SetWeaponSheatheCategory(categoryID) end
-
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2579)
-function TransmogWardrobeItemsMixin:GetActiveSlot() end
-
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2583)
-function TransmogWardrobeItemsMixin:HasActiveSecondaryAppearance() end
-
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2588)
-function TransmogWardrobeItemsMixin:GetOutfitSlotSavedState() end
-
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2592)
-function TransmogWardrobeItemsMixin:SetOutfitSlotSavedState(outfitSlotSaved) end
-
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2596)
-function TransmogWardrobeItemsMixin:GetSelectedSlotCallback() end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2578)
+function TransmogCharacterMixin:ShouldForceRefreshOnSlotUpdate(slotData) end
 
 --- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2600)
-function TransmogWardrobeItemsMixin:GetSlotFrameCallback(slot, type) end
+function TransmogCharacterMixin:UpdateSlot(slotData, forceRefresh) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2619)
-function TransmogWardrobeSetsMixin:OnLoad() end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2641)
+function TransmogCharacterMixin:GetSelectedSlotData() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2626)
-function TransmogWardrobeSetsMixin:OnShow() end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2645)
+function TransmogCharacterMixin:SetSelectedSlotData(slotData) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2637)
-function TransmogWardrobeSetsMixin:OnHide() end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2649)
+function TransmogCharacterMixin:GetSlotFrame(slot, type) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2642)
-function TransmogWardrobeSetsMixin:OnEvent(event, ...) end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2665)
+function TransmogCharacterMixin:GetCurrentTransmogInfo() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2668)
-function TransmogWardrobeSetsMixin:Init(wardrobeCollection) end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2694)
+function TransmogCharacterMixin:GetCurrentTransmogIcons() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2672)
-function TransmogWardrobeSetsMixin:InitFilterButton() end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2707)
+function TransmogCharacterMixin:GetItemTransmogInfoList() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2696)
-function TransmogWardrobeSetsMixin:HandleFormChanged() end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2716)
+function TransmogCharacterMixin:GetFirstButtonForSection(isStickNavigation, direction) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2706)
-function TransmogWardrobeSetsMixin:Refresh() end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2727)
+function TransmogCharacterMixin:SetZoomAndRotateSpeeds(rotation, zoom) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2711)
-function TransmogWardrobeSetsMixin:RefreshHasAvailableSets() end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2738)
+function TransmogCharacterMixin:OnUpdate(elapsed) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2719)
-function TransmogWardrobeSetsMixin:RefreshCollectionEntries() end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2799)
+function TransmogWardrobeMixin:OnLoad() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2740)
-function TransmogWardrobeSetsMixin:RefreshCameras() end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2814)
+function TransmogWardrobeMixin:OnShow() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2746)
-function TransmogWardrobeSetsMixin:GetFirstMatchingSetID() end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2822)
+function TransmogWardrobeMixin:OnHide() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2785)
-function TransmogWardrobeSetsMixin:GetOutfitSlotSavedState() end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2826)
+function TransmogWardrobeMixin:UpdateTabs() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2789)
-function TransmogWardrobeSetsMixin:SetOutfitSlotSavedState(outfitSlotSaved) end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2833)
+function TransmogWardrobeMixin:SetToDefaultAvailableTab() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2793)
-function TransmogWardrobeSetsMixin:GetCurrentTransmogInfoCallback() end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2837)
+function TransmogWardrobeMixin:SetToItemsTab() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2811)
-function TransmogWardrobeCustomSetsMixin:OnLoad() end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2843)
+function TransmogWardrobeMixin:SetTab(tabID) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2842)
-function TransmogWardrobeCustomSetsMixin:OnShow() end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2857)
+function TransmogWardrobeMixin:CheckShowHelptips(tabID) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2854)
-function TransmogWardrobeCustomSetsMixin:OnHide() end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2898)
+function TransmogWardrobeMixin:UpdateSlot(slotData, forceRefresh) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2859)
-function TransmogWardrobeCustomSetsMixin:OnEvent(event, ...) end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2903)
+function TransmogWardrobeMixin:GetFirstButtonForSection() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2883)
-function TransmogWardrobeCustomSetsMixin:Init(wardrobeCollection) end
-
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2887)
-function TransmogWardrobeCustomSetsMixin:HandleFormChanged() end
-
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2897)
-function TransmogWardrobeCustomSetsMixin:RefreshNewCustomSetButton() end
-
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2914)
-function TransmogWardrobeCustomSetsMixin:RefreshCollectionEntries() end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2908)
+function TransmogWardrobeMixin:GetFirstButtonForTab() end
 
 --- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2948)
+function TransmogWardrobeItemsMixin:OnLoad() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L3017)
+function TransmogWardrobeItemsMixin:OnShow() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L3028)
+function TransmogWardrobeItemsMixin:OnHide() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L3033)
+function TransmogWardrobeItemsMixin:OnEvent(event, ...) end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L3082)
+function TransmogWardrobeItemsMixin:OnKeyDown(key) end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L3090)
+function TransmogWardrobeItemsMixin:Init(wardrobeCollection) end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L3094)
+function TransmogWardrobeItemsMixin:InitFilterButton() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L3134)
+function TransmogWardrobeItemsMixin:Reset() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L3144)
+function TransmogWardrobeItemsMixin:HandleFormChanged() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L3154)
+function TransmogWardrobeItemsMixin:Refresh() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L3164)
+function TransmogWardrobeItemsMixin:RefreshActiveSlotTitle() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L3197)
+function TransmogWardrobeItemsMixin:RefreshFilterButtons() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L3212)
+function TransmogWardrobeItemsMixin:RefreshWeaponDropdown() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L3268)
+function TransmogWardrobeItemsMixin:RefreshDisplayTypeButtons() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L3398)
+function TransmogWardrobeItemsMixin:RefreshSecondaryAppearanceToggle() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L3416)
+function TransmogWardrobeItemsMixin:RefreshWeaponSheatheDropdown() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L3463)
+function TransmogWardrobeItemsMixin:RefreshCollectionEntries() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L3479)
+function TransmogWardrobeItemsMixin:RefreshCameras() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L3485)
+function TransmogWardrobeItemsMixin:RefreshPagedEntry() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L3499)
+function TransmogWardrobeItemsMixin:SelectVisual(visualID) end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L3540)
+function TransmogWardrobeItemsMixin:UpdateSelectedVisualFromKeyPress(key) end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L3644)
+function TransmogWardrobeItemsMixin:GetAnAppearanceSourceFromVisual(visualID, mustBeUsable) end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L3663)
+function TransmogWardrobeItemsMixin:GetChosenVisualSource(visualID) end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L3667)
+function TransmogWardrobeItemsMixin:SetChosenVisualSource(visualID, sourceID) end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L3671)
+function TransmogWardrobeItemsMixin:ValidateChosenVisualSources() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L3687)
+function TransmogWardrobeItemsMixin:IsAppearanceUsableForActiveCategory(appearanceInfo) end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L3696)
+function TransmogWardrobeItemsMixin:GetAppearanceNameTextAndColor(appearanceInfo) end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L3705)
+function TransmogWardrobeItemsMixin:SetAppearanceTooltip(frame) end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L3712)
+function TransmogWardrobeItemsMixin:RefreshAppearanceTooltip() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L3750)
+function TransmogWardrobeItemsMixin:ClearAppearanceTooltip() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L3756)
+function TransmogWardrobeItemsMixin:SetCollectionEntries(entries, retainCurrentPage) end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L3782)
+function TransmogWardrobeItemsMixin:UpdateSlot(slotData, forceRefresh) end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L3813)
+function TransmogWardrobeItemsMixin:GetActiveSlotInfo() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L3817)
+function TransmogWardrobeItemsMixin:SetActiveSlot(transmogLocation, forceRefresh) end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L3855)
+function TransmogWardrobeItemsMixin:IsValidWeaponCategoryForSlot(categoryID) end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L3865)
+function TransmogWardrobeItemsMixin:PageToTransmogID(transmogID) end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L3883)
+function TransmogWardrobeItemsMixin:GetActiveCategory() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L3887)
+function TransmogWardrobeItemsMixin:SetActiveCategory(categoryID) end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L3908)
+function TransmogWardrobeItemsMixin:GetTransmogLocation() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L3912)
+function TransmogWardrobeItemsMixin:SetTransmogLocation(transmogLocation) end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L3916)
+function TransmogWardrobeItemsMixin:GetWeaponSheatheCategory() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L3920)
+function TransmogWardrobeItemsMixin:SetWeaponSheatheCategory(categoryID) end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L3928)
+function TransmogWardrobeItemsMixin:GetActiveSlot() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L3932)
+function TransmogWardrobeItemsMixin:HasActiveSecondaryAppearance() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L3937)
+function TransmogWardrobeItemsMixin:GetOutfitSlotSavedState() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L3941)
+function TransmogWardrobeItemsMixin:SetOutfitSlotSavedState(outfitSlotSaved) end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L3945)
+function TransmogWardrobeItemsMixin:GetSelectedSlotCallback() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L3949)
+function TransmogWardrobeItemsMixin:GetSlotFrameCallback(slot, type) end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L3968)
+function TransmogWardrobeSetsMixin:OnLoad() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L3975)
+function TransmogWardrobeSetsMixin:OnShow() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L3986)
+function TransmogWardrobeSetsMixin:OnHide() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L3991)
+function TransmogWardrobeSetsMixin:OnEvent(event, ...) end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L4017)
+function TransmogWardrobeSetsMixin:Init(wardrobeCollection) end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L4021)
+function TransmogWardrobeSetsMixin:InitFilterButton() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L4045)
+function TransmogWardrobeSetsMixin:HandleFormChanged() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L4055)
+function TransmogWardrobeSetsMixin:Refresh() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L4060)
+function TransmogWardrobeSetsMixin:RefreshHasAvailableSets() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L4068)
+function TransmogWardrobeSetsMixin:RefreshCollectionEntries() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L4089)
+function TransmogWardrobeSetsMixin:RefreshCameras() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L4095)
+function TransmogWardrobeSetsMixin:GetFirstMatchingSetID() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L4134)
+function TransmogWardrobeSetsMixin:GetOutfitSlotSavedState() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L4138)
+function TransmogWardrobeSetsMixin:SetOutfitSlotSavedState(outfitSlotSaved) end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L4142)
+function TransmogWardrobeSetsMixin:GetCurrentTransmogInfoCallback() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L4160)
+function TransmogWardrobeCustomSetsMixin:OnLoad() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L4191)
+function TransmogWardrobeCustomSetsMixin:OnShow() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L4203)
+function TransmogWardrobeCustomSetsMixin:OnHide() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L4208)
+function TransmogWardrobeCustomSetsMixin:OnEvent(event, ...) end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L4232)
+function TransmogWardrobeCustomSetsMixin:Init(wardrobeCollection) end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L4236)
+function TransmogWardrobeCustomSetsMixin:HandleFormChanged() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L4246)
+function TransmogWardrobeCustomSetsMixin:RefreshNewCustomSetButton() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L4263)
+function TransmogWardrobeCustomSetsMixin:RefreshCollectionEntries() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L4297)
 function TransmogWardrobeCustomSetsMixin:RefreshCameras() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L2954)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L4303)
 function TransmogWardrobeCustomSetsMixin:GetFirstMatchingCustomSetID() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L3011)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L4360)
 function TransmogWardrobeCustomSetsMixin:GetOutfitSlotSavedState() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L3015)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L4364)
 function TransmogWardrobeCustomSetsMixin:SetOutfitSlotSavedState(outfitSlotSaved) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L3019)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L4368)
 function TransmogWardrobeCustomSetsMixin:GetCurrentTransmogInfoCallback() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L3023)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L4372)
 function TransmogWardrobeCustomSetsMixin:GetItemTransmogInfoListCallback() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L3034)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L4383)
 function TransmogWardrobeSituationsMixin:OnLoad() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L3064)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L4413)
 function TransmogWardrobeSituationsMixin:OnShow() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L3070)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L4419)
 function TransmogWardrobeSituationsMixin:OnHide() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L3074)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L4423)
 function TransmogWardrobeSituationsMixin:OnEvent(event, ...) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L3080)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L4429)
 function TransmogWardrobeSituationsMixin:Init() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L3104)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Transmog/Blizzard_Transmog.lua#L4453)
 function TransmogWardrobeSituationsMixin:Refresh() end

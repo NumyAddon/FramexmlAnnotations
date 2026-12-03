@@ -1,73 +1,73 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendSocialView.xml#L6)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendSocialView.xml#L5)
 --- child of RAFClaimRewardButtonSocialViewBaseTemplate
 --- @class RAFClaimRewardButtonSocialViewBaseTemplate_YellowGlow : Frame
 --- @field Left Texture
 --- @field Right Texture
 --- @field Middle Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendSocialView.xml#L35)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendSocialView.xml#L34)
 --- child of RAFClaimRewardButtonSocialViewBaseTemplate
 --- @class RAFClaimRewardButtonSocialViewBaseTemplate_UnclaimedRewardsAnim : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendSocialView.xml#L4)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendSocialView.xml#L3)
 --- Template
 --- @class RAFClaimRewardButtonSocialViewBaseTemplate : Button, RecruitAFriendClaimRewardButtonBaseMixin
 --- @field YellowGlow RAFClaimRewardButtonSocialViewBaseTemplate_YellowGlow
 --- @field UnclaimedRewardsAnim RAFClaimRewardButtonSocialViewBaseTemplate_UnclaimedRewardsAnim
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendSocialView.xml#L77)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendSocialView.xml#L76)
 --- child of RewardClaimingSocialTemplate_MonthCount
 --- @class RewardClaimingSocialTemplate_MonthCount_Text : FontString, UserScaledFontGameNormalLarge
 --- @field heightContributing boolean # true
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendSocialView.xml#L70)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendSocialView.xml#L69)
 --- child of RewardClaimingSocialTemplate
 --- @class RewardClaimingSocialTemplate_MonthCount : Frame, TruncatedTooltipScriptTemplate, UserScaledFrameByHeightTemplate
 --- @field Text RewardClaimingSocialTemplate_MonthCount_Text
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendSocialView.xml#L94)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendSocialView.xml#L93)
 --- child of RewardClaimingSocialTemplate_EarnInfo
 --- @class RewardClaimingSocialTemplate_EarnInfo_Text : FontString, UserScaledFontGameHighlight
 --- @field heightContributing boolean # true
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendSocialView.xml#L87)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendSocialView.xml#L86)
 --- child of RewardClaimingSocialTemplate
 --- @class RewardClaimingSocialTemplate_EarnInfo : Frame, TruncatedTooltipScriptTemplate, UserScaledFrameByHeightTemplate
 --- @field Text RewardClaimingSocialTemplate_EarnInfo_Text
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendSocialView.xml#L111)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendSocialView.xml#L110)
 --- child of RewardClaimingSocialTemplate_NextRewardName
 --- @class RewardClaimingSocialTemplate_NextRewardName_Text : FontString, UserScaledFontGameNormalLarge
 --- @field heightContributing boolean # true
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendSocialView.xml#L104)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendSocialView.xml#L103)
 --- child of RewardClaimingSocialTemplate
 --- @class RewardClaimingSocialTemplate_NextRewardName : Frame, TruncatedTooltipScriptTemplate, UserScaledFrameByHeightTemplate
 --- @field Text RewardClaimingSocialTemplate_NextRewardName_Text
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendSocialView.xml#L173)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendSocialView.xml#L172)
 --- child of RewardClaimingSocialTemplate_NextRewardButton
 --- @class RewardClaimingSocialTemplate_NextRewardButton_ModelScene : ModelScene, NonInteractableWrappedModelSceneTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendSocialView.xml#L181)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendSocialView.xml#L180)
 --- child of RewardClaimingSocialTemplate_NextRewardButton
 --- @class RewardClaimingSocialTemplate_NextRewardButton_ClaimGlowSpinAnim : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendSocialView.xml#L184)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendSocialView.xml#L183)
 --- child of RewardClaimingSocialTemplate_NextRewardButton
 --- @class RewardClaimingSocialTemplate_NextRewardButton_ClaimGlowInAnim : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendSocialView.xml#L188)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendSocialView.xml#L187)
 --- child of RewardClaimingSocialTemplate_NextRewardButton
 --- @class RewardClaimingSocialTemplate_NextRewardButton_ClaimGlowOutAnim : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendSocialView.xml#L192)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendSocialView.xml#L191)
 --- child of RewardClaimingSocialTemplate_NextRewardButton
 --- @class RewardClaimingSocialTemplate_NextRewardButton_ClaimFlashAnim : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendSocialView.xml#L121)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendSocialView.xml#L120)
 --- child of RewardClaimingSocialTemplate
 --- @class RewardClaimingSocialTemplate_NextRewardButton : Button, RecruitAFriendRewardButtonTemplate, RecruitAFriendRewardButtonWithFanfareMixin
 --- @field Icon_RingClaimed string # friends-RAF-circFrame
@@ -84,7 +84,7 @@
 --- @field ClaimGlowOutAnim RewardClaimingSocialTemplate_NextRewardButton_ClaimGlowOutAnim
 --- @field ClaimFlashAnim RewardClaimingSocialTemplate_NextRewardButton_ClaimFlashAnim
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendSocialView.xml#L203)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendSocialView.xml#L202)
 --- child of RewardClaimingSocialTemplate
 --- @class RewardClaimingSocialTemplate_ClaimOrViewRewardButton : Button, SocialUIActionButtonTemplate, RAFClaimRewardButtonSocialViewBaseTemplate, RecruitAFriendSocialViewClaimOrViewRewardButtonMixin
 --- @field baseWidth number # 170
@@ -94,7 +94,7 @@
 --- @field scaleWeight number # 0.4
 --- @field bottomAnchorYOffset number # 16
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendSocialView.xml#L47)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendSocialView.xml#L46)
 --- Template
 --- @class RewardClaimingSocialTemplate : Frame, UserScaledFrameTemplate, RewardClaimingMixin
 --- @field legacyBackgroundAtlas string # friends-RAF-headerBG
@@ -111,7 +111,7 @@
 --- @field Background Texture
 --- @field Watermark Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendSocialView.xml#L222)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendSocialView.xml#L221)
 --- Template
 --- @class RecruitActivityButtonSocialTemplate : Button, RecruitActivityButtonTemplate
 --- @field Icon_TrialAccount string # friends-RAF-chest-locked
@@ -122,23 +122,23 @@
 --- @field Icon_OpenChest string # friends-raf-chest-ready
 --- @field Icon_ClaimedChest string # friends-RAF-chest-claimed
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendSocialView.xml#L271)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendSocialView.xml#L270)
 --- child of RecruitListButtonSocialTemplate
 --- @class RecruitListButtonSocialTemplate_PresenceHolder : Frame, SocialCardPresenceHolderTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendSocialView.xml#L259)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendSocialView.xml#L258)
 --- child of RecruitListButtonSocialTemplate
 --- @class RecruitListButtonSocialTemplate_Name : FontString, UserScaledFontHeader
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendSocialView.xml#L262)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendSocialView.xml#L261)
 --- child of RecruitListButtonSocialTemplate
 --- @class RecruitListButtonSocialTemplate_CharacterName : FontString, UserScaledFontBody
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendSocialView.xml#L265)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendSocialView.xml#L264)
 --- child of RecruitListButtonSocialTemplate
 --- @class RecruitListButtonSocialTemplate_InfoText : FontString, UserScaledFontBody
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendSocialView.xml#L234)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendSocialView.xml#L233)
 --- Template
 --- @class RecruitListButtonSocialTemplate : Button, RecruitListButtonSocialMixin
 --- @field dynamicBackground boolean # false
@@ -161,33 +161,33 @@
 --- @field InfoText RecruitListButtonSocialTemplate_InfoText
 --- @field Activities table<number, RecruitActivityButtonSocialTemplate>
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendSocialView.xml#L307)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendSocialView.xml#L306)
 --- child of RecruitAFriendFrameSocialViewTemplate
 --- @class RecruitAFriendFrameSocialViewTemplate_RewardClaiming : Frame, RewardClaimingSocialTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendSocialView.xml#L320)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendSocialView.xml#L319)
 --- child of RecruitAFriendFrameSocialViewTemplate_NoRecruitsScrollBox
 --- @class RecruitAFriendFrameSocialViewTemplate_NoRecruitsScrollBox_NoRecruitsDesc : SimpleHTML
 --- @field scrollable boolean # true
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendSocialView.xml#L314)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendSocialView.xml#L313)
 --- child of RecruitAFriendFrameSocialViewTemplate
 --- @class RecruitAFriendFrameSocialViewTemplate_NoRecruitsScrollBox : Frame, WowScrollBox
 --- @field NoRecruitsDesc RecruitAFriendFrameSocialViewTemplate_NoRecruitsScrollBox_NoRecruitsDesc
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendSocialView.xml#L332)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendSocialView.xml#L331)
 --- child of RecruitAFriendFrameSocialViewTemplate
 --- @class RecruitAFriendFrameSocialViewTemplate_NoRecruitsScrollBar : EventFrame, MinimalScrollBar
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendSocialView.xml#L341)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendSocialView.xml#L340)
 --- child of RecruitAFriendFrameSocialViewTemplate
 --- @class RecruitAFriendFrameSocialViewTemplate_Header : FontString, UserScaledFontBody
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendSocialView.xml#L347)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendSocialView.xml#L346)
 --- child of RecruitAFriendFrameSocialViewTemplate
 --- @class RecruitAFriendFrameSocialViewTemplate_Count : FontString, UserScaledFontBody
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendSocialView.xml#L301)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendSocialView.xml#L300)
 --- Template
 --- @class RecruitAFriendFrameSocialViewTemplate : Frame, SocialUIContactsFrameTemplate, CallbackRegistrantTemplate, RecruitAFriendFrameSocialViewMixin
 --- @field fractionString any # GENERIC_FRACTION_STRING

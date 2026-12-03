@@ -1,46 +1,46 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/WardrobeCustomSets.xml#L3)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/WardrobeCustomSets.xml#L2)
 --- Template
 --- @class WardrobeCustomSetButtonButtonTemplate : Button
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/WardrobeCustomSets.xml#L30)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/WardrobeCustomSets.xml#L29)
 --- child of WardrobeCustomSetDropdownTemplate
 --- @class WardrobeCustomSetDropdownTemplate_SaveButton : Button, UIPanelButtonTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/WardrobeCustomSets.xml#L28)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/WardrobeCustomSets.xml#L27)
 --- Template
 --- @class WardrobeCustomSetDropdownTemplate : DropdownButton, WowStyle1DropdownTemplate, WardrobeCustomSetDropdownMixin
 --- @field SaveButton WardrobeCustomSetDropdownTemplate_SaveButton
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/WardrobeCustomSets.xml#L67)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/WardrobeCustomSets.xml#L66)
 --- child of WardrobeCustomSetEditFrame
 --- @class WardrobeCustomSetEditFrame_Border : Frame, DialogBorderTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/WardrobeCustomSets.xml#L68)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/WardrobeCustomSets.xml#L67)
 --- child of WardrobeCustomSetEditFrame
 --- @class WardrobeCustomSetEditFrame_EditBox : EditBox
 --- @field LeftTexture Texture
 --- @field RightTexture Texture
 --- @field MiddleTexture Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/WardrobeCustomSets.xml#L113)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/WardrobeCustomSets.xml#L112)
 --- child of WardrobeCustomSetEditFrame
 --- @class WardrobeCustomSetEditFrame_AcceptButton : Button, UIPanelButtonTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/WardrobeCustomSets.xml#L125)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/WardrobeCustomSets.xml#L124)
 --- child of WardrobeCustomSetEditFrame
 --- @class WardrobeCustomSetEditFrame_CancelButton : Button, UIPanelButtonTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/WardrobeCustomSets.xml#L136)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/WardrobeCustomSets.xml#L135)
 --- child of WardrobeCustomSetEditFrame
 --- @class WardrobeCustomSetEditFrame_DeleteButton : Button, UIPanelButtonTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/WardrobeCustomSets.xml#L52)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/WardrobeCustomSets.xml#L51)
 --- child of WardrobeCustomSetEditFrame
 --- @class WardrobeCustomSetEditFrame_Title : FontString, GameFontHighlight
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/WardrobeCustomSets.xml#L45)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/WardrobeCustomSets.xml#L44)
 --- @class WardrobeCustomSetEditFrame : Frame, WardrobeCustomSetEditFrameMixin
 --- @field Border WardrobeCustomSetEditFrame_Border
 --- @field EditBox WardrobeCustomSetEditFrame_EditBox
@@ -51,11 +51,11 @@
 --- @field Separator Texture
 WardrobeCustomSetEditFrame = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/WardrobeCustomSets.xml#L164)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/WardrobeCustomSets.xml#L163)
 --- child of WardrobeCustomSetCheckAppearancesFrame
 --- @class WardrobeCustomSetCheckAppearancesFrame_Spinner : Frame, SpinnerTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/WardrobeCustomSets.xml#L161)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/WardrobeCustomSets.xml#L160)
 --- @class WardrobeCustomSetCheckAppearancesFrame : Frame, WardrobeCustomSetCheckAppearancesMixin
 --- @field Spinner WardrobeCustomSetCheckAppearancesFrame_Spinner
 WardrobeCustomSetCheckAppearancesFrame = {}

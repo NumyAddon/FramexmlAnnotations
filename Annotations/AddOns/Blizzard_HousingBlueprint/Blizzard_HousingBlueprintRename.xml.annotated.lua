@@ -1,30 +1,30 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintRename.xml#L17)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintRename.xml#L16)
 --- child of HousingBlueprintRenameFrame
 --- @class HousingBlueprintRenameFrame_NameInputBox : EditBox, InputBoxInstructionsTemplate
 --- @field disabledColor any # GRAY_FONT_COLOR
 --- @field enabledColor any # HIGHLIGHT_FONT_COLOR
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintRename.xml#L44)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintRename.xml#L43)
 --- child of HousingBlueprintRenameFrame
 --- @class HousingBlueprintRenameFrame_SaveButton : Button, UIPanelDynamicResizeButtonTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintRename.xml#L60)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintRename.xml#L59)
 --- child of HousingBlueprintRenameFrame_LoadingOverlay
 --- @class HousingBlueprintRenameFrame_LoadingOverlay_Spinner : Frame, SpinnerTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintRename.xml#L51)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintRename.xml#L50)
 --- child of HousingBlueprintRenameFrame
 --- @class HousingBlueprintRenameFrame_LoadingOverlay : Frame
 --- @field ignoreInLayout boolean # true
 --- @field Spinner HousingBlueprintRenameFrame_LoadingOverlay_Spinner
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintRename.xml#L33)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintRename.xml#L32)
 --- child of HousingBlueprintRenameFrame
 --- @class HousingBlueprintRenameFrame_ErrorText : FontString, Game13FontShadow
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintRename.xml#L3)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintRename.xml#L2)
 --- @class HousingBlueprintRenameFrame : Frame, ResizeLayoutFrame, HousingBlueprintBaseFrameTemplate, HousingBlueprintRenameFrameMixin
 --- @field headerText any # HOUSING_BLUEPRINT_RENAME_HEADER
 --- @field isExclusive boolean # true

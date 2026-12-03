@@ -12,6 +12,14 @@ SocialToastCloseButtonMixin = {}
  --- @class SocialToastMixin
 SocialToastMixin = {}
 
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SocialToast/SocialToast.lua#L33)
+ --- @class ShardTransferImminentMixin
+ShardTransferImminentMixin = {}
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SocialToast/SocialToast.lua#L126)
+ --- @class ShardTransferImminentMinimizeMixin
+ShardTransferImminentMinimizeMixin = {}
+
 --- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SocialToast/SocialToast.lua#L3)
 function DefaultAnimOutMixin:OnFinished() end
 
@@ -29,3 +37,45 @@ function SocialToastMixin:OnEnter() end
 
 --- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SocialToast/SocialToast.lua#L28)
 function SocialToastMixin:OnLeave() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SocialToast/SocialToast.lua#L35)
+function ShardTransferImminentMixin:OnLoad() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SocialToast/SocialToast.lua#L60)
+function ShardTransferImminentMixin:InitMKB() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SocialToast/SocialToast.lua#L67)
+function ShardTransferImminentMixin:UninitMKB() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SocialToast/SocialToast.lua#L74)
+function ShardTransferImminentMixin:OnEvent(event, ...) end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SocialToast/SocialToast.lua#L84)
+function ShardTransferImminentMixin:Start() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SocialToast/SocialToast.lua#L91)
+function ShardTransferImminentMixin:OnUpdate(elapsed) end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SocialToast/SocialToast.lua#L117)
+function ShardTransferImminentMixin:OnClick() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SocialToast/SocialToast.lua#L128)
+function ShardTransferImminentMinimizeMixin:OnLoad() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SocialToast/SocialToast.lua#L152)
+function ShardTransferImminentMinimizeMixin:InitMKB() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SocialToast/SocialToast.lua#L159)
+function ShardTransferImminentMinimizeMixin:UninitMKB() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SocialToast/SocialToast.lua#L166)
+function ShardTransferImminentMinimizeMixin:OnEvent(event, ...) end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SocialToast/SocialToast.lua#L176)
+function ShardTransferImminentMinimizeMixin:Start() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SocialToast/SocialToast.lua#L183)
+function ShardTransferImminentMinimizeMixin:OnUpdate(elapsed) end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SocialToast/SocialToast.lua#L193)
+function ShardTransferImminentMinimizeMixin:OnClick() end

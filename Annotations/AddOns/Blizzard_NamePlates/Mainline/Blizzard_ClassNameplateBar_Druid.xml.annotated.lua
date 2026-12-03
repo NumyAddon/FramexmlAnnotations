@@ -1,6 +1,6 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_NamePlates/Mainline/Blizzard_ClassNameplateBar_Druid.xml#L4)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_NamePlates/Mainline/Blizzard_ClassNameplateBar_Druid.xml#L3)
 --- @class ClassNameplateBarFeralDruidFrame : Frame, DruidComboPointBarTemplate, ClassNameplateBarFrame, ClassNameplateBar, ClassNameplateBarFeralDruid
 --- @field scale string # 0.7
 --- @field resourceBarMixin any # ClassNameplateBar
@@ -20,8 +20,7 @@ ClassNameplateBarFeralDruidFrame["powerType"] = Enum.PowerType.ComboPoints -- in
 ClassNameplateBarFeralDruidFrame["tooltip1"] = COMBO_POINTS_POWER -- inherited
 ClassNameplateBarFeralDruidFrame["tooltip2"] = COMBO_POINTS_DRUID_TOOLTIP -- inherited
 ClassNameplateBarFeralDruidFrame["resourcePointTemplate"] = "DruidComboPointTemplate" -- inherited
-ClassNameplateBarFeralDruidFrame["resourcePointSetupFunc"] = DruidComboPointMixin.Setup -- inherited
-ClassNameplateBarFeralDruidFrame["resourcePointReleaseFunc"] = DruidComboPointMixin.OnRelease -- inherited
+ClassNameplateBarFeralDruidFrame["resourcePointMixin"] = DruidComboPointMixin -- inherited
 ClassNameplateBarFeralDruidFrame["class"] = "DRUID" -- inherited
 ClassNameplateBarFeralDruidFrame["maxUsablePoints"] = 5 -- inherited
 ClassNameplateBarFeralDruidFrame["layoutIndex"] = 1 -- inherited

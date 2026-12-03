@@ -10,10 +10,11 @@
 --- @class ClassTalentButtonArtTemplate_BorderSheen : Texture
 --- @field Anim ClassTalentButtonArtTemplate_BorderSheen_Anim
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_PlayerSpells/ClassTalents/Blizzard_ClassTalentButtonTemplates.xml#L7)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_PlayerSpells/ClassTalents/Blizzard_ClassTalentButtonTemplates.xml#L6)
 --- Template
 --- @class ClassTalentButtonArtTemplate : Frame, ClassTalentButtonArtMixin
 --- @field sheenMaskAtlas string # 
+--- @field buttonContext string # ButtonContext_ClassTalent
 --- @field BorderSheen ClassTalentButtonArtTemplate_BorderSheen
 --- @field BorderSheenMask MaskTexture
 

@@ -1,48 +1,48 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ActionBar/Shared/MultiActionBars.xml#L3)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ActionBar/Shared/MultiActionBars.xml#L2)
 --- Explicitly protected
 --- Template
 --- @class MultiBar1ButtonTemplate : CheckButton, ActionBarButtonTemplate
 --- @field buttonType string # MULTIACTIONBAR1BUTTON
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ActionBar/Shared/MultiActionBars.xml#L9)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ActionBar/Shared/MultiActionBars.xml#L8)
 --- Explicitly protected
 --- Template
 --- @class MultiBar2ButtonTemplate : CheckButton, ActionBarButtonTemplate
 --- @field buttonType string # MULTIACTIONBAR2BUTTON
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ActionBar/Shared/MultiActionBars.xml#L15)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ActionBar/Shared/MultiActionBars.xml#L14)
 --- Explicitly protected
 --- Template
 --- @class MultiBar3ButtonTemplate : CheckButton, ActionBarButtonTemplate
 --- @field buttonType string # MULTIACTIONBAR3BUTTON
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ActionBar/Shared/MultiActionBars.xml#L21)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ActionBar/Shared/MultiActionBars.xml#L20)
 --- Explicitly protected
 --- Template
 --- @class MultiBar4ButtonTemplate : CheckButton, ActionBarButtonTemplate
 --- @field buttonType string # MULTIACTIONBAR4BUTTON
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ActionBar/Shared/MultiActionBars.xml#L27)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ActionBar/Shared/MultiActionBars.xml#L26)
 --- Explicitly protected
 --- Template
 --- @class MultiBar5ButtonTemplate : CheckButton, ActionBarButtonTemplate
 --- @field buttonType string # MULTIACTIONBAR5BUTTON
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ActionBar/Shared/MultiActionBars.xml#L33)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ActionBar/Shared/MultiActionBars.xml#L32)
 --- Explicitly protected
 --- Template
 --- @class MultiBar6ButtonTemplate : CheckButton, ActionBarButtonTemplate
 --- @field buttonType string # MULTIACTIONBAR6BUTTON
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ActionBar/Shared/MultiActionBars.xml#L39)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ActionBar/Shared/MultiActionBars.xml#L38)
 --- Explicitly protected
 --- Template
 --- @class MultiBar7ButtonTemplate : CheckButton, ActionBarButtonTemplate
 --- @field buttonType string # MULTIACTIONBAR7BUTTON
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ActionBar/Shared/MultiActionBars.xml#L45)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ActionBar/Shared/MultiActionBars.xml#L44)
 --- @class MultiBarBottomLeft : Frame, EditModeActionBarTemplate
 --- @field buttonTemplate string # MultiBar1ButtonTemplate
 --- @field commandNamePrefix string # MULTIACTIONBAR1
@@ -74,7 +74,7 @@ MultiBarBottomLeft["system"] = Enum.EditModeSystem.ActionBar -- inherited
 MultiBarBottomLeft["systemNameString"] = HUD_EDIT_MODE_ACTION_BAR_LABEL -- inherited
 MultiBarBottomLeft["addSystemIndexToName"] = true -- inherited
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ActionBar/Shared/MultiActionBars.xml#L75)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ActionBar/Shared/MultiActionBars.xml#L74)
 --- @class MultiBarBottomRight : Frame, EditModeActionBarTemplate
 --- @field buttonTemplate string # MultiBar2ButtonTemplate
 --- @field commandNamePrefix string # MULTIACTIONBAR2
@@ -87,6 +87,7 @@ MultiBarBottomLeft["addSystemIndexToName"] = true -- inherited
 --- @field hideGridEventName string # ACTIONBAR_HIDEGRID
 --- @field systemIndex any # Enum.EditModeActionBarSystemIndices.Bar3
 --- @field skipAutomaticPositioning any # ACTION_BARS_SKIP_AUTOMATIC_POSITIONING
+--- @field isNormalBar boolean # true
 --- @field QuickKeybindGlow Texture
 MultiBarBottomRight = {}
 MultiBarBottomRight["buttonTemplate"] = "MultiBar2ButtonTemplate"
@@ -100,6 +101,7 @@ MultiBarBottomRight["showGridEventName"] = "ACTIONBAR_SHOWGRID"
 MultiBarBottomRight["hideGridEventName"] = "ACTIONBAR_HIDEGRID"
 MultiBarBottomRight["systemIndex"] = Enum.EditModeActionBarSystemIndices.Bar3
 MultiBarBottomRight["skipAutomaticPositioning"] = ACTION_BARS_SKIP_AUTOMATIC_POSITIONING
+MultiBarBottomRight["isNormalBar"] = true
 MultiBarBottomRight["system"] = Enum.EditModeSystem.ActionBar -- inherited
 MultiBarBottomRight["systemNameString"] = HUD_EDIT_MODE_ACTION_BAR_LABEL -- inherited
 MultiBarBottomRight["addSystemIndexToName"] = true -- inherited

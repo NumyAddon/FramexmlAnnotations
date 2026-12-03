@@ -1,6 +1,6 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXMLUtil/RuneforgeUtil.xml#L3)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXMLUtil/RuneforgeUtil.xml#L2)
 --- Template
 --- @class RuneforgeCovenantSigilTemplate : Frame, RuneforgeCovenantSigilMixin
 --- @field Icon Texture

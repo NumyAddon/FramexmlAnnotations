@@ -1,24 +1,24 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_PartyPoseUI/Blizzard_PartyPoseUI.xml#L55)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_PartyPoseUI/Blizzard_PartyPoseUI.xml#L54)
 --- child of PartyPoseRewardsButtonTemplate
 --- @class PartyPoseRewardsButtonTemplate_Name : FontString, GameFontHighlightMedium
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_PartyPoseUI/Blizzard_PartyPoseUI.xml#L63)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_PartyPoseUI/Blizzard_PartyPoseUI.xml#L62)
 --- child of PartyPoseRewardsButtonTemplate
 --- @class PartyPoseRewardsButtonTemplate_Count : FontString, NumberFontNormal
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_PartyPoseUI/Blizzard_PartyPoseUI.xml#L68)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_PartyPoseUI/Blizzard_PartyPoseUI.xml#L67)
 --- child of PartyPoseRewardsButtonTemplate
 --- @class PartyPoseRewardsButtonTemplate_Label : FontString, GameFontNormal
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_PartyPoseUI/Blizzard_PartyPoseUI.xml#L6)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_PartyPoseUI/Blizzard_PartyPoseUI.xml#L5)
 --- child of PartyPoseRewardsButtonTemplate
 --- @class PartyPoseRewardsButtonTemplate_AnimFade : AnimationGroup
 --- @field FadeIn Alpha
 --- @field FadeOut Alpha
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_PartyPoseUI/Blizzard_PartyPoseUI.xml#L3)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_PartyPoseUI/Blizzard_PartyPoseUI.xml#L2)
 --- Template
 --- @class PartyPoseRewardsButtonTemplate : Button, PartyPoseRewardsMixin
 --- @field Icon Texture
@@ -30,41 +30,41 @@
 --- @field Label PartyPoseRewardsButtonTemplate_Label
 --- @field AnimFade PartyPoseRewardsButtonTemplate_AnimFade
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_PartyPoseUI/Blizzard_PartyPoseUI.xml#L93)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_PartyPoseUI/Blizzard_PartyPoseUI.xml#L92)
 --- child of PartyPoseFrameTemplate
 --- @class PartyPoseFrameTemplate_Border : Frame, NineSlicePanelTemplate
 --- @field layoutType string # UniqueCornersLayout
 --- @field layoutTextureKit string # partypose-scoreboard
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_PartyPoseUI/Blizzard_PartyPoseUI.xml#L138)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_PartyPoseUI/Blizzard_PartyPoseUI.xml#L137)
 --- child of PartyPoseFrameTemplate_RewardAnimations
 --- @class PartyPoseFrameTemplate_RewardAnimations_RewardFrame : Button, PartyPoseRewardsButtonTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_PartyPoseUI/Blizzard_PartyPoseUI.xml#L149)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_PartyPoseUI/Blizzard_PartyPoseUI.xml#L148)
 --- child of PartyPoseFrameTemplate_RewardAnimations_HoldModelScene
 --- @class PartyPoseFrameTemplate_RewardAnimations_HoldModelScene_RewardModelAnim : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_PartyPoseUI/Blizzard_PartyPoseUI.xml#L143)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_PartyPoseUI/Blizzard_PartyPoseUI.xml#L142)
 --- child of PartyPoseFrameTemplate_RewardAnimations
 --- @class PartyPoseFrameTemplate_RewardAnimations_HoldModelScene : ModelScene, NonInteractableModelSceneMixinTemplate
 --- @field RewardModelAnim PartyPoseFrameTemplate_RewardAnimations_HoldModelScene_RewardModelAnim
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_PartyPoseUI/Blizzard_PartyPoseUI.xml#L156)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_PartyPoseUI/Blizzard_PartyPoseUI.xml#L155)
 --- child of PartyPoseFrameTemplate_RewardAnimations
 --- @class PartyPoseFrameTemplate_RewardAnimations_ImpactModelScene : ModelScene, NonInteractableModelSceneMixinTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_PartyPoseUI/Blizzard_PartyPoseUI.xml#L132)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_PartyPoseUI/Blizzard_PartyPoseUI.xml#L131)
 --- child of PartyPoseFrameTemplate
 --- @class PartyPoseFrameTemplate_RewardAnimations : Frame
 --- @field RewardFrame PartyPoseFrameTemplate_RewardAnimations_RewardFrame
 --- @field HoldModelScene PartyPoseFrameTemplate_RewardAnimations_HoldModelScene
 --- @field ImpactModelScene PartyPoseFrameTemplate_RewardAnimations_ImpactModelScene
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_PartyPoseUI/Blizzard_PartyPoseUI.xml#L118)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_PartyPoseUI/Blizzard_PartyPoseUI.xml#L117)
 --- child of PartyPoseFrameTemplate
 --- @class PartyPoseFrameTemplate_TitleText : FontString, Game42Font
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_PartyPoseUI/Blizzard_PartyPoseUI.xml#L90)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_PartyPoseUI/Blizzard_PartyPoseUI.xml#L89)
 --- Template
 --- @class PartyPoseFrameTemplate : Frame
 --- @field Border PartyPoseFrameTemplate_Border
@@ -73,39 +73,39 @@
 --- @field TitleBg Texture
 --- @field TitleText PartyPoseFrameTemplate_TitleText
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_PartyPoseUI/Blizzard_PartyPoseUI.xml#L302)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_PartyPoseUI/Blizzard_PartyPoseUI.xml#L301)
 --- child of PartyPoseModelFrameTemplate
 --- @class PartyPoseModelFrameTemplate_InsetBorderTopLeft : Texture, UI_Frame_InnerTopLeft
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_PartyPoseUI/Blizzard_PartyPoseUI.xml#L307)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_PartyPoseUI/Blizzard_PartyPoseUI.xml#L306)
 --- child of PartyPoseModelFrameTemplate
 --- @class PartyPoseModelFrameTemplate_InsetBorderTopRight : Texture, UI_Frame_InnerTopRight
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_PartyPoseUI/Blizzard_PartyPoseUI.xml#L313)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_PartyPoseUI/Blizzard_PartyPoseUI.xml#L312)
 --- child of PartyPoseModelFrameTemplate
 --- @class PartyPoseModelFrameTemplate_InsetBorderBottomLeft : Texture, UI_Frame_InnerBotLeftCorner
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_PartyPoseUI/Blizzard_PartyPoseUI.xml#L319)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_PartyPoseUI/Blizzard_PartyPoseUI.xml#L318)
 --- child of PartyPoseModelFrameTemplate
 --- @class PartyPoseModelFrameTemplate_InsetBorderBottomRight : Texture, UI_Frame_InnerBotRight
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_PartyPoseUI/Blizzard_PartyPoseUI.xml#L325)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_PartyPoseUI/Blizzard_PartyPoseUI.xml#L324)
 --- child of PartyPoseModelFrameTemplate
 --- @class PartyPoseModelFrameTemplate_InsetBorderTop : Texture, _UI_Frame_InnerTopTile
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_PartyPoseUI/Blizzard_PartyPoseUI.xml#L331)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_PartyPoseUI/Blizzard_PartyPoseUI.xml#L330)
 --- child of PartyPoseModelFrameTemplate
 --- @class PartyPoseModelFrameTemplate_InsetBorderBottom : Texture, _UI_Frame_InnerBotTile
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_PartyPoseUI/Blizzard_PartyPoseUI.xml#L337)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_PartyPoseUI/Blizzard_PartyPoseUI.xml#L336)
 --- child of PartyPoseModelFrameTemplate
 --- @class PartyPoseModelFrameTemplate_InsetBorderLeft : Texture, _UI_Frame_InnerLeftTile
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_PartyPoseUI/Blizzard_PartyPoseUI.xml#L343)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_PartyPoseUI/Blizzard_PartyPoseUI.xml#L342)
 --- child of PartyPoseModelFrameTemplate
 --- @class PartyPoseModelFrameTemplate_InsetBorderRight : Texture, _UI_Frame_InnerRightTile
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_PartyPoseUI/Blizzard_PartyPoseUI.xml#L166)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_PartyPoseUI/Blizzard_PartyPoseUI.xml#L165)
 --- Template
 --- @class PartyPoseModelFrameTemplate : ModelScene, NonInteractableModelSceneMixinTemplate
 --- @field Bg Texture
@@ -134,7 +134,7 @@
 --- @field InsetBorderLeft PartyPoseModelFrameTemplate_InsetBorderLeft
 --- @field InsetBorderRight PartyPoseModelFrameTemplate_InsetBorderRight
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_PartyPoseUI/Blizzard_PartyPoseUI.xml#L352)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_PartyPoseUI/Blizzard_PartyPoseUI.xml#L351)
 --- Template
 --- @class PartyPoseModelShadowTextureTemplate : Texture
 

@@ -28,6 +28,14 @@ HouseInspectorButtonMixin = {}
  --- @class HouseSettingsButtonMixin
 HouseSettingsButtonMixin = {}
 
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingControls/Blizzard_HousingControlButton.lua#L290)
+ --- @class HouseGuestbookButtonMixin
+HouseGuestbookButtonMixin = {}
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingControls/Blizzard_HousingControlButton.lua#L321)
+ --- @class HouseLeaveShowcaseButtonMixin
+HouseLeaveShowcaseButtonMixin = {}
+
 --- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingControls/Blizzard_HousingControlButton.lua#L3)
 function BaseHousingControlButtonMixin:GetDefaultTexture() end
 
@@ -111,3 +119,24 @@ function HouseSettingsButtonMixin:IsActive() end
 
 --- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingControls/Blizzard_HousingControlButton.lua#L276)
 function HouseSettingsButtonMixin:CheckEnabled() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingControls/Blizzard_HousingControlButton.lua#L292)
+function HouseGuestbookButtonMixin:EnterMode() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingControls/Blizzard_HousingControlButton.lua#L300)
+function HouseGuestbookButtonMixin:LeaveMode() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingControls/Blizzard_HousingControlButton.lua#L304)
+function HouseGuestbookButtonMixin:IsActive() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingControls/Blizzard_HousingControlButton.lua#L308)
+function HouseGuestbookButtonMixin:CheckEnabled() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingControls/Blizzard_HousingControlButton.lua#L323)
+function HouseLeaveShowcaseButtonMixin:OnClick() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingControls/Blizzard_HousingControlButton.lua#L331)
+function HouseLeaveShowcaseButtonMixin:IsActive() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingControls/Blizzard_HousingControlButton.lua#L335)
+function HouseLeaveShowcaseButtonMixin:CheckEnabled() end

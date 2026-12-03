@@ -1,6 +1,6 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UnitFrame/Shared/TargetFrameAuraContainer.xml#L4)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UnitFrame/Shared/TargetFrameAuraContainer.xml#L3)
 --- Template
 --- @class TargetFrameAuraContainerTemplate : AuraContainer, TargetFrameAuraContainerInboundMixin
 --- @field maxBuffs any # TargetFrameAuraContainerDefaults.MaxBuffs

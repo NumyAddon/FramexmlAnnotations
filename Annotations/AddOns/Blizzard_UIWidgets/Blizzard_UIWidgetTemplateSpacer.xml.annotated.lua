@@ -1,6 +1,6 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIWidgets/Blizzard_UIWidgetTemplateSpacer.xml#L3)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIWidgets/Blizzard_UIWidgetTemplateSpacer.xml#L2)
 --- Template
 --- @class UIWidgetTemplateSpacer : Frame, UIWidgetBaseTemplate, UIWidgetTemplateSpacerMixin
 

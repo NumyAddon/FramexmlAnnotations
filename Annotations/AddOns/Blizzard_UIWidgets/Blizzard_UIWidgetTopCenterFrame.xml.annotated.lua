@@ -1,6 +1,6 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIWidgets/Blizzard_UIWidgetTopCenterFrame.xml#L3)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIWidgets/Blizzard_UIWidgetTopCenterFrame.xml#L2)
 --- @class UIWidgetTopCenterContainerFrame : Frame, UIWidgetContainerTemplate, UIWidgetTopCenterContainerMixin
 UIWidgetTopCenterContainerFrame = {}
 UIWidgetTopCenterContainerFrame["showAndHideOnWidgetSetRegistration"] = true -- inherited

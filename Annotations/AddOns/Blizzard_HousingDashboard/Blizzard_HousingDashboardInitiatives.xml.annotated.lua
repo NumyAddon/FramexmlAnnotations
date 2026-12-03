@@ -1,10 +1,10 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L31)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L30)
 --- child of HousingDashboard_InitiativeTaskActivityEntryTemplate
 --- @class HousingDashboard_InitiativeTaskActivityEntryTemplate_ActivityMessage : FontString, GameFontNormalSmall2
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L5)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L4)
 --- Template
 --- @class HousingDashboard_InitiativeTaskActivityEntryTemplate : Frame
 --- @field Divider Texture
@@ -12,15 +12,15 @@
 --- @field Checkmark Texture
 --- @field ActivityMessage HousingDashboard_InitiativeTaskActivityEntryTemplate_ActivityMessage
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L68)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L67)
 --- child of HousingDashboard_InitiativeTaskTemplate
 --- @class HousingDashboard_InitiativeTaskTemplate_Title : FontString, GameFontHighlightSmall2
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L89)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L88)
 --- child of HousingDashboard_InitiativeTaskTemplate
 --- @class HousingDashboard_InitiativeTaskTemplate_ActivityXP : FontString, GameFontNormalMed2
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L42)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L41)
 --- Template
 --- @class HousingDashboard_InitiativeTaskTemplate : Button, InitiativeTaskButtonMixin
 --- @field BG Texture
@@ -33,15 +33,15 @@
 --- @field Checkmark Texture
 --- @field CollapseIconAlphaAdd Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L145)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L144)
 --- child of HousingDashboard_InitiativeSubtaskTemplate
 --- @class HousingDashboard_InitiativeSubtaskTemplate_Title : FontString, GameFontHighlightSmall2
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L152)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L151)
 --- child of HousingDashboard_InitiativeSubtaskTemplate
 --- @class HousingDashboard_InitiativeSubtaskTemplate_ActivityXP : FontString, GameFontNormalMed2
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L121)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L120)
 --- Template
 --- @class HousingDashboard_InitiativeSubtaskTemplate : Button, InitiativeTaskButtonMixin
 --- @field BG Texture
@@ -50,11 +50,11 @@
 --- @field Title HousingDashboard_InitiativeSubtaskTemplate_Title
 --- @field ActivityXP HousingDashboard_InitiativeSubtaskTemplate_ActivityXP
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L237)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L236)
 --- child of ProgressThresholdTemplate_Reward
 --- @class ProgressThresholdTemplate_Reward_ThresholdReached : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L185)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L184)
 --- child of ProgressThresholdTemplate
 --- @class ProgressThresholdTemplate_Reward : Frame
 --- @field Icon Texture
@@ -66,18 +66,18 @@
 --- @field CheckmarkFlipbook Texture
 --- @field ThresholdReached ProgressThresholdTemplate_Reward_ThresholdReached
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L168)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L167)
 --- Template
 --- @class ProgressThresholdTemplate : Frame, ProgressThresholdMixin
 --- @field Reward ProgressThresholdTemplate_Reward
 --- @field LineComplete Texture
 --- @field LineIncomplete Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L321)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L320)
 --- child of ProgressThresholdLargeTemplate_Reward
 --- @class ProgressThresholdLargeTemplate_Reward_ThresholdReached : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L262)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L261)
 --- child of ProgressThresholdLargeTemplate
 --- @class ProgressThresholdLargeTemplate_Reward : Frame
 --- @field IconBG Texture
@@ -90,105 +90,105 @@
 --- @field CheckmarkFlipbook Texture
 --- @field ThresholdReached ProgressThresholdLargeTemplate_Reward_ThresholdReached
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L259)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L258)
 --- Template
 --- @class ProgressThresholdLargeTemplate : Frame, ProgressThresholdMixin
 --- @field Reward ProgressThresholdLargeTemplate_Reward
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L356)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L355)
 --- child of InitiativesFrameTemplate_InitiativesArt
 --- @class InitiativesFrameTemplate_InitiativesArt_BorderArt : Frame
---- @field InitiativesCornerTL Texture
---- @field InitiativesCornerTR Texture
---- @field InitiativesCornerBL Texture
---- @field InitiativesCornerBR Texture
+--- @field FiligreeTL Texture
+--- @field FiligreeTR Texture
+--- @field FiligreeBL Texture
+--- @field FiligreeBR Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L344)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L343)
 --- child of InitiativesFrameTemplate
 --- @class InitiativesFrameTemplate_InitiativesArt : Frame
 --- @field BorderArt InitiativesFrameTemplate_InitiativesArt_BorderArt
 --- @field InitiativesBG Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L391)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L393)
 --- child of InitiativesFrameTemplate_NoInitiativeSetFrame
 --- @class InitiativesFrameTemplate_NoInitiativeSetFrame_TitleText : FontString, Game15Font_Shadow
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L388)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L390)
 --- child of InitiativesFrameTemplate
 --- @class InitiativesFrameTemplate_NoInitiativeSetFrame : Frame
 --- @field TitleText InitiativesFrameTemplate_NoInitiativeSetFrame_TitleText
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L467)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L469)
 --- child of InitiativesFrameTemplate_InitiativeSetFrame_InitiativeTimer
 --- @class InitiativesFrameTemplate_InitiativeSetFrame_InitiativeTimer_TimeRemaining : FontString, GameFontHighlightSmall2
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L445)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L447)
 --- child of InitiativesFrameTemplate_InitiativeSetFrame
 --- @class InitiativesFrameTemplate_InitiativeSetFrame_InitiativeTimer : Frame
 --- @field TimerBG Texture
 --- @field TimerIcon Texture
 --- @field TimeRemaining InitiativesFrameTemplate_InitiativeSetFrame_InitiativeTimer_TimeRemaining
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L501)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L503)
 --- child of InitiativesFrameTemplate_InitiativeSetFrame_ProgressBar_TextContainer
 --- @class InitiativesFrameTemplate_InitiativeSetFrame_ProgressBar_TextContainer_Points : FontString, GameFontHighlight
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L507)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L509)
 --- child of InitiativesFrameTemplate_InitiativeSetFrame_ProgressBar_TextContainer
 --- @class InitiativesFrameTemplate_InitiativeSetFrame_ProgressBar_TextContainer_ProgressText : FontString, GameFontHighlight
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L498)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L500)
 --- child of InitiativesFrameTemplate_InitiativeSetFrame_ProgressBar
 --- @class InitiativesFrameTemplate_InitiativeSetFrame_ProgressBar_TextContainer : Frame
 --- @field Points InitiativesFrameTemplate_InitiativeSetFrame_ProgressBar_TextContainer_Points
 --- @field ProgressText InitiativesFrameTemplate_InitiativeSetFrame_ProgressBar_TextContainer_ProgressText
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L536)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L538)
 --- child of InitiativesFrameTemplate_InitiativeSetFrame_ProgressBar_BarEnd
 --- @class InitiativesFrameTemplate_InitiativeSetFrame_ProgressBar_BarEnd_Sparkles : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L516)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L518)
 --- child of InitiativesFrameTemplate_InitiativeSetFrame_ProgressBar
 --- @class InitiativesFrameTemplate_InitiativeSetFrame_ProgressBar_BarEnd : Frame
 --- @field Overlay Texture
 --- @field Flipbook Texture
 --- @field Sparkles InitiativesFrameTemplate_InitiativeSetFrame_ProgressBar_BarEnd_Sparkles
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L478)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L480)
 --- child of InitiativesFrameTemplate_InitiativeSetFrame
 --- @class InitiativesFrameTemplate_InitiativeSetFrame_ProgressBar : StatusBar
 --- @field TextContainer InitiativesFrameTemplate_InitiativeSetFrame_ProgressBar_TextContainer
 --- @field BarEnd InitiativesFrameTemplate_InitiativeSetFrame_ProgressBar_BarEnd
 --- @field BarBackground Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L580)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L582)
 --- child of InitiativesFrameTemplate_InitiativeSetFrame_InitiativeActiveNeighborhoodSwitcher
 --- @class InitiativesFrameTemplate_InitiativeSetFrame_InitiativeActiveNeighborhoodSwitcher_SwitchActiveNeighborhoodBtn : Button, UIPanelButtonTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L594)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L596)
 --- child of InitiativesFrameTemplate_InitiativeSetFrame_InitiativeActiveNeighborhoodSwitcher_CurrentlyActiveInfo
 --- @class InitiativesFrameTemplate_InitiativeSetFrame_InitiativeActiveNeighborhoodSwitcher_CurrentlyActiveInfo_CurrentlyActive : FontString, GameFontNormal
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L600)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L602)
 --- child of InitiativesFrameTemplate_InitiativeSetFrame_InitiativeActiveNeighborhoodSwitcher_CurrentlyActiveInfo
 --- @class InitiativesFrameTemplate_InitiativeSetFrame_InitiativeActiveNeighborhoodSwitcher_CurrentlyActiveInfo_ActiveName : FontString, GameFontHighlightLarge
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L606)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L608)
 --- child of InitiativesFrameTemplate_InitiativeSetFrame_InitiativeActiveNeighborhoodSwitcher_CurrentlyActiveInfo
 --- @class InitiativesFrameTemplate_InitiativeSetFrame_InitiativeActiveNeighborhoodSwitcher_CurrentlyActiveInfo_ActiveNeighborhoodName : FontString, GameFontNormalMed2
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L587)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L589)
 --- child of InitiativesFrameTemplate_InitiativeSetFrame_InitiativeActiveNeighborhoodSwitcher
 --- @class InitiativesFrameTemplate_InitiativeSetFrame_InitiativeActiveNeighborhoodSwitcher_CurrentlyActiveInfo : Frame
 --- @field CurrentlyActive InitiativesFrameTemplate_InitiativeSetFrame_InitiativeActiveNeighborhoodSwitcher_CurrentlyActiveInfo_CurrentlyActive
 --- @field ActiveName InitiativesFrameTemplate_InitiativeSetFrame_InitiativeActiveNeighborhoodSwitcher_CurrentlyActiveInfo_ActiveName
 --- @field ActiveNeighborhoodName InitiativesFrameTemplate_InitiativeSetFrame_InitiativeActiveNeighborhoodSwitcher_CurrentlyActiveInfo_ActiveNeighborhoodName
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L572)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L574)
 --- child of InitiativesFrameTemplate_InitiativeSetFrame_InitiativeActiveNeighborhoodSwitcher
 --- @class InitiativesFrameTemplate_InitiativeSetFrame_InitiativeActiveNeighborhoodSwitcher_ActiveEndeavorHelpText : FontString, GameFontNormalMed1
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L547)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L549)
 --- child of InitiativesFrameTemplate_InitiativeSetFrame
 --- @class InitiativesFrameTemplate_InitiativeSetFrame_InitiativeActiveNeighborhoodSwitcher : Frame
 --- @field SwitchActiveNeighborhoodBtn InitiativesFrameTemplate_InitiativeSetFrame_InitiativeActiveNeighborhoodSwitcher_SwitchActiveNeighborhoodBtn
@@ -197,11 +197,11 @@
 --- @field BorderTop Texture
 --- @field ActiveEndeavorHelpText InitiativesFrameTemplate_InitiativeSetFrame_InitiativeActiveNeighborhoodSwitcher_ActiveEndeavorHelpText
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L664)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L666)
 --- child of InitiativesFrameTemplate_InitiativeSetFrame_InitiativeTasks_TaskListTitleContainer
 --- @class InitiativesFrameTemplate_InitiativeSetFrame_InitiativeTasks_TaskListTitleContainer_Title : FontString, GameFontHighlightLarge
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L661)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L663)
 --- child of InitiativesFrameTemplate_InitiativeSetFrame_InitiativeTasks
 --- @class InitiativesFrameTemplate_InitiativeSetFrame_InitiativeTasks_TaskListTitleContainer : Frame
 --- @field Title InitiativesFrameTemplate_InitiativeSetFrame_InitiativeTasks_TaskListTitleContainer_Title
@@ -211,16 +211,16 @@
 --- @field TitleFoliage Texture
 --- @field TitleCornerBR Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L706)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L708)
 --- child of InitiativesFrameTemplate_InitiativeSetFrame_InitiativeTasks
 --- @class InitiativesFrameTemplate_InitiativeSetFrame_InitiativeTasks_TaskList : Frame, WowScrollBoxList
 --- @field wheelPanScalar number # 1
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L716)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L718)
 --- child of InitiativesFrameTemplate_InitiativeSetFrame_InitiativeTasks
 --- @class InitiativesFrameTemplate_InitiativeSetFrame_InitiativeTasks_ScrollBar : EventFrame, MinimalScrollBar
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L619)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L621)
 --- child of InitiativesFrameTemplate_InitiativeSetFrame
 --- @class InitiativesFrameTemplate_InitiativeSetFrame_InitiativeTasks : Frame
 --- @field TaskListTitleContainer InitiativesFrameTemplate_InitiativeSetFrame_InitiativeTasks_TaskListTitleContainer
@@ -231,11 +231,11 @@
 --- @field BorderRight Texture
 --- @field TitleCornerTR Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L776)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L778)
 --- child of InitiativesFrameTemplate_InitiativeSetFrame_InitiativeActivity_ActivityLogTitleContainer
 --- @class InitiativesFrameTemplate_InitiativeSetFrame_InitiativeActivity_ActivityLogTitleContainer_Title : FontString, GameFontHighlightLarge
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L773)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L775)
 --- child of InitiativesFrameTemplate_InitiativeSetFrame_InitiativeActivity
 --- @class InitiativesFrameTemplate_InitiativeSetFrame_InitiativeActivity_ActivityLogTitleContainer : Frame
 --- @field Title InitiativesFrameTemplate_InitiativeSetFrame_InitiativeActivity_ActivityLogTitleContainer_Title
@@ -245,20 +245,20 @@
 --- @field TitleFoliage Texture
 --- @field TitleCornerBL Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L818)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L820)
 --- child of InitiativesFrameTemplate_InitiativeSetFrame_InitiativeActivity
 --- @class InitiativesFrameTemplate_InitiativeSetFrame_InitiativeActivity_ActivityLog : Frame, WowScrollBoxList
 --- @field wheelPanScalar number # 1
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L828)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L830)
 --- child of InitiativesFrameTemplate_InitiativeSetFrame_InitiativeActivity
 --- @class InitiativesFrameTemplate_InitiativeSetFrame_InitiativeActivity_ScrollBar : EventFrame, MinimalScrollBar
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L765)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L767)
 --- child of InitiativesFrameTemplate_InitiativeSetFrame_InitiativeActivity
 --- @class InitiativesFrameTemplate_InitiativeSetFrame_InitiativeActivity_NoActivityText : FontString, Game15Font_Shadow
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L726)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L728)
 --- child of InitiativesFrameTemplate_InitiativeSetFrame
 --- @class InitiativesFrameTemplate_InitiativeSetFrame_InitiativeActivity : Frame
 --- @field ActivityLogTitleContainer InitiativesFrameTemplate_InitiativeSetFrame_InitiativeActivity_ActivityLogTitleContainer
@@ -270,24 +270,24 @@
 --- @field TitleCornerTR Texture
 --- @field NoActivityText InitiativesFrameTemplate_InitiativeSetFrame_InitiativeActivity_NoActivityText
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L407)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L409)
 --- child of InitiativesFrameTemplate_InitiativeSetFrame
 --- @class InitiativesFrameTemplate_InitiativeSetFrame_InitiativeName : FontString, GameFontHighlightLarge2
 --- @field maxWidth number # 560
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L417)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L419)
 --- child of InitiativesFrameTemplate_InitiativeSetFrame
 --- @class InitiativesFrameTemplate_InitiativeSetFrame_InitiativesXPIcon : Texture, HouseXPCapIconMixin
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L428)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L430)
 --- child of InitiativesFrameTemplate_InitiativeSetFrame
 --- @class InitiativesFrameTemplate_InitiativeSetFrame_InitiativeDescription : FontString, GameFontNormalMed1
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L435)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L437)
 --- child of InitiativesFrameTemplate_InitiativeSetFrame
 --- @class InitiativesFrameTemplate_InitiativeSetFrame_NeighborhoodGroupText : FontString, GameFontNormalMed1
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L400)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L402)
 --- child of InitiativesFrameTemplate
 --- @class InitiativesFrameTemplate_InitiativeSetFrame : Frame
 --- @field InitiativeTimer InitiativesFrameTemplate_InitiativeSetFrame_InitiativeTimer
@@ -300,7 +300,7 @@
 --- @field InitiativeDescription InitiativesFrameTemplate_InitiativeSetFrame_InitiativeDescription
 --- @field NeighborhoodGroupText InitiativesFrameTemplate_InitiativeSetFrame_NeighborhoodGroupText
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L342)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardInitiatives.xml#L341)
 --- Template
 --- @class InitiativesFrameTemplate : Frame, InitiativesTabMixin
 --- @field InitiativesArt InitiativesFrameTemplate_InitiativesArt

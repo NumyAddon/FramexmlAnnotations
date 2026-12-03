@@ -1,31 +1,31 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIWidgets/Blizzard_UIWidgetTemplateScenarioHeaderDelves.xml#L18)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIWidgets/Blizzard_UIWidgetTemplateScenarioHeaderDelves.xml#L17)
 --- child of UIWidgetTemplateScenarioHeaderDelves_TierFrame
 --- @class UIWidgetTemplateScenarioHeaderDelves_TierFrame_Text : FontString, GameFontHighlightLarge
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIWidgets/Blizzard_UIWidgetTemplateScenarioHeaderDelves.xml#L5)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIWidgets/Blizzard_UIWidgetTemplateScenarioHeaderDelves.xml#L4)
 --- child of UIWidgetTemplateScenarioHeaderDelves
 --- @class UIWidgetTemplateScenarioHeaderDelves_TierFrame : Frame, ResizeLayoutFrame, UIWidgetTemplateScenarioHeaderDelvesTierFrameMixin
 --- @field Flag Texture
 --- @field Text UIWidgetTemplateScenarioHeaderDelves_TierFrame_Text
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIWidgets/Blizzard_UIWidgetTemplateScenarioHeaderDelves.xml#L31)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIWidgets/Blizzard_UIWidgetTemplateScenarioHeaderDelves.xml#L30)
 --- child of UIWidgetTemplateScenarioHeaderDelves
 --- @class UIWidgetTemplateScenarioHeaderDelves_CurrencyContainer : Frame, HorizontalLayoutFrame
 --- @field spacing number # 10
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIWidgets/Blizzard_UIWidgetTemplateScenarioHeaderDelves.xml#L40)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIWidgets/Blizzard_UIWidgetTemplateScenarioHeaderDelves.xml#L39)
 --- child of UIWidgetTemplateScenarioHeaderDelves
 --- @class UIWidgetTemplateScenarioHeaderDelves_SpellContainer : Frame, HorizontalLayoutFrame
 --- @field spacing number # 3
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIWidgets/Blizzard_UIWidgetTemplateScenarioHeaderDelves.xml#L49)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIWidgets/Blizzard_UIWidgetTemplateScenarioHeaderDelves.xml#L48)
 --- child of UIWidgetTemplateScenarioHeaderDelves
 --- @class UIWidgetTemplateScenarioHeaderDelves_RewardFrame : Frame, UIWidgetTemplateTooltipFrame
 --- @field Texture Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIWidgets/Blizzard_UIWidgetTemplateScenarioHeaderDelves.xml#L3)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIWidgets/Blizzard_UIWidgetTemplateScenarioHeaderDelves.xml#L2)
 --- Template
 --- @class UIWidgetTemplateScenarioHeaderDelves : Frame, UIWidgetBaseScenarioHeaderTemplate, UIWidgetTemplateScenarioHeaderDelvesMixin
 --- @field TierFrame UIWidgetTemplateScenarioHeaderDelves_TierFrame

@@ -1,61 +1,61 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L5)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L4)
 --- Template
 --- @class RAFInfoButtonTemplate : Button
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L13)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L12)
 --- child of RAFClaimRewardButtonBaseTemplate
 --- @class RAFClaimRewardButtonBaseTemplate_YellowGlow : Frame
 --- @field Left Texture
 --- @field Right Texture
 --- @field Middle Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L42)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L41)
 --- child of RAFClaimRewardButtonBaseTemplate
 --- @class RAFClaimRewardButtonBaseTemplate_UnclaimedRewardsAnim : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L11)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L10)
 --- Template
 --- @class RAFClaimRewardButtonBaseTemplate : Button, RecruitAFriendClaimRewardButtonBaseMixin
 --- @field YellowGlow RAFClaimRewardButtonBaseTemplate_YellowGlow
 --- @field UnclaimedRewardsAnim RAFClaimRewardButtonBaseTemplate_UnclaimedRewardsAnim
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L110)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L109)
 --- child of RecruitAFriendRewardsFrame_Title
 --- @class RecruitAFriendRewardsFrame_Title_Text : FontString, UserScaledFontGameHighlight
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L103)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L102)
 --- child of RecruitAFriendRewardsFrame
 --- @class RecruitAFriendRewardsFrame_Title : Frame, TruncatedTooltipScriptTemplate
 --- @field Text RecruitAFriendRewardsFrame_Title_Text
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L124)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L123)
 --- child of RecruitAFriendRewardsFrame_Description
 --- @class RecruitAFriendRewardsFrame_Description_Text : FontString, UserScaledFontGameNormalSmall
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L117)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L116)
 --- child of RecruitAFriendRewardsFrame
 --- @class RecruitAFriendRewardsFrame_Description : Frame, TruncatedTooltipScriptTemplate
 --- @field Text RecruitAFriendRewardsFrame_Description_Text
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L131)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L130)
 --- child of RecruitAFriendRewardsFrame
 --- @class RecruitAFriendRewardsFrame_Border : Frame, DialogBorderNoCenterTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L132)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L131)
 --- child of RecruitAFriendRewardsFrame
 --- @class RecruitAFriendRewardsFrame_CloseButton : Button, UIPanelCloseButton
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L142)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L141)
 --- child of RecruitAFriendRewardsFrame
 --- @class RecruitAFriendRewardsFrame_ClaimLegacyRewardsButton : Button, UIPanelDynamicResizeButtonTemplate, RAFClaimRewardButtonBaseTemplate, RecruitAFriendClaimLegacyRewardsButtonMixin
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L153)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L152)
 --- child of RecruitAFriendRewardsFrame
 --- @class RecruitAFriendRewardsFrame_VersionInfoButton : Button, RAFInfoButtonTemplate, RecruitAFriendVersionInfoButtonMixin
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L54)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L53)
 --- @class RecruitAFriendRewardsFrame : Frame, ResizeLayoutFrame, RecruitAFriendRewardsFrameMixin
 --- @field widthPadding number # 20
 --- @field heightPadding number # 19
@@ -79,11 +79,11 @@ RecruitAFriendRewardsFrame["heightPadding"] = 19
 RecruitAFriendRewardsFrame["legacyBackgroundAtlas"] = "RecruitAFriend_RewardPane_Parchment"
 RecruitAFriendRewardsFrame["backgroundAtlas"] = "RecruitAFriend_RewardPane_Parchment_Generic"
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L192)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L191)
 --- child of RecruitAFriendRewardTabTemplate
 --- @class RecruitAFriendRewardTabTemplate_UnclaimedRewardsAnim : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L170)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L169)
 --- Template
 --- @class RecruitAFriendRewardTabTemplate : CheckButton, CallbackRegistrantTemplate, RecruitAFriendRewardTabMixin
 --- @field IconAtlasFormat string # recruitafriend_%s_tab_icon
@@ -92,7 +92,7 @@ RecruitAFriendRewardsFrame["backgroundAtlas"] = "RecruitAFriend_RewardPane_Parch
 --- @field BorderGlow Texture
 --- @field UnclaimedRewardsAnim RecruitAFriendRewardTabTemplate_UnclaimedRewardsAnim
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L204)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L203)
 --- Template
 --- @class RecruitAFriendRewardButtonTemplate : Button, RecruitAFriendRewardButtonMixin
 --- @field Icon_RingClaimed string # RecruitAFriend_ClaimPane_GoldRing
@@ -100,69 +100,69 @@ RecruitAFriendRewardsFrame["backgroundAtlas"] = "RecruitAFriend_RewardPane_Parch
 --- @field Icon Texture
 --- @field IconOverlay Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L231)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L230)
 --- child of RecruitAFriendRewardTemplate
 --- @class RecruitAFriendRewardTemplate_Button : Button, RecruitAFriendRewardButtonTemplate, RecruitAFriendRewardButtonWithCheckMixin
 --- @field IconBorder Texture
 --- @field CheckMark Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L256)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L255)
 --- child of RecruitAFriendRewardTemplate_Months
 --- @class RecruitAFriendRewardTemplate_Months_Text : FontString, UserScaledFontGameNormal
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L249)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L248)
 --- child of RecruitAFriendRewardTemplate
 --- @class RecruitAFriendRewardTemplate_Months : Frame, TruncatedTooltipScriptTemplate
 --- @field Text RecruitAFriendRewardTemplate_Months_Text
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L228)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L227)
 --- Template
 --- @class RecruitAFriendRewardTemplate : Frame, RecruitAFriendRewardMixin
 --- @field Button RecruitAFriendRewardTemplate_Button
 --- @field Months RecruitAFriendRewardTemplate_Months
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L308)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L307)
 --- child of RecruitAFriendRecruitmentFrame
 --- @class RecruitAFriendRecruitmentFrame_Border : Frame, DialogBorderTranslucentTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L309)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L308)
 --- child of RecruitAFriendRecruitmentFrame
 --- @class RecruitAFriendRecruitmentFrame_CloseButton : Button, UIPanelCloseButton
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L319)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L318)
 --- child of RecruitAFriendRecruitmentFrame
 --- @class RecruitAFriendRecruitmentFrame_GenerateOrCopyLinkButton : Button, FriendsFrameButtonTemplate, RecruitAFriendGenerateOrCopyLinkButtonMixin
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L337)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L336)
 --- child of RecruitAFriendRecruitmentFrame_EditBox
 --- @class RecruitAFriendRecruitmentFrame_EditBox_Instructions : FontString, GameFontDisableSmall2
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L330)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L329)
 --- child of RecruitAFriendRecruitmentFrame
 --- @class RecruitAFriendRecruitmentFrame_EditBox : EditBox, InputBoxTemplate
 --- @field Instructions RecruitAFriendRecruitmentFrame_EditBox_Instructions
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L273)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L272)
 --- child of RecruitAFriendRecruitmentFrame
 --- @class RecruitAFriendRecruitmentFrame_Title : FontString, SystemFont_Shadow_Large
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L279)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L278)
 --- child of RecruitAFriendRecruitmentFrame
 --- @class RecruitAFriendRecruitmentFrame_Description : FontString, FriendsFont_Large
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L286)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L285)
 --- child of RecruitAFriendRecruitmentFrame
 --- @class RecruitAFriendRecruitmentFrame_FactionAndRealm : FontString, FriendsFont_Normal
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L292)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L291)
 --- child of RecruitAFriendRecruitmentFrame
 --- @class RecruitAFriendRecruitmentFrame_InfoText1 : FontString, FriendsFont_Normal
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L299)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L298)
 --- child of RecruitAFriendRecruitmentFrame
 --- @class RecruitAFriendRecruitmentFrame_InfoText2 : FontString, FriendsFont_Normal
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L266)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L265)
 --- @class RecruitAFriendRecruitmentFrame : Frame, RecruitAFriendRecruitmentFrameMixin
 --- @field Border RecruitAFriendRecruitmentFrame_Border
 --- @field CloseButton RecruitAFriendRecruitmentFrame_CloseButton
@@ -175,35 +175,35 @@ RecruitAFriendRewardsFrame["backgroundAtlas"] = "RecruitAFriend_RewardPane_Parch
 --- @field InfoText2 RecruitAFriendRecruitmentFrame_InfoText2
 RecruitAFriendRecruitmentFrame = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L355)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L354)
 --- Template
 --- @class RecruitTextTemplate : FontString, FriendsFont_Normal
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L359)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L358)
 --- Template
 --- @class RecruitSmallTextTemplate : FontString, FriendsFont_Small
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L394)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L393)
 --- child of RecruitActivityButtonTemplate
 --- @class RecruitActivityButtonTemplate_Model : Model, RecruitActivityButtonModelMixin
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L410)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L409)
 --- child of RecruitActivityButtonTemplate
 --- @class RecruitActivityButtonTemplate_ClaimGlowSpinAnim : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L413)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L412)
 --- child of RecruitActivityButtonTemplate
 --- @class RecruitActivityButtonTemplate_ClaimGlowInAnim : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L417)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L416)
 --- child of RecruitActivityButtonTemplate
 --- @class RecruitActivityButtonTemplate_ClaimGlowOutAnim : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L421)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L420)
 --- child of RecruitActivityButtonTemplate
 --- @class RecruitActivityButtonTemplate_ModelFadeOutAnim : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L363)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L362)
 --- Template
 --- @class RecruitActivityButtonTemplate : Button, RecruitActivityButtonMixin
 --- @field Icon_CursorOverChecked string # RecruitAFriend_RecruitedFriends_CursorOverChecked
@@ -220,15 +220,15 @@ RecruitAFriendRecruitmentFrame = {}
 --- @field ClaimGlowOutAnim RecruitActivityButtonTemplate_ClaimGlowOutAnim
 --- @field ModelFadeOutAnim RecruitActivityButtonTemplate_ModelFadeOutAnim
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L458)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L457)
 --- child of RecruitListButtonTemplate
 --- @class RecruitListButtonTemplate_Name : FontString, RecruitTextTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L464)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L463)
 --- child of RecruitListButtonTemplate
 --- @class RecruitListButtonTemplate_InfoText : FontString, RecruitSmallTextTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L434)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L433)
 --- Template
 --- @class RecruitListButtonTemplate : Button, RecruitListButtonMixin
 --- @field dynamicBackground boolean # true
@@ -239,51 +239,51 @@ RecruitAFriendRecruitmentFrame = {}
 --- @field InfoText RecruitListButtonTemplate_InfoText
 --- @field Activities table<number, RecruitActivityButtonTemplate>
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L554)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L553)
 --- child of RewardClaimingTemplate_MonthCount
 --- @class RewardClaimingTemplate_MonthCount_Text : FontString, FriendsFont_Large, AutoScalingFontStringMixin
 --- @field minLineHeight number # 12
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L548)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L547)
 --- child of RewardClaimingTemplate
 --- @class RewardClaimingTemplate_MonthCount : Frame, TruncatedTooltipFontStringWrapperTemplate
 --- @field Text RewardClaimingTemplate_MonthCount_Text
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L570)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L569)
 --- child of RewardClaimingTemplate_NextRewardName
 --- @class RewardClaimingTemplate_NextRewardName_Text : FontString, FriendsFont_Normal, AutoScalingFontStringMixin
 --- @field minLineHeight number # 10
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L564)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L563)
 --- child of RewardClaimingTemplate
 --- @class RewardClaimingTemplate_NextRewardName : Frame, TruncatedTooltipFontStringWrapperTemplate
 --- @field Text RewardClaimingTemplate_NextRewardName_Text
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L579)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L578)
 --- child of RewardClaimingTemplate
 --- @class RewardClaimingTemplate_NextRewardInfoButton : Button, RAFInfoButtonTemplate, RecruitAFriendNextRewardInfoButtonMixin
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L636)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L635)
 --- child of RewardClaimingTemplate_NextRewardButton
 --- @class RewardClaimingTemplate_NextRewardButton_ModelScene : ModelScene, NonInteractableWrappedModelSceneTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L644)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L643)
 --- child of RewardClaimingTemplate_NextRewardButton
 --- @class RewardClaimingTemplate_NextRewardButton_ClaimGlowSpinAnim : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L647)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L646)
 --- child of RewardClaimingTemplate_NextRewardButton
 --- @class RewardClaimingTemplate_NextRewardButton_ClaimGlowInAnim : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L651)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L650)
 --- child of RewardClaimingTemplate_NextRewardButton
 --- @class RewardClaimingTemplate_NextRewardButton_ClaimGlowOutAnim : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L655)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L654)
 --- child of RewardClaimingTemplate_NextRewardButton
 --- @class RewardClaimingTemplate_NextRewardButton_ClaimFlashAnim : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L588)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L587)
 --- child of RewardClaimingTemplate
 --- @class RewardClaimingTemplate_NextRewardButton : Button, RecruitAFriendRewardButtonTemplate, RecruitAFriendRewardButtonWithFanfareMixin
 --- @field ModelScene RewardClaimingTemplate_NextRewardButton_ModelScene
@@ -298,19 +298,19 @@ RecruitAFriendRecruitmentFrame = {}
 --- @field ClaimGlowOutAnim RewardClaimingTemplate_NextRewardButton_ClaimGlowOutAnim
 --- @field ClaimFlashAnim RewardClaimingTemplate_NextRewardButton_ClaimFlashAnim
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L666)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L665)
 --- child of RewardClaimingTemplate
 --- @class RewardClaimingTemplate_Inset : Frame, InsetFrameTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L667)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L666)
 --- child of RewardClaimingTemplate
 --- @class RewardClaimingTemplate_ClaimOrViewRewardButton : Button, FriendsFrameButtonTemplate, RAFClaimRewardButtonBaseTemplate, RecruitAFriendClaimOrViewRewardButtonMixin
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L539)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L538)
 --- child of RewardClaimingTemplate
 --- @class RewardClaimingTemplate_EarnInfo : FontString, FriendsFont_Normal
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L497)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L496)
 --- Template
 --- @class RewardClaimingTemplate : Frame, RewardClaimingMixin
 --- @field legacyBackgroundAtlas string # RecruitAFriend_ClaimPane_Parchment
@@ -329,38 +329,38 @@ RecruitAFriendRecruitmentFrame = {}
 --- @field Watermark Texture
 --- @field EarnInfo RewardClaimingTemplate_EarnInfo
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L686)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L685)
 --- child of RecruitAFriendFrame
 --- @class RecruitAFriendFrame_RewardClaiming : Frame, RewardClaimingTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L726)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L725)
 --- child of RecruitAFriendFrame_RecruitList_Header
 --- @class RecruitAFriendFrame_RecruitList_Header_RecruitedFriends : FontString, RecruitTextTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L731)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L730)
 --- child of RecruitAFriendFrame_RecruitList_Header
 --- @class RecruitAFriendFrame_RecruitList_Header_Count : FontString, RecruitTextTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L709)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L708)
 --- child of RecruitAFriendFrame_RecruitList
 --- @class RecruitAFriendFrame_RecruitList_Header : Frame
 --- @field Background Texture
 --- @field RecruitedFriends RecruitAFriendFrame_RecruitList_Header_RecruitedFriends
 --- @field Count RecruitAFriendFrame_RecruitList_Header_Count
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L740)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L739)
 --- child of RecruitAFriendFrame_RecruitList
 --- @class RecruitAFriendFrame_RecruitList_ScrollFrameInset : Frame, InsetFrameTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L746)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L745)
 --- child of RecruitAFriendFrame_RecruitList
 --- @class RecruitAFriendFrame_RecruitList_ScrollBox : Frame, WowScrollBoxList
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L753)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L752)
 --- child of RecruitAFriendFrame_RecruitList
 --- @class RecruitAFriendFrame_RecruitList_ScrollBar : EventFrame, MinimalScrollBar
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L693)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L692)
 --- child of RecruitAFriendFrame
 --- @class RecruitAFriendFrame_RecruitList : Frame
 --- @field NoRecruitsDesc SimpleHTML
@@ -369,23 +369,23 @@ RecruitAFriendRecruitmentFrame = {}
 --- @field ScrollBox RecruitAFriendFrame_RecruitList_ScrollBox
 --- @field ScrollBar RecruitAFriendFrame_RecruitList_ScrollBar
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L761)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L760)
 --- child of RecruitAFriendFrame
 --- @class RecruitAFriendFrame_RecruitmentButton : Button, FriendsFrameButtonTemplate_BottomLeft, RecruitAFriendRecruitmentButtonMixin
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L859)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L858)
 --- child of RecruitAFriendFrame_SplashFrame
 --- @class RecruitAFriendFrame_SplashFrame_OKButton : Button, FriendsFrameButtonTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L794)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L793)
 --- child of RecruitAFriendFrame_SplashFrame
 --- @class RecruitAFriendFrame_SplashFrame_Title : FontString, SystemFont_Shadow_Large
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L800)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L799)
 --- child of RecruitAFriendFrame_SplashFrame
 --- @class RecruitAFriendFrame_SplashFrame_Description : FontString, SystemFont_Med2
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L766)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L765)
 --- child of RecruitAFriendFrame
 --- @class RecruitAFriendFrame_SplashFrame : Frame
 --- @field legacyBackgroundAtlas string # RecruitAFriend_Splash_Parchment
@@ -406,7 +406,7 @@ RecruitAFriendRecruitmentFrame = {}
 --- @field PictureFrame_Bracket_BottomRight Texture
 --- @field PictureFrame_Bracket_BottomLeft Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L680)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RecruitAFriend/RecruitAFriendFrame.xml#L679)
 --- @class RecruitAFriendFrame : Frame, CallbackRegistrantTemplate, RecruitAFriendFrameMixin
 --- @field fractionString any # RAF_RECRUITED_FRIENDS_COUNT
 --- @field scrollContentsTemplate string # RecruitListButtonTemplate

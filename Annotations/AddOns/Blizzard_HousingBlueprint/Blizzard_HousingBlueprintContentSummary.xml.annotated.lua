@@ -1,34 +1,34 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintContentSummary.xml#L3)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintContentSummary.xml#L2)
 --- Template
 --- @class HousingBlueprintContentSummaryScriptsTemplate : Frame, HousingBlueprintContentSummaryMixin
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintContentSummary.xml#L37)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintContentSummary.xml#L36)
 --- child of HousingBlueprintContentSummaryTemplate
 --- @class HousingBlueprintContentSummaryTemplate_BudgetsContainer : Frame, HousingBlueprintBudgetsContainerTemplate
 --- @field layoutIndex number # 1
 --- @field align string # center
 --- @field expand boolean # true
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintContentSummary.xml#L44)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintContentSummary.xml#L43)
 --- child of HousingBlueprintContentSummaryTemplate
 --- @class HousingBlueprintContentSummaryTemplate_ContentsListButton : Button, UIPanelDynamicResizeButtonTemplate
 --- @field layoutIndex number # 3
 --- @field align string # center
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintContentSummary.xml#L51)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintContentSummary.xml#L50)
 --- child of HousingBlueprintContentSummaryTemplate
 --- @class HousingBlueprintContentSummaryTemplate_LoadingSpinner : Frame, SpinnerTemplate
 --- @field ignoreInLayout boolean # true
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintContentSummary.xml#L27)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintContentSummary.xml#L26)
 --- child of HousingBlueprintContentSummaryTemplate
 --- @class HousingBlueprintContentSummaryTemplate_CountText : FontString, GameFontHighlightMedium
 --- @field layoutIndex number # 2
 --- @field expand boolean # true
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintContentSummary.xml#L12)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintContentSummary.xml#L11)
 --- Template
 --- @class HousingBlueprintContentSummaryTemplate : Frame, VerticalLayoutFrame, HousingBlueprintContentSummaryScriptsTemplate
 --- @field playLoadCompleteSound boolean # true

@@ -1,50 +1,50 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIWidgets/Blizzard_UIWidgetTemplateDiscreteProgressSteps.xml#L19)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIWidgets/Blizzard_UIWidgetTemplateDiscreteProgressSteps.xml#L18)
 --- child of UIWidgetTemplateDiscreteProgressSteps
 --- @class UIWidgetTemplateDiscreteProgressSteps_Bar : Frame, UIWidgetBaseCircularStatusBarTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIWidgets/Blizzard_UIWidgetTemplateDiscreteProgressSteps.xml#L138)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIWidgets/Blizzard_UIWidgetTemplateDiscreteProgressSteps.xml#L137)
 --- child of UIWidgetTemplateDiscreteProgressSteps_Steps
 --- @class UIWidgetTemplateDiscreteProgressSteps_Steps_Step1ActivationAnim : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIWidgets/Blizzard_UIWidgetTemplateDiscreteProgressSteps.xml#L150)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIWidgets/Blizzard_UIWidgetTemplateDiscreteProgressSteps.xml#L149)
 --- child of UIWidgetTemplateDiscreteProgressSteps_Steps
 --- @class UIWidgetTemplateDiscreteProgressSteps_Steps_Step2ActivationAnim : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIWidgets/Blizzard_UIWidgetTemplateDiscreteProgressSteps.xml#L162)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIWidgets/Blizzard_UIWidgetTemplateDiscreteProgressSteps.xml#L161)
 --- child of UIWidgetTemplateDiscreteProgressSteps_Steps
 --- @class UIWidgetTemplateDiscreteProgressSteps_Steps_Step3ActivationAnim : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIWidgets/Blizzard_UIWidgetTemplateDiscreteProgressSteps.xml#L174)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIWidgets/Blizzard_UIWidgetTemplateDiscreteProgressSteps.xml#L173)
 --- child of UIWidgetTemplateDiscreteProgressSteps_Steps
 --- @class UIWidgetTemplateDiscreteProgressSteps_Steps_Step4ActivationAnim : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIWidgets/Blizzard_UIWidgetTemplateDiscreteProgressSteps.xml#L186)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIWidgets/Blizzard_UIWidgetTemplateDiscreteProgressSteps.xml#L185)
 --- child of UIWidgetTemplateDiscreteProgressSteps_Steps
 --- @class UIWidgetTemplateDiscreteProgressSteps_Steps_Step5ActivationAnim : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIWidgets/Blizzard_UIWidgetTemplateDiscreteProgressSteps.xml#L198)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIWidgets/Blizzard_UIWidgetTemplateDiscreteProgressSteps.xml#L197)
 --- child of UIWidgetTemplateDiscreteProgressSteps_Steps
 --- @class UIWidgetTemplateDiscreteProgressSteps_Steps_Step1DisableAnim : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIWidgets/Blizzard_UIWidgetTemplateDiscreteProgressSteps.xml#L209)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIWidgets/Blizzard_UIWidgetTemplateDiscreteProgressSteps.xml#L208)
 --- child of UIWidgetTemplateDiscreteProgressSteps_Steps
 --- @class UIWidgetTemplateDiscreteProgressSteps_Steps_Step2DisableAnim : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIWidgets/Blizzard_UIWidgetTemplateDiscreteProgressSteps.xml#L220)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIWidgets/Blizzard_UIWidgetTemplateDiscreteProgressSteps.xml#L219)
 --- child of UIWidgetTemplateDiscreteProgressSteps_Steps
 --- @class UIWidgetTemplateDiscreteProgressSteps_Steps_Step3DisableAnim : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIWidgets/Blizzard_UIWidgetTemplateDiscreteProgressSteps.xml#L231)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIWidgets/Blizzard_UIWidgetTemplateDiscreteProgressSteps.xml#L230)
 --- child of UIWidgetTemplateDiscreteProgressSteps_Steps
 --- @class UIWidgetTemplateDiscreteProgressSteps_Steps_Step4DisableAnim : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIWidgets/Blizzard_UIWidgetTemplateDiscreteProgressSteps.xml#L242)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIWidgets/Blizzard_UIWidgetTemplateDiscreteProgressSteps.xml#L241)
 --- child of UIWidgetTemplateDiscreteProgressSteps_Steps
 --- @class UIWidgetTemplateDiscreteProgressSteps_Steps_Step5DisableAnim : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIWidgets/Blizzard_UIWidgetTemplateDiscreteProgressSteps.xml#L24)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIWidgets/Blizzard_UIWidgetTemplateDiscreteProgressSteps.xml#L23)
 --- child of UIWidgetTemplateDiscreteProgressSteps
 --- @class UIWidgetTemplateDiscreteProgressSteps_Steps : Frame
 --- @field Step1Background Texture
@@ -84,7 +84,7 @@
 --- @field ActivationAnimArray table<number, UIWidgetTemplateDiscreteProgressSteps_Steps_Step1ActivationAnim | UIWidgetTemplateDiscreteProgressSteps_Steps_Step2ActivationAnim | UIWidgetTemplateDiscreteProgressSteps_Steps_Step3ActivationAnim | UIWidgetTemplateDiscreteProgressSteps_Steps_Step4ActivationAnim | UIWidgetTemplateDiscreteProgressSteps_Steps_Step5ActivationAnim>
 --- @field DisableAnimArray table<number, UIWidgetTemplateDiscreteProgressSteps_Steps_Step1DisableAnim | UIWidgetTemplateDiscreteProgressSteps_Steps_Step2DisableAnim | UIWidgetTemplateDiscreteProgressSteps_Steps_Step3DisableAnim | UIWidgetTemplateDiscreteProgressSteps_Steps_Step4DisableAnim | UIWidgetTemplateDiscreteProgressSteps_Steps_Step5DisableAnim>
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIWidgets/Blizzard_UIWidgetTemplateDiscreteProgressSteps.xml#L3)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIWidgets/Blizzard_UIWidgetTemplateDiscreteProgressSteps.xml#L2)
 --- Template
 --- @class UIWidgetTemplateDiscreteProgressSteps : Frame, UIWidgetBaseTemplate, UIWidgetTemplateDiscreteProgressStepsMixin
 --- @field defaultTooltipAnchor string # ANCHOR_BOTTOM

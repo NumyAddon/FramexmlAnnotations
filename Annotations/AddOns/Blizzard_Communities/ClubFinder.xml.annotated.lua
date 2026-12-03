@@ -1,38 +1,38 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L3)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L2)
 --- Template
 --- @class ClubFinderEditBoxScrollFrameTemplate : ScrollFrame, InputScrollFrameTemplate
 --- @field maxLetters number # 400
 --- @field hideCharCount boolean # true
 --- @field cursorOffset number # 0
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L19)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L18)
 --- child of ClubFinderDropdownTemplate
 --- @class ClubFinderDropdownTemplate_Label : FontString, GameFontNormal
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L16)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L15)
 --- Template
 --- @class ClubFinderDropdownTemplate : DropdownButton, WowStyle1DropdownTemplate, ClubFinderDropdownMixin
 --- @field Label ClubFinderDropdownTemplate_Label
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L42)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L41)
 --- child of ClubsFinderJoinClubWarningTemplate
 --- @class ClubsFinderJoinClubWarningTemplate_BG : Frame, DialogBorderDarkTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L43)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L42)
 --- child of ClubsFinderJoinClubWarningTemplate
 --- @class ClubsFinderJoinClubWarningTemplate_Accept : Button, UIPanelButtonTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L54)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L53)
 --- child of ClubsFinderJoinClubWarningTemplate
 --- @class ClubsFinderJoinClubWarningTemplate_Cancel : Button, UIPanelButtonTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L33)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L32)
 --- child of ClubsFinderJoinClubWarningTemplate
 --- @class ClubsFinderJoinClubWarningTemplate_DialogLabel : FontString, GameFontHighlight
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L29)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L28)
 --- Template
 --- @class ClubsFinderJoinClubWarningTemplate : Frame, ClubsFinderJoinClubWarningMixin
 --- @field BG ClubsFinderJoinClubWarningTemplate_BG
@@ -40,51 +40,51 @@
 --- @field Cancel ClubsFinderJoinClubWarningTemplate_Cancel
 --- @field DialogLabel ClubsFinderJoinClubWarningTemplate_DialogLabel
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L73)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L72)
 --- child of ClubFinderInvitationsFrameTemplate
 --- @class ClubFinderInvitationsFrameTemplate_WarningDialog : Frame, ClubsFinderJoinClubWarningTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L78)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L77)
 --- child of ClubFinderInvitationsFrameTemplate
 --- @class ClubFinderInvitationsFrameTemplate_AcceptButton : Button, UIPanelButtonTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L100)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L99)
 --- child of ClubFinderInvitationsFrameTemplate
 --- @class ClubFinderInvitationsFrameTemplate_ApplyButton : Button, UIPanelButtonTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L118)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L117)
 --- child of ClubFinderInvitationsFrameTemplate
 --- @class ClubFinderInvitationsFrameTemplate_DeclineButton : Button, UIPanelButtonTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L130)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L129)
 --- child of ClubFinderInvitationsFrameTemplate
 --- @class ClubFinderInvitationsFrameTemplate_InsetFrame : Frame, InsetFrameTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L151)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L150)
 --- child of ClubFinderInvitationsFrameTemplate
 --- @class ClubFinderInvitationsFrameTemplate_InvitationText : FontString, GameFontNormalMed2
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L171)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L170)
 --- child of ClubFinderInvitationsFrameTemplate
 --- @class ClubFinderInvitationsFrameTemplate_Name : FontString, Game30Font
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L178)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L177)
 --- child of ClubFinderInvitationsFrameTemplate
 --- @class ClubFinderInvitationsFrameTemplate_Type : FontString, GameFontNormal
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L183)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L182)
 --- child of ClubFinderInvitationsFrameTemplate
 --- @class ClubFinderInvitationsFrameTemplate_MemberCount : FontString, GameFontNormal
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L188)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L187)
 --- child of ClubFinderInvitationsFrameTemplate
 --- @class ClubFinderInvitationsFrameTemplate_Leader : FontString, GameFontNormal
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L195)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L194)
 --- child of ClubFinderInvitationsFrameTemplate
 --- @class ClubFinderInvitationsFrameTemplate_Description : FontString, GameFontDisable
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L71)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L70)
 --- Template
 --- @class ClubFinderInvitationsFrameTemplate : Frame, ClubFinderInvitationsFrameMixin
 --- @field WarningDialog ClubFinderInvitationsFrameTemplate_WarningDialog
@@ -106,47 +106,47 @@
 --- @field GuildBannerBorder Texture
 --- @field GuildBannerEmblemLogo Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L260)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L259)
 --- child of ClubsRecruitmentDialogTemplate
 --- @class ClubsRecruitmentDialogTemplate_BG : Frame, DialogBorderDarkTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L267)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L266)
 --- child of ClubsRecruitmentDialogTemplate_ShouldListClub
 --- @class ClubsRecruitmentDialogTemplate_ShouldListClub_Button : CheckButton, ClubFinderCheckboxTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L282)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L281)
 --- child of ClubsRecruitmentDialogTemplate_ShouldListClub
 --- @class ClubsRecruitmentDialogTemplate_ShouldListClub_Label : FontString, GameFontHighlight
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L261)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L260)
 --- child of ClubsRecruitmentDialogTemplate
 --- @class ClubsRecruitmentDialogTemplate_ShouldListClub : Frame
 --- @field Button ClubsRecruitmentDialogTemplate_ShouldListClub_Button
 --- @field Label ClubsRecruitmentDialogTemplate_ShouldListClub_Label
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L291)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L290)
 --- child of ClubsRecruitmentDialogTemplate
 --- @class ClubsRecruitmentDialogTemplate_ClubFocusDropdown : DropdownButton, ClubFinderFocusDropdownTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L296)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L295)
 --- child of ClubsRecruitmentDialogTemplate
 --- @class ClubsRecruitmentDialogTemplate_LookingForDropdown : DropdownButton, ClubFinderLookingForDropdownTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L301)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L300)
 --- child of ClubsRecruitmentDialogTemplate
 --- @class ClubsRecruitmentDialogTemplate_LanguageDropdown : DropdownButton, CommunitiesLanguageDropdown
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L378)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L377)
 --- child of ClubsRecruitmentDialogTemplate_RecruitmentMessageFrame
 --- @class ClubsRecruitmentDialogTemplate_RecruitmentMessageFrame_RecruitmentMessageInput : ScrollFrame, ClubFinderEditBoxScrollFrameTemplate
 --- @field maxLetters number # 250
 --- @field instructions any # CLUB_FINDER_RECRUITMENT_DESCRIPTION
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L369)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L368)
 --- child of ClubsRecruitmentDialogTemplate_RecruitmentMessageFrame
 --- @class ClubsRecruitmentDialogTemplate_RecruitmentMessageFrame_Label : FontString, GameFontNormal
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L306)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L305)
 --- child of ClubsRecruitmentDialogTemplate
 --- @class ClubsRecruitmentDialogTemplate_RecruitmentMessageFrame : Frame
 --- @field RecruitmentMessageInput ClubsRecruitmentDialogTemplate_RecruitmentMessageFrame_RecruitmentMessageInput
@@ -161,57 +161,57 @@
 --- @field Middle Texture
 --- @field Label ClubsRecruitmentDialogTemplate_RecruitmentMessageFrame_Label
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L392)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L391)
 --- child of ClubsRecruitmentDialogTemplate_MaxLevelOnly
 --- @class ClubsRecruitmentDialogTemplate_MaxLevelOnly_Button : CheckButton, ClubFinderCheckboxTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L401)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L400)
 --- child of ClubsRecruitmentDialogTemplate_MaxLevelOnly
 --- @class ClubsRecruitmentDialogTemplate_MaxLevelOnly_Label : FontString, GameFontHighlight
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L386)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L385)
 --- child of ClubsRecruitmentDialogTemplate
 --- @class ClubsRecruitmentDialogTemplate_MaxLevelOnly : Frame
 --- @field Button ClubsRecruitmentDialogTemplate_MaxLevelOnly_Button
 --- @field Label ClubsRecruitmentDialogTemplate_MaxLevelOnly_Label
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L416)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L415)
 --- child of ClubsRecruitmentDialogTemplate_MinIlvlOnly
 --- @class ClubsRecruitmentDialogTemplate_MinIlvlOnly_Button : CheckButton, ClubFinderCheckboxTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L438)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L437)
 --- child of ClubsRecruitmentDialogTemplate_MinIlvlOnly_EditBox
 --- @class ClubsRecruitmentDialogTemplate_MinIlvlOnly_EditBox_Text : FontString, GameFontDisable
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L431)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L430)
 --- child of ClubsRecruitmentDialogTemplate_MinIlvlOnly
 --- @class ClubsRecruitmentDialogTemplate_MinIlvlOnly_EditBox : EditBox, InputBoxTemplate
 --- @field Text ClubsRecruitmentDialogTemplate_MinIlvlOnly_EditBox_Text
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L455)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L454)
 --- child of ClubsRecruitmentDialogTemplate_MinIlvlOnly
 --- @class ClubsRecruitmentDialogTemplate_MinIlvlOnly_Label : FontString, GameFontHighlight
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L410)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L409)
 --- child of ClubsRecruitmentDialogTemplate
 --- @class ClubsRecruitmentDialogTemplate_MinIlvlOnly : Frame
 --- @field Button ClubsRecruitmentDialogTemplate_MinIlvlOnly_Button
 --- @field EditBox ClubsRecruitmentDialogTemplate_MinIlvlOnly_EditBox
 --- @field Label ClubsRecruitmentDialogTemplate_MinIlvlOnly_Label
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L464)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L463)
 --- child of ClubsRecruitmentDialogTemplate
 --- @class ClubsRecruitmentDialogTemplate_Accept : Button, UIPanelButtonTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L479)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L478)
 --- child of ClubsRecruitmentDialogTemplate
 --- @class ClubsRecruitmentDialogTemplate_Cancel : Button, UIPanelButtonTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L251)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L250)
 --- child of ClubsRecruitmentDialogTemplate
 --- @class ClubsRecruitmentDialogTemplate_DialogLabel : FontString, GameFontHighlightMedium
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L247)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L246)
 --- Template
 --- @class ClubsRecruitmentDialogTemplate : Frame, ClubsRecruitmentDialogMixin
 --- @field BG ClubsRecruitmentDialogTemplate_BG
@@ -226,45 +226,45 @@
 --- @field Cancel ClubsRecruitmentDialogTemplate_Cancel
 --- @field DialogLabel ClubsRecruitmentDialogTemplate_DialogLabel
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L503)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L502)
 --- child of ClubFinderBigSpecializationCheckboxTemplate
 --- @class ClubFinderBigSpecializationCheckboxTemplate_Checkbox : CheckButton, ClubFinderCheckboxTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L518)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L517)
 --- child of ClubFinderBigSpecializationCheckboxTemplate
 --- @class ClubFinderBigSpecializationCheckboxTemplate_SpecName : FontString, GameFontHighlight
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L500)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L499)
 --- Template
 --- @class ClubFinderBigSpecializationCheckboxTemplate : Frame
 --- @field Checkbox ClubFinderBigSpecializationCheckboxTemplate_Checkbox
 --- @field SpecName ClubFinderBigSpecializationCheckboxTemplate_SpecName
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L531)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L530)
 --- child of ClubFinderLittleSpecializationCheckboxTemplate
 --- @class ClubFinderLittleSpecializationCheckboxTemplate_Checkbox : CheckButton, ClubFinderCheckboxTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L546)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L545)
 --- child of ClubFinderLittleSpecializationCheckboxTemplate
 --- @class ClubFinderLittleSpecializationCheckboxTemplate_SpecName : FontString, GameFontHighlightSmall
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L528)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L527)
 --- Template
 --- @class ClubFinderLittleSpecializationCheckboxTemplate : Frame
 --- @field Checkbox ClubFinderLittleSpecializationCheckboxTemplate_Checkbox
 --- @field SpecName ClubFinderLittleSpecializationCheckboxTemplate_SpecName
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L588)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L587)
 --- child of ClubFinderRequestToJoinTemplate
 --- @class ClubFinderRequestToJoinTemplate_BG : Frame, DialogBorderDarkTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L653)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L652)
 --- child of ClubFinderRequestToJoinTemplate_MessageFrame
 --- @class ClubFinderRequestToJoinTemplate_MessageFrame_MessageScroll : ScrollFrame, ClubFinderEditBoxScrollFrameTemplate
 --- @field instructions any # CLUB_FINDER_RECRUITING_NOTE
 --- @field maxLetters number # 128
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L589)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L588)
 --- child of ClubFinderRequestToJoinTemplate
 --- @class ClubFinderRequestToJoinTemplate_MessageFrame : Frame
 --- @field MessageScroll ClubFinderRequestToJoinTemplate_MessageFrame_MessageScroll
@@ -278,39 +278,39 @@
 --- @field Right Texture
 --- @field Middle Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L661)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L660)
 --- child of ClubFinderRequestToJoinTemplate
 --- @class ClubFinderRequestToJoinTemplate_Apply : Button, UIPanelButtonTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L680)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L679)
 --- child of ClubFinderRequestToJoinTemplate
 --- @class ClubFinderRequestToJoinTemplate_Cancel : Button, UIPanelButtonTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L560)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L559)
 --- child of ClubFinderRequestToJoinTemplate
 --- @class ClubFinderRequestToJoinTemplate_DialogLabel : FontString, GameFontHighlightMedium
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L566)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L565)
 --- child of ClubFinderRequestToJoinTemplate
 --- @class ClubFinderRequestToJoinTemplate_ClubName : FontString, GameFontGreen
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L572)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L571)
 --- child of ClubFinderRequestToJoinTemplate
 --- @class ClubFinderRequestToJoinTemplate_ClubDescription : FontString, GameFontNormal
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L575)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L574)
 --- child of ClubFinderRequestToJoinTemplate
 --- @class ClubFinderRequestToJoinTemplate_ClubDescription2 : FontString, GameFontNormal
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L578)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L577)
 --- child of ClubFinderRequestToJoinTemplate
 --- @class ClubFinderRequestToJoinTemplate_ErrorDescription : FontString, GameFontNormal
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L582)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L581)
 --- child of ClubFinderRequestToJoinTemplate
 --- @class ClubFinderRequestToJoinTemplate_RecruitingSpecDescriptions : FontString, GameFontNormal
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L556)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L555)
 --- Template
 --- @class ClubFinderRequestToJoinTemplate : Frame, ClubFinderRequestToJoinMixin
 --- @field BG ClubFinderRequestToJoinTemplate_BG
@@ -324,35 +324,35 @@
 --- @field ErrorDescription ClubFinderRequestToJoinTemplate_ErrorDescription
 --- @field RecruitingSpecDescriptions ClubFinderRequestToJoinTemplate_RecruitingSpecDescriptions
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L781)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L780)
 --- child of ClubFinderGuildCardTemplate
 --- @class ClubFinderGuildCardTemplate_RequestJoin : Button, UIPanelButtonTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L736)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L735)
 --- child of ClubFinderGuildCardTemplate
 --- @class ClubFinderGuildCardTemplate_Name : FontString, GameFontHighlightMedium
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L742)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L741)
 --- child of ClubFinderGuildCardTemplate
 --- @class ClubFinderGuildCardTemplate_MemberCount : FontString, GameFontHighlight
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L753)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L752)
 --- child of ClubFinderGuildCardTemplate
 --- @class ClubFinderGuildCardTemplate_ReportedDescription : FontString, GameFontHighlight
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L759)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L758)
 --- child of ClubFinderGuildCardTemplate
 --- @class ClubFinderGuildCardTemplate_Description : FontString, GameFontNormal
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L765)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L764)
 --- child of ClubFinderGuildCardTemplate
 --- @class ClubFinderGuildCardTemplate_RequestStatus : FontString, GameFontNormal
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L771)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L770)
 --- child of ClubFinderGuildCardTemplate
 --- @class ClubFinderGuildCardTemplate_Focus : FontString, GameFontNormalSmall
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L699)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L698)
 --- Template
 --- @class ClubFinderGuildCardTemplate : Button, ClubFinderGuildCardMixin
 --- @field RequestJoin ClubFinderGuildCardTemplate_RequestJoin
@@ -369,55 +369,55 @@
 --- @field RequestStatus ClubFinderGuildCardTemplate_RequestStatus
 --- @field Focus ClubFinderGuildCardTemplate_Focus
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L801)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L800)
 --- Template
 --- @class ClubFinderLookingForDropdownTemplate : DropdownButton, ClubFinderDropdownTemplate, ClubLookingForDropdownMixin
 --- @field labelText any # CLUB_FINDER_LOOKING_FOR
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L807)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L806)
 --- Template
 --- @class ClubFinderFocusDropdownTemplate : DropdownButton, ClubFinderDropdownTemplate, ClubFocusDropdownMixin
 --- @field labelText any # CLUB_FINDER_FOCUS
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L813)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L812)
 --- Template
 --- @class ClubFinderFilterDropdownTemplate : DropdownButton, ClubFinderDropdownTemplate, ClubFinderFilterDropdownMixin
 --- @field labelText any # FILTER
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L819)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L818)
 --- Template
 --- @class ClubFinderCheckboxTemplate : CheckButton, ClubFinderCheckboxMixin
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L832)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L831)
 --- child of ClubFinderGuildCardsFrameTemplate
 --- @class ClubFinderGuildCardsFrameTemplate_FirstCard : Button, ClubFinderGuildCardTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L837)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L836)
 --- child of ClubFinderGuildCardsFrameTemplate
 --- @class ClubFinderGuildCardsFrameTemplate_SecondCard : Button, ClubFinderGuildCardTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L842)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L841)
 --- child of ClubFinderGuildCardsFrameTemplate
 --- @class ClubFinderGuildCardsFrameTemplate_ThirdCard : Button, ClubFinderGuildCardTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L847)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L846)
 --- child of ClubFinderGuildCardsFrameTemplate
 --- @class ClubFinderGuildCardsFrameTemplate_PreviousPage : Button
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L862)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L861)
 --- child of ClubFinderGuildCardsFrameTemplate
 --- @class ClubFinderGuildCardsFrameTemplate_NextPage : Button
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L884)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L883)
 --- child of ClubFinderGuildCardsFrameTemplate_SearchingSpinner
 --- @class ClubFinderGuildCardsFrameTemplate_SearchingSpinner_Label : FontString, GameFontNormalLarge
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L877)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L876)
 --- child of ClubFinderGuildCardsFrameTemplate
 --- @class ClubFinderGuildCardsFrameTemplate_SearchingSpinner : Frame, SpinnerTemplate
 --- @field Label ClubFinderGuildCardsFrameTemplate_SearchingSpinner_Label
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L830)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L829)
 --- Template
 --- @class ClubFinderGuildCardsFrameTemplate : Frame
 --- @field FirstCard ClubFinderGuildCardsFrameTemplate_FirstCard
@@ -428,47 +428,47 @@
 --- @field SearchingSpinner ClubFinderGuildCardsFrameTemplate_SearchingSpinner
 --- @field Cards table<number, ClubFinderGuildCardsFrameTemplate_FirstCard | ClubFinderGuildCardsFrameTemplate_SecondCard | ClubFinderGuildCardsFrameTemplate_ThirdCard>
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L895)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L894)
 --- Template
 --- @class ClubFinderRoleTemplate : Frame, ClubFinderRoleMixin
 --- @field Icon Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L994)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L993)
 --- child of ClubFinderCommunitiesCardTemplate_RequestJoin
 --- @class ClubFinderCommunitiesCardTemplate_RequestJoin_InvitedString : FontString, GameFontHighlight
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L987)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L986)
 --- child of ClubFinderCommunitiesCardTemplate
 --- @class ClubFinderCommunitiesCardTemplate_RequestJoin : Frame
 --- @field InvitedString ClubFinderCommunitiesCardTemplate_RequestJoin_InvitedString
 --- @field Highlight Texture
 --- @field AddTexture Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L925)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L924)
 --- child of ClubFinderCommunitiesCardTemplate
 --- @class ClubFinderCommunitiesCardTemplate_Name : FontString, GameFontHighlightMedium
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L931)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L930)
 --- child of ClubFinderCommunitiesCardTemplate
 --- @class ClubFinderCommunitiesCardTemplate_Description : FontString, GameFontNormalLeftGrey
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L937)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L936)
 --- child of ClubFinderCommunitiesCardTemplate
 --- @class ClubFinderCommunitiesCardTemplate_ReportedDescription : FontString, GameFontHighlight
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L943)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L942)
 --- child of ClubFinderCommunitiesCardTemplate
 --- @class ClubFinderCommunitiesCardTemplate_MemberCount : FontString, GameFontNormal
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L954)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L953)
 --- child of ClubFinderCommunitiesCardTemplate
 --- @class ClubFinderCommunitiesCardTemplate_RequestStatus : FontString, GameFontNormal
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L960)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L959)
 --- child of ClubFinderCommunitiesCardTemplate
 --- @class ClubFinderCommunitiesCardTemplate_Focus : FontString, GameFontNormalSmall
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L908)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L907)
 --- Template
 --- @class ClubFinderCommunitiesCardTemplate : Button, ClubFinderCommunitiesCardMixin
 --- @field RequestJoin ClubFinderCommunitiesCardTemplate_RequestJoin
@@ -485,82 +485,82 @@
 --- @field CircleMask MaskTexture
 --- @field HighlightBackground Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L1028)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L1027)
 --- child of ClubFinderCommunitiesCardFrameTemplate
 --- @class ClubFinderCommunitiesCardFrameTemplate_ScrollBox : Frame, WowScrollBoxList
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L1034)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L1033)
 --- child of ClubFinderCommunitiesCardFrameTemplate
 --- @class ClubFinderCommunitiesCardFrameTemplate_ScrollBar : EventFrame, MinimalScrollBar
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L1026)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L1025)
 --- Template
 --- @class ClubFinderCommunitiesCardFrameTemplate : Frame
 --- @field ScrollBox ClubFinderCommunitiesCardFrameTemplate_ScrollBox
 --- @field ScrollBar ClubFinderCommunitiesCardFrameTemplate_ScrollBar
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L1052)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L1051)
 --- child of ClubFinderOptionsTemplate_PendingTextFrame
 --- @class ClubFinderOptionsTemplate_PendingTextFrame_Text : FontString, GameFontNormalLarge
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L1045)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L1044)
 --- child of ClubFinderOptionsTemplate
 --- @class ClubFinderOptionsTemplate_PendingTextFrame : Frame
 --- @field Text ClubFinderOptionsTemplate_PendingTextFrame_Text
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L1056)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L1055)
 --- child of ClubFinderOptionsTemplate
 --- @class ClubFinderOptionsTemplate_ClubFilterDropdown : DropdownButton, ClubFinderFilterDropdownTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L1057)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L1056)
 --- child of ClubFinderOptionsTemplate
 --- @class ClubFinderOptionsTemplate_ClubSizeDropdown : DropdownButton, ClubFinderDropdownTemplate
 --- @field labelText any # CLUB_FINDER_GUILD_SIZE
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L1062)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L1061)
 --- child of ClubFinderOptionsTemplate
 --- @class ClubFinderOptionsTemplate_SortByDropdown : DropdownButton, ClubFinderDropdownTemplate
 --- @field labelText any # CLUB_FINDER_SORT_BY
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L1077)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L1076)
 --- child of ClubFinderOptionsTemplate_TankRoleFrame
 --- @class ClubFinderOptionsTemplate_TankRoleFrame_Checkbox : CheckButton, ClubFinderCheckboxTemplate, ClubFinderRoleCheckboxMixin
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L1067)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L1066)
 --- child of ClubFinderOptionsTemplate
 --- @class ClubFinderOptionsTemplate_TankRoleFrame : Frame, ClubFinderRoleTemplate
 --- @field Checkbox ClubFinderOptionsTemplate_TankRoleFrame_Checkbox
 --- @field Icon Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L1103)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L1102)
 --- child of ClubFinderOptionsTemplate_HealerRoleFrame
 --- @class ClubFinderOptionsTemplate_HealerRoleFrame_Checkbox : CheckButton, ClubFinderCheckboxTemplate, ClubFinderRoleCheckboxMixin
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L1093)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L1092)
 --- child of ClubFinderOptionsTemplate
 --- @class ClubFinderOptionsTemplate_HealerRoleFrame : Frame, ClubFinderRoleTemplate
 --- @field Checkbox ClubFinderOptionsTemplate_HealerRoleFrame_Checkbox
 --- @field Icon Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L1129)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L1128)
 --- child of ClubFinderOptionsTemplate_DpsRoleFrame
 --- @class ClubFinderOptionsTemplate_DpsRoleFrame_Checkbox : CheckButton, ClubFinderCheckboxTemplate, ClubFinderRoleCheckboxMixin
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L1119)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L1118)
 --- child of ClubFinderOptionsTemplate
 --- @class ClubFinderOptionsTemplate_DpsRoleFrame : Frame, ClubFinderRoleTemplate
 --- @field Checkbox ClubFinderOptionsTemplate_DpsRoleFrame_Checkbox
 --- @field Icon Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L1145)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L1144)
 --- child of ClubFinderOptionsTemplate
 --- @class ClubFinderOptionsTemplate_SearchBox : EditBox, SearchBoxTemplate, ClubFinderSearchEditBoxMixin
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L1155)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L1154)
 --- child of ClubFinderOptionsTemplate
 --- @class ClubFinderOptionsTemplate_Search : Button, UIPanelButtonTemplate, ClubFinderSearchButtonMixin
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L1043)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L1042)
 --- Template
 --- @class ClubFinderOptionsTemplate : Frame, ClubFinderOptionsMixin
 --- @field PendingTextFrame ClubFinderOptionsTemplate_PendingTextFrame
@@ -573,70 +573,70 @@
 --- @field SearchBox ClubFinderOptionsTemplate_SearchBox
 --- @field Search ClubFinderOptionsTemplate_Search
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L1178)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L1177)
 --- child of ClubFinderGuildAndCommunityFrameTemplate
 --- @class ClubFinderGuildAndCommunityFrameTemplate_OptionsList : Frame, ClubFinderOptionsTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L1184)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L1183)
 --- child of ClubFinderGuildAndCommunityFrameTemplate
 --- @class ClubFinderGuildAndCommunityFrameTemplate_GuildCards : Frame, ClubFinderGuildCardsFrameTemplate, ClubFinderGuildCardsMixin
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L1192)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L1191)
 --- child of ClubFinderGuildAndCommunityFrameTemplate
 --- @class ClubFinderGuildAndCommunityFrameTemplate_CommunityCards : Frame, ClubFinderCommunitiesCardFrameTemplate, ClubFinderCommunitiesCardsMixin
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L1198)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L1197)
 --- child of ClubFinderGuildAndCommunityFrameTemplate
 --- @class ClubFinderGuildAndCommunityFrameTemplate_PendingGuildCards : Frame, ClubFinderGuildCardsFrameTemplate, ClubFinderPendingGuildCardsMixin
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L1206)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L1205)
 --- child of ClubFinderGuildAndCommunityFrameTemplate
 --- @class ClubFinderGuildAndCommunityFrameTemplate_PendingCommunityCards : Frame, ClubFinderCommunitiesCardFrameTemplate, ClubFinderPendingCommunitiesCardsMixin
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L1213)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L1212)
 --- child of ClubFinderGuildAndCommunityFrameTemplate
 --- @class ClubFinderGuildAndCommunityFrameTemplate_RequestToJoinFrame : Frame, ClubFinderRequestToJoinTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L1225)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L1224)
 --- child of ClubFinderGuildAndCommunityFrameTemplate_InsetFrame
 --- @class ClubFinderGuildAndCommunityFrameTemplate_InsetFrame_GuildDescription : FontString, GameFontNormalMed1
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L1231)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L1230)
 --- child of ClubFinderGuildAndCommunityFrameTemplate_InsetFrame
 --- @class ClubFinderGuildAndCommunityFrameTemplate_InsetFrame_ErrorDescription : FontString, GameFontNormalMed1
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L1218)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L1217)
 --- child of ClubFinderGuildAndCommunityFrameTemplate
 --- @class ClubFinderGuildAndCommunityFrameTemplate_InsetFrame : Frame, InsetFrameTemplate
 --- @field GuildDescription ClubFinderGuildAndCommunityFrameTemplate_InsetFrame_GuildDescription
 --- @field ErrorDescription ClubFinderGuildAndCommunityFrameTemplate_InsetFrame_ErrorDescription
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L1270)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L1269)
 --- child of ClubFinderGuildAndCommunityFrameTemplate_DisabledFrame
 --- @class ClubFinderGuildAndCommunityFrameTemplate_DisabledFrame_Title : FontString, Game30Font
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L1275)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L1274)
 --- child of ClubFinderGuildAndCommunityFrameTemplate_DisabledFrame
 --- @class ClubFinderGuildAndCommunityFrameTemplate_DisabledFrame_Description : FontString, GameFontNormalMed1
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L1256)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L1255)
 --- child of ClubFinderGuildAndCommunityFrameTemplate
 --- @class ClubFinderGuildAndCommunityFrameTemplate_DisabledFrame : Frame, InsetFrameTemplate
 --- @field Title ClubFinderGuildAndCommunityFrameTemplate_DisabledFrame_Title
 --- @field Description ClubFinderGuildAndCommunityFrameTemplate_DisabledFrame_Description
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L1284)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L1283)
 --- child of ClubFinderGuildAndCommunityFrameTemplate
 --- @class ClubFinderGuildAndCommunityFrameTemplate_ClubFinderSearchTab : CheckButton, CommunitiesFrameTabTemplate, ClubFinderTabMixin
 --- @field tooltip any # SEARCH
 --- @field iconTexture string # Interface/Icons/inv_misc_spyglass_03
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L1296)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L1295)
 --- child of ClubFinderGuildAndCommunityFrameTemplate
 --- @class ClubFinderGuildAndCommunityFrameTemplate_ClubFinderPendingTab : CheckButton, CommunitiesFrameTabTemplate, ClubFinderTabMixin
 --- @field iconTexture string # Interface/Icons/inv_misc_notepicture1c
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L1172)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Communities/ClubFinder.xml#L1171)
 --- Template
 --- @class ClubFinderGuildAndCommunityFrameTemplate : Frame, ClubFinderGuildAndCommunityMixin
 --- @field OptionsList ClubFinderGuildAndCommunityFrameTemplate_OptionsList

@@ -1,51 +1,51 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AnimaDiversionUI/AnimaDiversionDataProvider.xml#L4)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AnimaDiversionUI/AnimaDiversionDataProvider.xml#L3)
 --- Template
 --- @class AnimaDiversionPinTemplate : Frame, AnimaDiversionPinMixin
 --- @field Icon Texture
 --- @field IconBorder Texture
 --- @field IconDisabledOverlay Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AnimaDiversionUI/AnimaDiversionDataProvider.xml#L19)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AnimaDiversionUI/AnimaDiversionDataProvider.xml#L18)
 --- child of AnimaDiversionModelScenePinTemplate
 --- @class AnimaDiversionModelScenePinTemplate_ModelScene : ModelScene, ScriptAnimatedModelSceneTemplate
 --- @field useViewInsetNormalization boolean # false
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AnimaDiversionUI/AnimaDiversionDataProvider.xml#L17)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AnimaDiversionUI/AnimaDiversionDataProvider.xml#L16)
 --- Template
 --- @class AnimaDiversionModelScenePinTemplate : Frame, AnimaDiversionModelScenePinMixin
 --- @field ModelScene AnimaDiversionModelScenePinTemplate_ModelScene
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AnimaDiversionUI/AnimaDiversionDataProvider.xml#L69)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AnimaDiversionUI/AnimaDiversionDataProvider.xml#L68)
 --- child of AnimaDiversionConnectionTemplate
 --- @class AnimaDiversionConnectionTemplate_AlphaAnim : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AnimaDiversionUI/AnimaDiversionDataProvider.xml#L73)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AnimaDiversionUI/AnimaDiversionDataProvider.xml#L72)
 --- child of AnimaDiversionConnectionTemplate
 --- @class AnimaDiversionConnectionTemplate_TranslateAnim1 : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AnimaDiversionUI/AnimaDiversionDataProvider.xml#L76)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AnimaDiversionUI/AnimaDiversionDataProvider.xml#L75)
 --- child of AnimaDiversionConnectionTemplate
 --- @class AnimaDiversionConnectionTemplate_TranslateAnim2 : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AnimaDiversionUI/AnimaDiversionDataProvider.xml#L79)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AnimaDiversionUI/AnimaDiversionDataProvider.xml#L78)
 --- child of AnimaDiversionConnectionTemplate
 --- @class AnimaDiversionConnectionTemplate_TranslateAnim3 : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AnimaDiversionUI/AnimaDiversionDataProvider.xml#L82)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AnimaDiversionUI/AnimaDiversionDataProvider.xml#L81)
 --- child of AnimaDiversionConnectionTemplate
 --- @class AnimaDiversionConnectionTemplate_RotateAnim1 : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AnimaDiversionUI/AnimaDiversionDataProvider.xml#L86)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AnimaDiversionUI/AnimaDiversionDataProvider.xml#L85)
 --- child of AnimaDiversionConnectionTemplate
 --- @class AnimaDiversionConnectionTemplate_RotateAnim2 : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AnimaDiversionUI/AnimaDiversionDataProvider.xml#L90)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AnimaDiversionUI/AnimaDiversionDataProvider.xml#L89)
 --- child of AnimaDiversionConnectionTemplate
 --- @class AnimaDiversionConnectionTemplate_RotateAnim3 : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AnimaDiversionUI/AnimaDiversionDataProvider.xml#L30)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AnimaDiversionUI/AnimaDiversionDataProvider.xml#L29)
 --- Template
 --- @class AnimaDiversionConnectionTemplate : Frame, AnimaDiversionConnectionMixin
 --- @field Line Line

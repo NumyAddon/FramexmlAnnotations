@@ -22,5 +22,5 @@ function HousingDashboardHouseDropdownMixin:LoadHouses() end
 --- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardHouseDropdown.lua#L31)
 function HousingDashboardHouseDropdownMixin:OnHouseListUpdated(houseInfoList) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardHouseDropdown.lua#L128)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardHouseDropdown.lua#L131)
 function HousingDashboardHouseDropdownMixin:OnHouseSelected(houseInfoID) end

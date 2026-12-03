@@ -1,14 +1,14 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UnitFrame/Mainline/MonkHarmonyBar.xml#L70)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UnitFrame/Mainline/MonkHarmonyBar.xml#L69)
 --- child of MonkLightEnergyTemplate
 --- @class MonkLightEnergyTemplate_activate : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UnitFrame/Mainline/MonkHarmonyBar.xml#L89)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UnitFrame/Mainline/MonkHarmonyBar.xml#L88)
 --- child of MonkLightEnergyTemplate
 --- @class MonkLightEnergyTemplate_deactivate : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UnitFrame/Mainline/MonkHarmonyBar.xml#L4)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UnitFrame/Mainline/MonkHarmonyBar.xml#L3)
 --- Template
 --- @class MonkLightEnergyTemplate : Frame, MonkLightEnergyMixin
 --- @field Chi_BG Texture
@@ -25,20 +25,19 @@
 --- @field deactivate MonkLightEnergyTemplate_deactivate
 --- @field fxTextures table<number, Texture>
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UnitFrame/Mainline/MonkHarmonyBar.xml#L104)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UnitFrame/Mainline/MonkHarmonyBar.xml#L103)
 --- Template
 --- @class MonkHarmonyBarFrameTemplate : Frame, ClassResourceBarTemplate, MonkPowerBar
 --- @field powerToken string # CHI
 --- @field powerToken2 string # DARK_FORCE
 --- @field powerType any # Enum.PowerType.Chi
 --- @field resourcePointTemplate string # MonkLightEnergyTemplate
---- @field resourcePointSetupFunc any # MonkLightEnergyMixin.Setup
---- @field resourcePointReleaseFunc any # MonkLightEnergyMixin.OnRelease
+--- @field resourcePointMixin any # MonkLightEnergyMixin
 --- @field spacing number # 2
 --- @field class string # MONK
 --- @field spec any # SPEC_MONK_WINDWALKER
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UnitFrame/Mainline/MonkHarmonyBar.xml#L120)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UnitFrame/Mainline/MonkHarmonyBar.xml#L118)
 --- @class MonkHarmonyBarFrame : Frame, MonkHarmonyBarFrameTemplate
 --- @field layoutIndex number # 3
 --- @field topPadding number # 7
@@ -55,8 +54,7 @@ MonkHarmonyBarFrame["powerToken"] = "CHI" -- inherited
 MonkHarmonyBarFrame["powerToken2"] = "DARK_FORCE" -- inherited
 MonkHarmonyBarFrame["powerType"] = Enum.PowerType.Chi -- inherited
 MonkHarmonyBarFrame["resourcePointTemplate"] = "MonkLightEnergyTemplate" -- inherited
-MonkHarmonyBarFrame["resourcePointSetupFunc"] = MonkLightEnergyMixin.Setup -- inherited
-MonkHarmonyBarFrame["resourcePointReleaseFunc"] = MonkLightEnergyMixin.OnRelease -- inherited
+MonkHarmonyBarFrame["resourcePointMixin"] = MonkLightEnergyMixin -- inherited
 MonkHarmonyBarFrame["spacing"] = 2 -- inherited
 MonkHarmonyBarFrame["class"] = "MONK" -- inherited
 MonkHarmonyBarFrame["spec"] = SPEC_MONK_WINDWALKER -- inherited

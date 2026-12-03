@@ -1,21 +1,21 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/Scroll/TrimScrollBar.xml#L3)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/Scroll/TrimScrollBar.xml#L2)
 --- Template
 --- @class WowTrimScrollBarStepperScripts : Frame, WowTrimScrollBarStepperMixin
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/Scroll/TrimScrollBar.xml#L15)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/Scroll/TrimScrollBar.xml#L14)
 --- Template
 --- @class WowTrimScrollBarThumbScripts : Frame, WowScrollBarThumbScriptsMixin
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/Scroll/TrimScrollBar.xml#L42)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/Scroll/TrimScrollBar.xml#L41)
 --- child of WowTrimScrollBar
 --- @class WowTrimScrollBar_Background : Frame
 --- @field Begin Texture
 --- @field End Texture
 --- @field Middle Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/Scroll/TrimScrollBar.xml#L70)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/Scroll/TrimScrollBar.xml#L69)
 --- child of WowTrimScrollBar_Track
 --- @class WowTrimScrollBar_Track_Thumb : EventButton, WowTrimScrollBarThumbScripts
 --- @field mouseDownSoundKitID any # SOUNDKIT.U_CHAT_SCROLL_BUTTON
@@ -32,12 +32,12 @@
 --- @field Begin Texture
 --- @field End Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/Scroll/TrimScrollBar.xml#L64)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/Scroll/TrimScrollBar.xml#L63)
 --- child of WowTrimScrollBar
 --- @class WowTrimScrollBar_Track : Frame
 --- @field Thumb WowTrimScrollBar_Track_Thumb
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/Scroll/TrimScrollBar.xml#L115)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/Scroll/TrimScrollBar.xml#L114)
 --- child of WowTrimScrollBar
 --- @class WowTrimScrollBar_Back : EventButton, WowTrimScrollBarStepperScripts
 --- @field direction any # ScrollControllerMixin.Directions.Decrease
@@ -48,7 +48,7 @@
 --- @field Texture Texture
 --- @field Overlay Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/Scroll/TrimScrollBar.xml#L136)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/Scroll/TrimScrollBar.xml#L135)
 --- child of WowTrimScrollBar
 --- @class WowTrimScrollBar_Forward : EventButton, WowTrimScrollBarStepperScripts
 --- @field direction any # ScrollControllerMixin.Directions.Increase
@@ -59,7 +59,7 @@
 --- @field Texture Texture
 --- @field Overlay Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/Scroll/TrimScrollBar.xml#L25)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/Scroll/TrimScrollBar.xml#L24)
 --- Template
 --- @class WowTrimScrollBar : EventFrame, VerticalScrollBarTemplate, WowTrimScrollBarMixin
 --- @field minThumbExtent number # 23
@@ -69,14 +69,14 @@
 --- @field Forward WowTrimScrollBar_Forward
 --- @field Backplate Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/Scroll/TrimScrollBar.xml#L180)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/Scroll/TrimScrollBar.xml#L179)
 --- child of WowTrimHorizontalScrollBar
 --- @class WowTrimHorizontalScrollBar_Background : Frame
 --- @field Begin Texture
 --- @field End Texture
 --- @field Middle Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/Scroll/TrimScrollBar.xml#L208)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/Scroll/TrimScrollBar.xml#L207)
 --- child of WowTrimHorizontalScrollBar_Track
 --- @class WowTrimHorizontalScrollBar_Track_Thumb : EventButton, WowTrimScrollBarThumbScripts
 --- @field isHorizontal boolean # true
@@ -94,12 +94,12 @@
 --- @field Begin Texture
 --- @field End Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/Scroll/TrimScrollBar.xml#L202)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/Scroll/TrimScrollBar.xml#L201)
 --- child of WowTrimHorizontalScrollBar
 --- @class WowTrimHorizontalScrollBar_Track : Frame
 --- @field Thumb WowTrimHorizontalScrollBar_Track_Thumb
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/Scroll/TrimScrollBar.xml#L255)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/Scroll/TrimScrollBar.xml#L254)
 --- child of WowTrimHorizontalScrollBar
 --- @class WowTrimHorizontalScrollBar_Back : EventButton, WowTrimScrollBarStepperScripts
 --- @field direction any # ScrollControllerMixin.Directions.Decrease
@@ -110,7 +110,7 @@
 --- @field Texture Texture
 --- @field Overlay Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/Scroll/TrimScrollBar.xml#L276)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/Scroll/TrimScrollBar.xml#L275)
 --- child of WowTrimHorizontalScrollBar
 --- @class WowTrimHorizontalScrollBar_Forward : EventButton, WowTrimScrollBarStepperScripts
 --- @field direction any # ScrollControllerMixin.Directions.Increase
@@ -121,7 +121,7 @@
 --- @field Texture Texture
 --- @field Overlay Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/Scroll/TrimScrollBar.xml#L163)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/Scroll/TrimScrollBar.xml#L162)
 --- Template
 --- @class WowTrimHorizontalScrollBar : EventFrame, HorizontalScrollBarTemplate, WowTrimScrollBarMixin
 --- @field minThumbExtent number # 23
@@ -129,4 +129,61 @@
 --- @field Track WowTrimHorizontalScrollBar_Track
 --- @field Back WowTrimHorizontalScrollBar_Back
 --- @field Forward WowTrimHorizontalScrollBar_Forward
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/Scroll/TrimScrollBar.xml#L302)
+--- Template
+--- @class WowClassicScrollBarThumbScripts : Frame, WowTrimScrollBarThumbScripts
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/Scroll/TrimScrollBar.xml#L323)
+--- child of WowClassicScrollBar
+--- @class WowClassicScrollBar_Background : Frame
+--- @field Begin Texture
+--- @field End Texture
+--- @field Middle Texture
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/Scroll/TrimScrollBar.xml#L351)
+--- child of WowClassicScrollBar_Track
+--- @class WowClassicScrollBar_Track_Thumb : EventButton, WowClassicScrollBarThumbScripts
+--- @field Middle Texture
+--- @field Begin Texture
+--- @field End Texture
+--- @field thumbTexture Texture
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/Scroll/TrimScrollBar.xml#L345)
+--- child of WowClassicScrollBar
+--- @class WowClassicScrollBar_Track : Frame
+--- @field Thumb WowClassicScrollBar_Track_Thumb
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/Scroll/TrimScrollBar.xml#L390)
+--- child of WowClassicScrollBar
+--- @class WowClassicScrollBar_Back : EventButton, WowTrimScrollBarStepperScripts
+--- @field direction any # ScrollControllerMixin.Directions.Decrease
+--- @field mouseDownSoundKitID any # SOUNDKIT.U_CHAT_SCROLL_BUTTON
+--- @field upTexture string # UI-ScrollBar-ClassicScrollUpButton-Up
+--- @field downTexture string # UI-ScrollBar-ClassicScrollUpButton-Down
+--- @field disabledTexture string # UI-ScrollBar-ClassicScrollUpButton-Disabled
+--- @field Texture Texture
+--- @field Overlay Texture
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/Scroll/TrimScrollBar.xml#L411)
+--- child of WowClassicScrollBar
+--- @class WowClassicScrollBar_Forward : EventButton, WowTrimScrollBarStepperScripts
+--- @field direction any # ScrollControllerMixin.Directions.Increase
+--- @field mouseDownSoundKitID any # SOUNDKIT.U_CHAT_SCROLL_BUTTON
+--- @field upTexture string # UI-ScrollBar-ClassicScrollDownButton-Up
+--- @field downTexture string # UI-ScrollBar-ClassicScrollDownButton-Down
+--- @field disabledTexture string # UI-ScrollBar-ClassicScrollDownButton-Disabled
+--- @field Texture Texture
+--- @field Overlay Texture
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/Scroll/TrimScrollBar.xml#L304)
+--- Template
+--- @class WowClassicScrollBar : EventFrame, VerticalScrollBarTemplate, WowTrimScrollBarMixin
+--- @field minThumbExtent number # 24
+--- @field fixedThumbExtent number # 24
+--- @field canInterpolateScroll boolean # false
+--- @field Background WowClassicScrollBar_Background
+--- @field Track WowClassicScrollBar_Track
+--- @field Back WowClassicScrollBar_Back
+--- @field Forward WowClassicScrollBar_Forward
 

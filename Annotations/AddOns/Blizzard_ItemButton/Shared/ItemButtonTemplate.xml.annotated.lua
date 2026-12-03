@@ -1,17 +1,18 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ItemButton/Shared/ItemButtonTemplate.xml#L21)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ItemButton/Shared/ItemButtonTemplate.xml#L22)
 --- child of ItemButton
 --- @class ItemButton_Count : FontString, NumberFontNormal
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ItemButton/Shared/ItemButtonTemplate.xml#L26)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ItemButton/Shared/ItemButtonTemplate.xml#L27)
 --- child of ItemButton
 --- @class ItemButton_Stock : FontString, NumberFontNormalYellow
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ItemButton/Shared/ItemButtonTemplate.xml#L4)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ItemButton/Shared/ItemButtonTemplate.xml#L3)
 --- Intrinsic
 --- @class ItemButton : Button, ItemButtonMixin
 --- @field showMatchHighlight boolean # true
+--- @field Mask MaskTexture
 --- @field icon Texture
 --- @field Count ItemButton_Count
 --- @field Stock ItemButton_Stock

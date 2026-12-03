@@ -1,6 +1,6 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingTemplates/Blizzard_HousingCatalogCategories.xml#L3)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingTemplates/Blizzard_HousingCatalogCategories.xml#L2)
 --- Template
 --- @class BaseHousingCatalogCategoryTemplate : Button, BaseHousingActionButtonTemplate, BaseHousingCatalogCategoryMixin
 --- @field useStateColors boolean # true
@@ -13,52 +13,52 @@
 --- @field HoverIcon Texture
 --- @field ExpandedArrow Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingTemplates/Blizzard_HousingCatalogCategories.xml#L57)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingTemplates/Blizzard_HousingCatalogCategories.xml#L56)
 --- child of BaseHousingCatalogSubcategoryTemplate_SelectedBackground
 --- @class BaseHousingCatalogSubcategoryTemplate_SelectedBackground_FlipbookSparkleAnim : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingTemplates/Blizzard_HousingCatalogCategories.xml#L34)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingTemplates/Blizzard_HousingCatalogCategories.xml#L33)
 --- child of BaseHousingCatalogSubcategoryTemplate
 --- @class BaseHousingCatalogSubcategoryTemplate_SelectedBackground : Frame
 --- @field FlipbookSparkle Texture
 --- @field Highlight Texture
 --- @field FlipbookSparkleAnim BaseHousingCatalogSubcategoryTemplate_SelectedBackground_FlipbookSparkleAnim
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingTemplates/Blizzard_HousingCatalogCategories.xml#L31)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingTemplates/Blizzard_HousingCatalogCategories.xml#L30)
 --- Template
 --- @class BaseHousingCatalogSubcategoryTemplate : Button, BaseHousingCatalogCategoryTemplate
 --- @field SelectedBackground BaseHousingCatalogSubcategoryTemplate_SelectedBackground
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingTemplates/Blizzard_HousingCatalogCategories.xml#L65)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingTemplates/Blizzard_HousingCatalogCategories.xml#L64)
 --- Template
 --- @class HousingCatalogCategoryTemplate : Button, BaseHousingCatalogCategoryTemplate, HousingCatalogCategoryMixin
 --- @field isSubcategory boolean # false
 --- @field onHoverSound string # HOUSING_CATALOG_CATEGORY_HOVER
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingTemplates/Blizzard_HousingCatalogCategories.xml#L72)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingTemplates/Blizzard_HousingCatalogCategories.xml#L71)
 --- Template
 --- @class HousingCatalogSubcategoryTemplate : Button, BaseHousingCatalogSubcategoryTemplate, HousingCatalogCategoryMixin
 --- @field isSubcategory boolean # true
 --- @field onHoverSound string # HOUSING_CATALOG_SUBCATEGORY_HOVER
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingTemplates/Blizzard_HousingCatalogCategories.xml#L93)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingTemplates/Blizzard_HousingCatalogCategories.xml#L92)
 --- child of HousingCategoryBackButtonTemplate
 --- @class HousingCategoryBackButtonTemplate_Icon : Texture
 --- @field layoutIndex number # 1
 --- @field align string # bottom
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingTemplates/Blizzard_HousingCatalogCategories.xml#L100)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingTemplates/Blizzard_HousingCatalogCategories.xml#L99)
 --- child of HousingCategoryBackButtonTemplate
 --- @class HousingCategoryBackButtonTemplate_Text : FontString, GameFontNormal
 --- @field layoutIndex number # 2
 --- @field align string # bottom
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingTemplates/Blizzard_HousingCatalogCategories.xml#L108)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingTemplates/Blizzard_HousingCatalogCategories.xml#L107)
 --- child of HousingCategoryBackButtonTemplate
 --- @class HousingCategoryBackButtonTemplate_HoverIcon : Texture
 --- @field ignoreInLayout boolean # true
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingTemplates/Blizzard_HousingCatalogCategories.xml#L79)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingTemplates/Blizzard_HousingCatalogCategories.xml#L78)
 --- Template
 --- @class HousingCategoryBackButtonTemplate : Button, BaseHousingActionButtonTemplate, HorizontalLayoutFrame, HousingCategoryBackButtonMixin
 --- @field useStateColors boolean # true
@@ -73,17 +73,17 @@
 --- @field Text HousingCategoryBackButtonTemplate_Text
 --- @field HoverIcon HousingCategoryBackButtonTemplate_HoverIcon
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingTemplates/Blizzard_HousingCatalogCategories.xml#L132)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingTemplates/Blizzard_HousingCatalogCategories.xml#L131)
 --- child of HousingCatalogCategoriesVisualsTemplate
 --- @class HousingCatalogCategoriesVisualsTemplate_Background : Texture
 --- @field ignoreInLayout boolean # true
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingTemplates/Blizzard_HousingCatalogCategories.xml#L139)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingTemplates/Blizzard_HousingCatalogCategories.xml#L138)
 --- child of HousingCatalogCategoriesVisualsTemplate
 --- @class HousingCatalogCategoriesVisualsTemplate_TopBorder : Texture
 --- @field ignoreInLayout boolean # true
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingTemplates/Blizzard_HousingCatalogCategories.xml#L151)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingTemplates/Blizzard_HousingCatalogCategories.xml#L150)
 --- child of HousingCatalogCategoriesVisualsTemplate
 --- @class HousingCatalogCategoriesVisualsTemplate_SubcategoriesDivider : Texture
 --- @field layoutIndex number # 2
@@ -91,7 +91,7 @@
 --- @field bottomPadding number # 15
 --- @field expand boolean # true
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingTemplates/Blizzard_HousingCatalogCategories.xml#L121)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingTemplates/Blizzard_HousingCatalogCategories.xml#L120)
 --- Template
 --- @class HousingCatalogCategoriesVisualsTemplate : Frame, VerticalLayoutFrame
 --- @field fixedWidth number # 75
@@ -104,19 +104,19 @@
 --- @field TopBorder HousingCatalogCategoriesVisualsTemplate_TopBorder
 --- @field SubcategoriesDivider HousingCatalogCategoriesVisualsTemplate_SubcategoriesDivider
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingTemplates/Blizzard_HousingCatalogCategories.xml#L166)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingTemplates/Blizzard_HousingCatalogCategories.xml#L165)
 --- child of HousingCatalogCategoriesTemplate
 --- @class HousingCatalogCategoriesTemplate_BackButton : Button, HousingCategoryBackButtonTemplate
 --- @field layoutIndex number # 1
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingTemplates/Blizzard_HousingCatalogCategories.xml#L171)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingTemplates/Blizzard_HousingCatalogCategories.xml#L170)
 --- child of HousingCatalogCategoriesTemplate
 --- @class HousingCatalogCategoriesTemplate_AllSubcategoriesStandIn : Button, BaseHousingCatalogSubcategoryTemplate
 --- @field layoutIndex number # 3
 --- @field iconName string # category-icons_all_active
 --- @field enabledTooltip any # HOUSING_CATALOG_CATEGORIES_ALL
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingTemplates/Blizzard_HousingCatalogCategories.xml#L164)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingTemplates/Blizzard_HousingCatalogCategories.xml#L163)
 --- Template
 --- @class HousingCatalogCategoriesTemplate : Frame, HousingCatalogCategoriesVisualsTemplate, HousingCatalogCategoriesMixin
 --- @field BackButton HousingCatalogCategoriesTemplate_BackButton

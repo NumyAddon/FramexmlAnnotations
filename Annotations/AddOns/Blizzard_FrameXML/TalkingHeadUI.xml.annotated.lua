@@ -1,22 +1,22 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/TalkingHeadUI.xml#L16)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/TalkingHeadUI.xml#L15)
 --- child of TalkingHeadFrame_NameFrame
 --- @class TalkingHeadFrame_NameFrame_Name : FontString, Fancy22Font
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/TalkingHeadUI.xml#L25)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/TalkingHeadUI.xml#L24)
 --- child of TalkingHeadFrame_NameFrame
 --- @class TalkingHeadFrame_NameFrame_Fadein : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/TalkingHeadUI.xml#L28)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/TalkingHeadUI.xml#L27)
 --- child of TalkingHeadFrame_NameFrame
 --- @class TalkingHeadFrame_NameFrame_Fadeout : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/TalkingHeadUI.xml#L31)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/TalkingHeadUI.xml#L30)
 --- child of TalkingHeadFrame_NameFrame
 --- @class TalkingHeadFrame_NameFrame_Close : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/TalkingHeadUI.xml#L13)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/TalkingHeadUI.xml#L12)
 --- child of TalkingHeadFrame
 --- @class TalkingHeadFrame_NameFrame : Frame
 --- @field Name TalkingHeadFrame_NameFrame_Name
@@ -24,24 +24,24 @@
 --- @field Fadeout TalkingHeadFrame_NameFrame_Fadeout
 --- @field Close TalkingHeadFrame_NameFrame_Close
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/TalkingHeadUI.xml#L39)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/TalkingHeadUI.xml#L38)
 --- child of TalkingHeadFrame_TextFrame
 --- @class TalkingHeadFrame_TextFrame_Text : FontString, GameFontHighlightLarge, AutoScalingFontStringMixin
 --- @field minLineHeight number # 12
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/TalkingHeadUI.xml#L52)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/TalkingHeadUI.xml#L51)
 --- child of TalkingHeadFrame_TextFrame
 --- @class TalkingHeadFrame_TextFrame_Fadein : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/TalkingHeadUI.xml#L55)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/TalkingHeadUI.xml#L54)
 --- child of TalkingHeadFrame_TextFrame
 --- @class TalkingHeadFrame_TextFrame_Fadeout : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/TalkingHeadUI.xml#L58)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/TalkingHeadUI.xml#L57)
 --- child of TalkingHeadFrame_TextFrame
 --- @class TalkingHeadFrame_TextFrame_Close : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/TalkingHeadUI.xml#L36)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/TalkingHeadUI.xml#L35)
 --- child of TalkingHeadFrame
 --- @class TalkingHeadFrame_TextFrame : Frame
 --- @field Text TalkingHeadFrame_TextFrame_Text
@@ -49,61 +49,61 @@
 --- @field Fadeout TalkingHeadFrame_TextFrame_Fadeout
 --- @field Close TalkingHeadFrame_TextFrame_Close
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/TalkingHeadUI.xml#L70)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/TalkingHeadUI.xml#L69)
 --- child of TalkingHeadFrame_BackgroundFrame
 --- @class TalkingHeadFrame_BackgroundFrame_Fadein : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/TalkingHeadUI.xml#L73)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/TalkingHeadUI.xml#L72)
 --- child of TalkingHeadFrame_BackgroundFrame
 --- @class TalkingHeadFrame_BackgroundFrame_Close : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/TalkingHeadUI.xml#L63)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/TalkingHeadUI.xml#L62)
 --- child of TalkingHeadFrame
 --- @class TalkingHeadFrame_BackgroundFrame : Frame
 --- @field TextBackground Texture
 --- @field Fadein TalkingHeadFrame_BackgroundFrame_Fadein
 --- @field Close TalkingHeadFrame_BackgroundFrame_Close
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/TalkingHeadUI.xml#L89)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/TalkingHeadUI.xml#L88)
 --- child of TalkingHeadFrame_PortraitFrame
 --- @class TalkingHeadFrame_PortraitFrame_Fadein : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/TalkingHeadUI.xml#L92)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/TalkingHeadUI.xml#L91)
 --- child of TalkingHeadFrame_PortraitFrame
 --- @class TalkingHeadFrame_PortraitFrame_Close : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/TalkingHeadUI.xml#L78)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/TalkingHeadUI.xml#L77)
 --- child of TalkingHeadFrame
 --- @class TalkingHeadFrame_PortraitFrame : Frame
 --- @field Portrait Texture
 --- @field Fadein TalkingHeadFrame_PortraitFrame_Fadein
 --- @field Close TalkingHeadFrame_PortraitFrame_Close
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/TalkingHeadUI.xml#L113)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/TalkingHeadUI.xml#L112)
 --- child of TalkingHeadFrame_MainFrame
 --- @class TalkingHeadFrame_MainFrame_Model : PlayerModel, TalkingHeadFrameModelMixin
 --- @field PortraitBg Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/TalkingHeadUI.xml#L133)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/TalkingHeadUI.xml#L132)
 --- child of TalkingHeadFrame_MainFrame
 --- @class TalkingHeadFrame_MainFrame_Overlay : Frame
 --- @field Glow_TopBar Texture
 --- @field Glow_LeftBar Texture
 --- @field Glow_RightBar Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/TalkingHeadUI.xml#L158)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/TalkingHeadUI.xml#L157)
 --- child of TalkingHeadFrame_MainFrame
 --- @class TalkingHeadFrame_MainFrame_CloseButton : Button, UIPanelCloseButtonNoScripts
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/TalkingHeadUI.xml#L170)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/TalkingHeadUI.xml#L169)
 --- child of TalkingHeadFrame_MainFrame
 --- @class TalkingHeadFrame_MainFrame_TalkingHeadsInAnim : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/TalkingHeadUI.xml#L200)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/TalkingHeadUI.xml#L199)
 --- child of TalkingHeadFrame_MainFrame
 --- @class TalkingHeadFrame_MainFrame_Close : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/TalkingHeadUI.xml#L97)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/TalkingHeadUI.xml#L96)
 --- child of TalkingHeadFrame
 --- @class TalkingHeadFrame_MainFrame : Frame
 --- @field Model TalkingHeadFrame_MainFrame_Model
@@ -114,7 +114,7 @@
 --- @field TalkingHeadsInAnim TalkingHeadFrame_MainFrame_TalkingHeadsInAnim
 --- @field Close TalkingHeadFrame_MainFrame_Close
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/TalkingHeadUI.xml#L3)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/TalkingHeadUI.xml#L2)
 --- @class TalkingHeadFrame : ContainedAlertFrame, BottomManagedFrameTemplate, EditModeTalkingHeadFrameSystemTemplate, TalkingHeadFrameMixin
 --- @field layoutIndex number # 8
 --- @field hideWhenActionBarIsOverriden boolean # false

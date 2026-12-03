@@ -1,18 +1,18 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintExport.xml#L3)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintExport.xml#L2)
 --- Template
 --- @class HousingBlueprintExportContentTemplate : Frame
 --- @field minimumWidth number # 320
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintExport.xml#L34)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintExport.xml#L33)
 --- child of HousingBlueprintExportFrame_InputContent
 --- @class HousingBlueprintExportFrame_InputContent_TypeDropdown : DropdownButton, WowStyle1DropdownTemplate
 --- @field defaultText any # HOUSING_BLUEPRINT_EXPORT_TYPE_PLACEHOLDER
 --- @field layoutIndex number # 1
 --- @field expand boolean # true
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintExport.xml#L44)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintExport.xml#L43)
 --- child of HousingBlueprintExportFrame_InputContent
 --- @class HousingBlueprintExportFrame_InputContent_NameInputBox : EditBox, InputBoxInstructionsTemplate
 --- @field layoutIndex number # 3
@@ -21,21 +21,21 @@
 --- @field disabledColor any # GRAY_FONT_COLOR
 --- @field enabledColor any # HIGHLIGHT_FONT_COLOR
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintExport.xml#L57)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintExport.xml#L56)
 --- child of HousingBlueprintExportFrame_InputContent
 --- @class HousingBlueprintExportFrame_InputContent_SaveButton : Button, UIPanelDynamicResizeButtonTemplate
 --- @field layoutIndex number # 5
 --- @field topPadding number # 5
 --- @field align string # center
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintExport.xml#L68)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintExport.xml#L67)
 --- child of HousingBlueprintExportFrame_InputContent
 --- @class HousingBlueprintExportFrame_InputContent_NameInputLabel : FontString, GameFontHighlightSmall
 --- @field layoutIndex number # 2
 --- @field expand boolean # true
 --- @field bottomPadding number # -10
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintExport.xml#L76)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintExport.xml#L75)
 --- child of HousingBlueprintExportFrame_InputContent
 --- @class HousingBlueprintExportFrame_InputContent_ErrorText : FontString, Game13FontShadow
 --- @field layoutIndex number # 4
@@ -43,7 +43,7 @@
 --- @field leftPadding number # 5
 --- @field rightPadding number # 5
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintExport.xml#L27)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintExport.xml#L26)
 --- child of HousingBlueprintExportFrame
 --- @class HousingBlueprintExportFrame_InputContent : Frame, VerticalLayoutFrame, HousingBlueprintExportContentTemplate, HousingBlueprintExportInputContentMixin
 --- @field fixedWidth number # 320
@@ -54,35 +54,35 @@
 --- @field NameInputLabel HousingBlueprintExportFrame_InputContent_NameInputLabel
 --- @field ErrorText HousingBlueprintExportFrame_InputContent_ErrorText
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintExport.xml#L107)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintExport.xml#L106)
 --- child of HousingBlueprintExportFrame_SuccessContent
 --- @class HousingBlueprintExportFrame_SuccessContent_BlueprintsCollectionButton : Button, UIPanelDynamicResizeButtonTemplate
 --- @field maxWidth number # 300
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintExport.xml#L116)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintExport.xml#L115)
 --- child of HousingBlueprintExportFrame_SuccessContent
 --- @class HousingBlueprintExportFrame_SuccessContent_ShareCodeBox : ScrollFrame, InputScrollFrameTemplate
 --- @field hideCharCount boolean # true
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintExport.xml#L127)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintExport.xml#L126)
 --- child of HousingBlueprintExportFrame_SuccessContent
 --- @class HousingBlueprintExportFrame_SuccessContent_ChatLinkButton : Button, UIPanelButtonTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintExport.xml#L134)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintExport.xml#L133)
 --- child of HousingBlueprintExportFrame_SuccessContent
 --- @class HousingBlueprintExportFrame_SuccessContent_ClipboardButton : Button, UIPanelButtonTemplate
 --- @field tooltipText any # HOUSING_BLUEPRINT_EXPORT_CLIPBOARD_TOOLTIP
 --- @field tooltipAnchor string # ANCHOR_BOTTOM
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintExport.xml#L97)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintExport.xml#L96)
 --- child of HousingBlueprintExportFrame_SuccessContent
 --- @class HousingBlueprintExportFrame_SuccessContent_SavedName : FontString, GameFontHighlightLarge
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintExport.xml#L148)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintExport.xml#L147)
 --- child of HousingBlueprintExportFrame_SuccessContent
 --- @class HousingBlueprintExportFrame_SuccessContent_ShareCodeLabel : FontString, GameFontHighlightSmall
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintExport.xml#L93)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintExport.xml#L92)
 --- child of HousingBlueprintExportFrame
 --- @class HousingBlueprintExportFrame_SuccessContent : Frame, ResizeLayoutFrame, HousingBlueprintExportContentTemplate, HousingBlueprintExportSuccessContentMixin
 --- @field BlueprintsCollectionButton HousingBlueprintExportFrame_SuccessContent_BlueprintsCollectionButton
@@ -92,17 +92,17 @@
 --- @field SavedName HousingBlueprintExportFrame_SuccessContent_SavedName
 --- @field ShareCodeLabel HousingBlueprintExportFrame_SuccessContent_ShareCodeLabel
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintExport.xml#L171)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintExport.xml#L170)
 --- child of HousingBlueprintExportFrame_LoadingOverlay
 --- @class HousingBlueprintExportFrame_LoadingOverlay_Spinner : Frame, SpinnerTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintExport.xml#L162)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintExport.xml#L161)
 --- child of HousingBlueprintExportFrame
 --- @class HousingBlueprintExportFrame_LoadingOverlay : Frame
 --- @field ignoreInLayout boolean # true
 --- @field Spinner HousingBlueprintExportFrame_LoadingOverlay_Spinner
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintExport.xml#L13)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBlueprint/Blizzard_HousingBlueprintExport.xml#L12)
 --- @class HousingBlueprintExportFrame : Frame, ResizeLayoutFrame, HousingBlueprintBaseFrameTemplate, HousingBlueprintExportFrameMixin
 --- @field minimumHeight number # 100
 --- @field widthPadding number # 15

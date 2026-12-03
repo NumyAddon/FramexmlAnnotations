@@ -1,262 +1,266 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L30)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L29)
 --- Template
 --- @class SystemFont_InverseShadow_Small : Font
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L83)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L82)
 --- Template
 --- @class SystemFont_Huge1 : Font
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L101)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L100)
 --- Template
 --- @class SystemFont_Huge1_Outline : Font
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L119)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L118)
 --- Template
 --- @class SystemFont_Huge1_Outline_Slug : Font
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L137)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L136)
 --- Template
 --- @class SystemFont_OutlineThick_Huge2 : Font
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L155)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L154)
 --- Template
 --- @class SystemFont_OutlineThick_Huge4 : Font
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L173)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L172)
 --- Template
 --- @class SystemFont_OutlineThick_WTF : Font
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L191)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L190)
 --- Template
 --- @class SystemFont_NamePlateFixed : Font
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L244)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L243)
 --- Template
 --- @class SystemFont_LargeNamePlateFixed : Font
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L297)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L296)
 --- Template
 --- @class SystemFont_NamePlate : Font
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L315)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L314)
 --- Template
 --- @class SystemFont_NamePlate_Outlined : Font
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L333)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L332)
 --- Template
 --- @class SystemFont_LargeNamePlate : Font
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L371)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L370)
 --- Template
 --- @class SystemFont_NamePlateCastBar : Font
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L389)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L388)
 --- Template
 --- @class SystemFont_NamePlateLevel : Font
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L408)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L407)
 --- Template
 --- @class NumberFont_GameNormal : Font
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L447)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L446)
+--- Template
+--- @class NumberFont_GameLarge : Font
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L485)
 --- Template
 --- @class Number12Font : Font
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L465)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L503)
 --- Template
 --- @class NumberFont_Outline_Huge : Font
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L484)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L522)
 --- Template
 --- @class QuestFont_Shadow_Small : Font
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L537)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L575)
 --- Template
 --- @class QuestFont_Outline_Huge : Font
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L555)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L593)
 --- Template
 --- @class QuestFont_Super_Huge : Font
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L583)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L621)
 --- Template
 --- @class QuestFont_Super_Huge_Outline : Font
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L611)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L649)
 --- Template
 --- @class QuestFont_Enormous : Font
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L640)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L678)
 --- Template
 --- @class Game11Font : Font
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L658)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L696)
 --- Template
 --- @class Game12Font : Font
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L676)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L714)
 --- Template
 --- @class Game13Font : Font
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L694)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L732)
 --- Template
 --- @class Game13FontShadow : Font
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L747)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L785)
 --- Template
 --- @class Game15Font : Font
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L765)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L803)
 --- Template
 --- @class Game18Font : Font
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L783)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L821)
 --- Template
 --- @class Game20Font : Font
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L801)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L839)
 --- Template
 --- @class Game24Font : Font
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L819)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L857)
 --- Template
 --- @class Game27Font : Font
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L837)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L875)
 --- Template
 --- @class Game32Font : Font
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L855)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L893)
 --- Template
 --- @class Game36Font : Font
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L873)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L911)
 --- Template
 --- @class Game42Font : Font
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L891)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L929)
 --- Template
 --- @class Game46Font : Font
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L909)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L947)
 --- Template
 --- @class Game48Font : Font
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L927)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L965)
 --- Template
 --- @class Game48FontShadow : Font
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L980)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L1018)
 --- Template
 --- @class Game120Font : Font
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L998)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L1036)
 --- Template
 --- @class Game11Font_o1 : Font
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L1016)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L1054)
 --- Template
 --- @class Game12Font_o1 : Font
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L1034)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L1072)
 --- Template
 --- @class Game13Font_o1 : Font
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L1052)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L1090)
 --- Template
 --- @class Game15Font_o1 : Font
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L1071)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L1109)
 --- Template
 --- @class Fancy12Font : Font
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L1089)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L1127)
 --- Template
 --- @class Fancy14Font : Font
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L1107)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L1145)
 --- Template
 --- @class Fancy16Font : Font
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L1125)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L1163)
 --- Template
 --- @class Fancy18Font : Font
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L1143)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L1181)
 --- Template
 --- @class Fancy20Font : Font
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L1161)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L1199)
 --- Template
 --- @class Fancy22Font : Font
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L1189)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L1227)
 --- Template
 --- @class Fancy24Font : Font
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L1207)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L1245)
 --- Template
 --- @class Fancy27Font : Font
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L1225)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L1263)
 --- Template
 --- @class Fancy30Font : Font
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L1243)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L1281)
 --- Template
 --- @class Fancy32Font : Font
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L1261)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L1299)
 --- Template
 --- @class Fancy48Font : Font
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L1280)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L1318)
 --- Template
 --- @class SplashHeaderFont : Font
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L1338)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L1376)
 --- Template
 --- @class ChatBubbleFont : Font
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L1356)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L1394)
 --- Template
 --- @class DestinyFontMed : Font
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L1384)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L1422)
 --- Template
 --- @class DestinyFontLarge : Font
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L1412)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L1450)
 --- Template
 --- @class DestinyFontHuge : Font
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L1440)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L1478)
 --- Template
 --- @class CoreAbilityFont : Font
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L1468)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L1506)
 --- Template
 --- @class SpellFont_Small : Font
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L1486)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L1524)
 --- Template
 --- @class InvoiceFont_Med : Font
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L1504)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L1542)
 --- Template
 --- @class InvoiceFont_Small : Font
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L1522)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L1560)
 --- Template
 --- @class AchievementFont_Small : Font
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L1540)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L1578)
 --- Template
 --- @class ReputationDetailFont : Font
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L1598)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Fonts_Shared/Shared/GameFonts.xml#L1636)
 --- Template
 --- @class GameFont_Gigantic : Font
 

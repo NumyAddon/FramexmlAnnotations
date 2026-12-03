@@ -1,6 +1,6 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/Mainline/InstanceAbandon.xml#L196)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/Mainline/InstanceAbandon.xml#L204)
 --- child of InstanceAbandonPopup (created in template StaticPopupTemplate)
 --- @type StaticPopupTemplate_ExtraButton
 InstanceAbandonPopupExtraButton = {}
@@ -8,12 +8,12 @@ InstanceAbandonPopupExtraButton["baseWidth"] = 128 -- inherited
 InstanceAbandonPopupExtraButton["baseHeight"] = 21 -- inherited
 InstanceAbandonPopupExtraButton["useScaleWeight"] = true -- inherited
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/Mainline/InstanceAbandon.xml#L214)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/Mainline/InstanceAbandon.xml#L222)
 --- child of StaticPopupTemplateEditBox
 --- @class StaticPopupTemplate_EditBox_Instructions : FontString, UserScaledFontGameDisableSmall, UserScaledFontStringTemplate
 --- @field ignoreInLayout boolean # true
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/Mainline/InstanceAbandon.xml#L201)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/Mainline/InstanceAbandon.xml#L209)
 --- child of InstanceAbandonPopup (created in template StaticPopupTemplate)
 --- @type StaticPopupTemplate_EditBox
 InstanceAbandonPopupEditBox = {}
@@ -23,31 +23,32 @@ InstanceAbandonPopupEditBox["addHighlightedText"] = true
 InstanceAbandonPopupEditBox["useScaleWeight"] = true
 InstanceAbandonPopupEditBox["layoutType"] = "TooltipDefaultLayout" -- inherited
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/Mainline/InstanceAbandon.xml#L105)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/Mainline/InstanceAbandon.xml#L108)
 --- child of InstanceAbandonPopupMoneyFrame (created in template SmallMoneyFrameTemplate)
 --- @type SmallMoneyFrameTemplate_CopperButton
 InstanceAbandonPopupMoneyFrameCopperButton = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/Mainline/InstanceAbandon.xml#L124)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/Mainline/InstanceAbandon.xml#L127)
 --- child of InstanceAbandonPopupMoneyFrame (created in template SmallMoneyFrameTemplate)
 --- @type SmallMoneyFrameTemplate_SilverButton
 InstanceAbandonPopupMoneyFrameSilverButton = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/Mainline/InstanceAbandon.xml#L143)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/Mainline/InstanceAbandon.xml#L146)
 --- child of InstanceAbandonPopupMoneyFrame (created in template SmallMoneyFrameTemplate)
 --- @type SmallMoneyFrameTemplate_GoldButton
 InstanceAbandonPopupMoneyFrameGoldButton = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/Mainline/InstanceAbandon.xml#L85)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/Mainline/InstanceAbandon.xml#L88)
 --- child of InstanceAbandonPopupMoneyFrame (created in template SmallMoneyFrameTemplate)
 --- @type Texture
 InstanceAbandonPopupMoneyFrameTrialErrorButton = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/Mainline/InstanceAbandon.xml#L240)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/Mainline/InstanceAbandon.xml#L253)
 --- child of InstanceAbandonPopup (created in template StaticPopupTemplate)
 --- @type StaticPopupTemplate_MoneyFrame
 InstanceAbandonPopupMoneyFrame = {}
 InstanceAbandonPopupMoneyFrame["small"] = 1 -- inherited
+InstanceAbandonPopupMoneyFrame["smartNavigationIgnored"] = true -- inherited
 InstanceAbandonPopupMoneyFrame["CopperButton"] = InstanceAbandonPopupMoneyFrameCopperButton -- inherited
 InstanceAbandonPopupMoneyFrame["SilverButton"] = InstanceAbandonPopupMoneyFrameSilverButton -- inherited
 InstanceAbandonPopupMoneyFrame["GoldButton"] = InstanceAbandonPopupMoneyFrameGoldButton -- inherited
@@ -78,6 +79,7 @@ InstanceAbandonPopupMoneyInputFrameGold["coinDisplayOffsetX"] = -4
 InstanceAbandonPopupMoneyInputFrameGold["darkenOnDigits"] = 9
 InstanceAbandonPopupMoneyInputFrameGold["baseWidth"] = 70
 InstanceAbandonPopupMoneyInputFrameGold["baseHeight"] = 20 -- inherited
+InstanceAbandonPopupMoneyInputFrameGold["customSmartNavOffsetX"] = 0 -- inherited
 InstanceAbandonPopupMoneyInputFrameGold["left"] = InstanceAbandonPopupMoneyInputFrameGoldLeft -- inherited
 InstanceAbandonPopupMoneyInputFrameGold["right"] = InstanceAbandonPopupMoneyInputFrameGoldRight -- inherited
 
@@ -104,6 +106,7 @@ InstanceAbandonPopupMoneyInputFrameSilver["coinAtlas"] = "coin-silver"
 InstanceAbandonPopupMoneyInputFrameSilver["coinSymbol"] = SILVER_AMOUNT_SYMBOL
 InstanceAbandonPopupMoneyInputFrameSilver["baseWidth"] = 48
 InstanceAbandonPopupMoneyInputFrameSilver["baseHeight"] = 20 -- inherited
+InstanceAbandonPopupMoneyInputFrameSilver["customSmartNavOffsetX"] = 0 -- inherited
 InstanceAbandonPopupMoneyInputFrameSilver["left"] = InstanceAbandonPopupMoneyInputFrameSilverLeft -- inherited
 InstanceAbandonPopupMoneyInputFrameSilver["right"] = InstanceAbandonPopupMoneyInputFrameSilverRight -- inherited
 
@@ -130,10 +133,11 @@ InstanceAbandonPopupMoneyInputFrameCopper["coinAtlas"] = "coin-copper"
 InstanceAbandonPopupMoneyInputFrameCopper["coinSymbol"] = COPPER_AMOUNT_SYMBOL
 InstanceAbandonPopupMoneyInputFrameCopper["baseWidth"] = 48
 InstanceAbandonPopupMoneyInputFrameCopper["baseHeight"] = 20 -- inherited
+InstanceAbandonPopupMoneyInputFrameCopper["customSmartNavOffsetX"] = 0 -- inherited
 InstanceAbandonPopupMoneyInputFrameCopper["left"] = InstanceAbandonPopupMoneyInputFrameCopperLeft -- inherited
 InstanceAbandonPopupMoneyInputFrameCopper["right"] = InstanceAbandonPopupMoneyInputFrameCopperRight -- inherited
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/Mainline/InstanceAbandon.xml#L248)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/Mainline/InstanceAbandon.xml#L261)
 --- child of InstanceAbandonPopup (created in template StaticPopupTemplate)
 --- @type StaticPopupTemplate_MoneyInputFrame
 InstanceAbandonPopupMoneyInputFrame = {}
@@ -143,19 +147,19 @@ InstanceAbandonPopupMoneyInputFrame["gold"] = InstanceAbandonPopupMoneyInputFram
 InstanceAbandonPopupMoneyInputFrame["silver"] = InstanceAbandonPopupMoneyInputFrameSilver -- inherited
 InstanceAbandonPopupMoneyInputFrame["copper"] = InstanceAbandonPopupMoneyInputFrameCopper -- inherited
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/Mainline/InstanceAbandon.xml#L94)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/Mainline/InstanceAbandon.xml#L93)
 --- child of InstanceAbandonPopup (created in template StaticPopupTemplate)
 --- @type StaticPopupTemplate_Text
 InstanceAbandonPopupText = {}
 InstanceAbandonPopupText["useScaleWeight"] = true
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/Mainline/InstanceAbandon.xml#L64)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/Mainline/InstanceAbandon.xml#L63)
 --- child of InstanceAbandonPopup (created in template StaticPopupBaseTemplate)
 --- @type StaticPopupBaseTemplate_CloseButton
 InstanceAbandonPopupCloseButton = {}
 InstanceAbandonPopupCloseButton["ignoreInLayout"] = true
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/Mainline/InstanceAbandon.xml#L4)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/Mainline/InstanceAbandon.xml#L3)
 --- @class InstanceAbandonPopup : Frame, StaticPopupTemplate
 --- @field reserved boolean # true
 InstanceAbandonPopup = {}
@@ -168,13 +172,14 @@ InstanceAbandonPopup["MoneyFrame"] = InstanceAbandonPopupMoneyFrame -- inherited
 InstanceAbandonPopup["MoneyInputFrame"] = InstanceAbandonPopupMoneyInputFrame -- inherited
 InstanceAbandonPopup["Text"] = InstanceAbandonPopupText -- inherited
 InstanceAbandonPopup["CloseButton"] = InstanceAbandonPopupCloseButton -- inherited
+InstanceAbandonPopup["layoutType"] = "ButtonFrameTemplateNoPortrait" -- inherited
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/Mainline/InstanceAbandon.xml#L24)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/Mainline/InstanceAbandon.xml#L23)
 --- child of InstanceAbandonFrame
 --- @class InstanceAbandonFrame_StatusFrame : Frame
 --- @field layoutIndex number # 1
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/Mainline/InstanceAbandon.xml#L39)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/Mainline/InstanceAbandon.xml#L38)
 --- child of InstanceAbandonFrame
 --- @class InstanceAbandonFrame_VoteText : FontString, UserScaledFontGameNormal, UserScaledFontStringTemplate
 --- @field useScaleWeight boolean # true
@@ -182,7 +187,7 @@ InstanceAbandonPopup["CloseButton"] = InstanceAbandonPopupCloseButton -- inherit
 --- @field align string # center
 --- @field topPadding number # 12
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/Mainline/InstanceAbandon.xml#L48)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/Mainline/InstanceAbandon.xml#L47)
 --- child of InstanceAbandonFrame
 --- @class InstanceAbandonFrame_ResponseText : FontString, UserScaledFontGameNormal, UserScaledFontStringTemplate
 --- @field useScaleWeight boolean # true
@@ -191,7 +196,7 @@ InstanceAbandonPopup["CloseButton"] = InstanceAbandonPopupCloseButton -- inherit
 --- @field topPadding number # 10
 --- @field bottomPadding number # 0
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/Mainline/InstanceAbandon.xml#L21)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/Mainline/InstanceAbandon.xml#L20)
 --- @class InstanceAbandonFrame : Frame, VerticalLayoutFrame, InstanceAbandonMixin
 --- @field StatusFrame InstanceAbandonFrame_StatusFrame
 --- @field VoteText InstanceAbandonFrame_VoteText

@@ -1,26 +1,26 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_InspectUI/Mainline/InspectPVPFrame.xml#L9)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_InspectUI/Mainline/InspectPVPFrame.xml#L6)
 --- child of InspectPvpStatTemplate
 --- @class InspectPvpStatTemplate_BGType : FontString, Game13FontShadow
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_InspectUI/Mainline/InspectPVPFrame.xml#L15)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_InspectUI/Mainline/InspectPVPFrame.xml#L12)
 --- child of InspectPvpStatTemplate
 --- @class InspectPvpStatTemplate_RatingLabel : FontString, GameFontNormal
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_InspectUI/Mainline/InspectPVPFrame.xml#L20)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_InspectUI/Mainline/InspectPVPFrame.xml#L17)
 --- child of InspectPvpStatTemplate
 --- @class InspectPvpStatTemplate_Rating : FontString, GameFontHighlight
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_InspectUI/Mainline/InspectPVPFrame.xml#L25)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_InspectUI/Mainline/InspectPVPFrame.xml#L22)
 --- child of InspectPvpStatTemplate
 --- @class InspectPvpStatTemplate_RecordLabel : FontString, GameFontNormal
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_InspectUI/Mainline/InspectPVPFrame.xml#L30)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_InspectUI/Mainline/InspectPVPFrame.xml#L27)
 --- child of InspectPvpStatTemplate
 --- @class InspectPvpStatTemplate_Record : FontString, GameFontHighlight
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_InspectUI/Mainline/InspectPVPFrame.xml#L5)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_InspectUI/Mainline/InspectPVPFrame.xml#L2)
 --- Template
 --- @class InspectPvpStatTemplate : Frame
 --- @field BGType InspectPvpStatTemplate_BGType
@@ -29,77 +29,77 @@
 --- @field RecordLabel InspectPvpStatTemplate_RecordLabel
 --- @field Record InspectPvpStatTemplate_Record
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_InspectUI/Mainline/InspectPVPFrame.xml#L39)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_InspectUI/Mainline/InspectPVPFrame.xml#L36)
 --- Template
 --- @class InspectPvpTalentSlotTemplate : Button, PvpTalentSlotTemplate, InspectPvpTalentSlotMixin
 --- @field isInspect boolean # true
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_InspectUI/Mainline/InspectPVPFrame.xml#L9)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_InspectUI/Mainline/InspectPVPFrame.xml#L6)
 --- child of InspectPVPFrame_RatedBG (created in template InspectPvpStatTemplate)
 --- @type InspectPvpStatTemplate_BGType
 InspectPVPFrameBGType = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_InspectUI/Mainline/InspectPVPFrame.xml#L79)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_InspectUI/Mainline/InspectPVPFrame.xml#L76)
 --- child of InspectPVPFrame
 --- @class InspectPVPFrame_RatedBG : Frame, InspectPvpStatTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_InspectUI/Mainline/InspectPVPFrame.xml#L9)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_InspectUI/Mainline/InspectPVPFrame.xml#L6)
 --- child of InspectPVPFrame_Arena2v2 (created in template InspectPvpStatTemplate)
 --- @type InspectPvpStatTemplate_BGType
 InspectPVPFrameBGType = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_InspectUI/Mainline/InspectPVPFrame.xml#L89)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_InspectUI/Mainline/InspectPVPFrame.xml#L86)
 --- child of InspectPVPFrame
 --- @class InspectPVPFrame_Arena2v2 : Frame, InspectPvpStatTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_InspectUI/Mainline/InspectPVPFrame.xml#L9)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_InspectUI/Mainline/InspectPVPFrame.xml#L6)
 --- child of InspectPVPFrame_Arena3v3 (created in template InspectPvpStatTemplate)
 --- @type InspectPvpStatTemplate_BGType
 InspectPVPFrameBGType = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_InspectUI/Mainline/InspectPVPFrame.xml#L99)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_InspectUI/Mainline/InspectPVPFrame.xml#L96)
 --- child of InspectPVPFrame
 --- @class InspectPVPFrame_Arena3v3 : Frame, InspectPvpStatTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_InspectUI/Mainline/InspectPVPFrame.xml#L9)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_InspectUI/Mainline/InspectPVPFrame.xml#L6)
 --- child of InspectPVPFrame_RatedSoloShuffle (created in template InspectPvpStatTemplate)
 --- @type InspectPvpStatTemplate_BGType
 InspectPVPFrameBGType = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_InspectUI/Mainline/InspectPVPFrame.xml#L109)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_InspectUI/Mainline/InspectPVPFrame.xml#L106)
 --- child of InspectPVPFrame
 --- @class InspectPVPFrame_RatedSoloShuffle : Frame, InspectPvpStatTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_InspectUI/Mainline/InspectPVPFrame.xml#L9)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_InspectUI/Mainline/InspectPVPFrame.xml#L6)
 --- child of InspectPVPFrame_RatedBGBlitz (created in template InspectPvpStatTemplate)
 --- @type InspectPvpStatTemplate_BGType
 InspectPVPFrameBGType = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_InspectUI/Mainline/InspectPVPFrame.xml#L119)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_InspectUI/Mainline/InspectPVPFrame.xml#L116)
 --- child of InspectPVPFrame
 --- @class InspectPVPFrame_RatedBGBlitz : Frame, InspectPvpStatTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_InspectUI/Mainline/InspectPVPFrame.xml#L129)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_InspectUI/Mainline/InspectPVPFrame.xml#L126)
 --- child of InspectPVPFrame
 --- @class InspectPVPFrame_TalentSlot1 : Button, InspectPvpTalentSlotTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_InspectUI/Mainline/InspectPVPFrame.xml#L134)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_InspectUI/Mainline/InspectPVPFrame.xml#L131)
 --- child of InspectPVPFrame
 --- @class InspectPVPFrame_TalentSlot2 : Button, InspectPvpTalentSlotTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_InspectUI/Mainline/InspectPVPFrame.xml#L139)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_InspectUI/Mainline/InspectPVPFrame.xml#L136)
 --- child of InspectPVPFrame
 --- @class InspectPVPFrame_TalentSlot3 : Button, InspectPvpTalentSlotTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_InspectUI/Mainline/InspectPVPFrame.xml#L58)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_InspectUI/Mainline/InspectPVPFrame.xml#L55)
 --- child of InspectPVPFrame
 --- @class InspectPVPFrame_HKs : FontString, GameFontHighlight
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_InspectUI/Mainline/InspectPVPFrame.xml#L63)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_InspectUI/Mainline/InspectPVPFrame.xml#L60)
 --- child of InspectPVPFrame
 --- @class InspectPVPFrame_HonorLevel : FontString, GameFontNormalLarge
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_InspectUI/Mainline/InspectPVPFrame.xml#L46)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_InspectUI/Mainline/InspectPVPFrame.xml#L43)
 --- @class InspectPVPFrame : Frame
 --- @field RatedBG InspectPVPFrame_RatedBG
 --- @field Arena2v2 InspectPVPFrame_Arena2v2

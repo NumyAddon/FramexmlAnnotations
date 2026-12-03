@@ -1,209 +1,225 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TrainerUI/Mainline/Blizzard_TrainerUI.xml#L31)
---- child of ClassTrainerSkillButtonTemplate
---- @class ClassTrainerSkillButtonTemplate_MoneyFrame : Frame, SmallMoneyFrameTemplate
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TrainerUI/Mainline/Blizzard_TrainerUI.xml#L10)
+--- child of TrainerUICategoryTemplate
+--- @class TrainerUICategoryTemplate_Label : FontString, GameFontNormal_NoShadow
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TrainerUI/Mainline/Blizzard_TrainerUI.xml#L51)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TrainerUI/Mainline/Blizzard_TrainerUI.xml#L3)
+--- Template
+--- @class TrainerUICategoryTemplate : Button, ClassTrainerCategoryButtonMixin
+--- @field buttonContext string # ButtonContext_TrainerUICategory
+--- @field Label TrainerUICategoryTemplate_Label
+--- @field LeftPiece Texture
+--- @field RightPiece Texture
+--- @field CenterPiece Texture
+--- @field CollapseIcon Texture
+--- @field CollapseIconAlphaAdd Texture
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TrainerUI/Mainline/Blizzard_TrainerUI.xml#L59)
+--- child of ClassTrainerSkillButtonTemplate
+--- @class ClassTrainerSkillButtonTemplate_money : Frame, SmallMoneyFrameTemplate
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TrainerUI/Mainline/Blizzard_TrainerUI.xml#L79)
 --- child of ClassTrainerSkillButtonTemplate
 --- @class ClassTrainerSkillButtonTemplate_Name : FontString, GameFontNormal
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TrainerUI/Mainline/Blizzard_TrainerUI.xml#L58)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TrainerUI/Mainline/Blizzard_TrainerUI.xml#L85)
 --- child of ClassTrainerSkillButtonTemplate
 --- @class ClassTrainerSkillButtonTemplate_SubText : FontString, SystemFont_Shadow_Small
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TrainerUI/Mainline/Blizzard_TrainerUI.xml#L28)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TrainerUI/Mainline/Blizzard_TrainerUI.xml#L91)
+--- child of ClassTrainerSkillButtonTemplate
+--- @class ClassTrainerSkillButtonTemplate_NameSubText : FontString, GameFontNormalSmall
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TrainerUI/Mainline/Blizzard_TrainerUI.xml#L97)
+--- child of ClassTrainerSkillButtonTemplate
+--- @class ClassTrainerSkillButtonTemplate_alternateCost : FontString, GameFontNormalSmall
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TrainerUI/Mainline/Blizzard_TrainerUI.xml#L53)
 --- Template
---- @class ClassTrainerSkillButtonTemplate : Button
---- @field money ClassTrainerSkillButtonTemplate_MoneyFrame
+--- @class ClassTrainerSkillButtonTemplate : Button, ClassTrainerSkillButtonMixin
+--- @field buttonContext string # ButtonContext_TrainerUISkill
+--- @field money ClassTrainerSkillButtonTemplate_money
 --- @field icon Texture
 --- @field name ClassTrainerSkillButtonTemplate_Name
 --- @field subText ClassTrainerSkillButtonTemplate_SubText
+--- @field nameSubText ClassTrainerSkillButtonTemplate_NameSubText
+--- @field alternateCost ClassTrainerSkillButtonTemplate_alternateCost
 --- @field selectedTex Texture
 --- @field lock Texture
 --- @field disabledBG Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TrainerUI/Mainline/Blizzard_TrainerUI.xml#L134)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TrainerUI/Mainline/Blizzard_TrainerUI.xml#L173)
 --- child of ClassTrainerStatusBar
 --- @class ClassTrainerStatusBarSkillRank : FontString, GameFontHighlightSmall
 ClassTrainerStatusBarSkillRank = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TrainerUI/Mainline/Blizzard_TrainerUI.xml#L139)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TrainerUI/Mainline/Blizzard_TrainerUI.xml#L178)
 --- child of ClassTrainerStatusBar
 --- @class ClassTrainerStatusBarLeft : Texture
 ClassTrainerStatusBarLeft = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TrainerUI/Mainline/Blizzard_TrainerUI.xml#L147)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TrainerUI/Mainline/Blizzard_TrainerUI.xml#L186)
 --- child of ClassTrainerStatusBar
 --- @class ClassTrainerStatusBarRight : Texture
 ClassTrainerStatusBarRight = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TrainerUI/Mainline/Blizzard_TrainerUI.xml#L155)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TrainerUI/Mainline/Blizzard_TrainerUI.xml#L194)
 --- child of ClassTrainerStatusBar
 --- @class ClassTrainerStatusBarMiddle : Texture
 ClassTrainerStatusBarMiddle = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TrainerUI/Mainline/Blizzard_TrainerUI.xml#L164)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TrainerUI/Mainline/Blizzard_TrainerUI.xml#L203)
 --- child of ClassTrainerStatusBar
 --- @class ClassTrainerStatusBarBackground : Texture
 ClassTrainerStatusBarBackground = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TrainerUI/Mainline/Blizzard_TrainerUI.xml#L127)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TrainerUI/Mainline/Blizzard_TrainerUI.xml#L166)
 --- child of ClassTrainerFrame
 --- @class ClassTrainerStatusBar : StatusBar
 --- @field rankText ClassTrainerStatusBarSkillRank
 ClassTrainerStatusBar = {}
 ClassTrainerStatusBar["rankText"] = ClassTrainerStatusBarSkillRank
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TrainerUI/Mainline/Blizzard_TrainerUI.xml#L177)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TrainerUI/Mainline/Blizzard_TrainerUI.xml#L216)
 --- child of ClassTrainerFrame
 --- @class ClassTrainerFrame_FilterDropdown : DropdownButton, WowStyle1FilterDropdownTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TrainerUI/Mainline/Blizzard_TrainerUI.xml#L182)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TrainerUI/Mainline/Blizzard_TrainerUI.xml#L221)
+--- child of ClassTrainerFrame
+--- @class ClassTrainerFrame_FilterInputHint : Frame, InputIconTextureFrameTemplate
+--- @field mappedButtonKey any # GAMEPAD_MENU_RIGHT
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TrainerUI/Mainline/Blizzard_TrainerUI.xml#L230)
 --- child of ClassTrainerFrame
 --- @class ClassTrainerTrainButton : Button, MagicButtonTemplate
 ClassTrainerTrainButton = {}
 ClassTrainerTrainButton["fitTextCanWidthDecrease"] = true -- inherited
 ClassTrainerTrainButton["fitTextWidthPadding"] = 40 -- inherited
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TrainerUI/Mainline/Blizzard_TrainerUI.xml#L105)
---- child of ClassTrainerFrameMoneyFrame (created in template SmallMoneyFrameTemplate)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TrainerUI/Mainline/Blizzard_TrainerUI.xml#L108)
+--- child of ClassTrainerFrame_money (created in template SmallMoneyFrameTemplate)
 --- @type SmallMoneyFrameTemplate_CopperButton
-ClassTrainerFrameMoneyFrameCopperButton = {}
+ClassTrainerFrameCopperButton = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TrainerUI/Mainline/Blizzard_TrainerUI.xml#L124)
---- child of ClassTrainerFrameMoneyFrame (created in template SmallMoneyFrameTemplate)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TrainerUI/Mainline/Blizzard_TrainerUI.xml#L127)
+--- child of ClassTrainerFrame_money (created in template SmallMoneyFrameTemplate)
 --- @type SmallMoneyFrameTemplate_SilverButton
-ClassTrainerFrameMoneyFrameSilverButton = {}
+ClassTrainerFrameSilverButton = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TrainerUI/Mainline/Blizzard_TrainerUI.xml#L143)
---- child of ClassTrainerFrameMoneyFrame (created in template SmallMoneyFrameTemplate)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TrainerUI/Mainline/Blizzard_TrainerUI.xml#L146)
+--- child of ClassTrainerFrame_money (created in template SmallMoneyFrameTemplate)
 --- @type SmallMoneyFrameTemplate_GoldButton
-ClassTrainerFrameMoneyFrameGoldButton = {}
+ClassTrainerFrameGoldButton = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TrainerUI/Mainline/Blizzard_TrainerUI.xml#L85)
---- child of ClassTrainerFrameMoneyFrame (created in template SmallMoneyFrameTemplate)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TrainerUI/Mainline/Blizzard_TrainerUI.xml#L88)
+--- child of ClassTrainerFrame_money (created in template SmallMoneyFrameTemplate)
 --- @type Texture
-ClassTrainerFrameMoneyFrameTrialErrorButton = {}
+ClassTrainerFrameTrialErrorButton = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TrainerUI/Mainline/Blizzard_TrainerUI.xml#L190)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TrainerUI/Mainline/Blizzard_TrainerUI.xml#L238)
 --- child of ClassTrainerFrame
---- @class ClassTrainerFrameMoneyFrame : Frame, SmallMoneyFrameTemplate
-ClassTrainerFrameMoneyFrame = {}
-ClassTrainerFrameMoneyFrame["small"] = 1 -- inherited
-ClassTrainerFrameMoneyFrame["CopperButton"] = ClassTrainerFrameMoneyFrameCopperButton -- inherited
-ClassTrainerFrameMoneyFrame["SilverButton"] = ClassTrainerFrameMoneyFrameSilverButton -- inherited
-ClassTrainerFrameMoneyFrame["GoldButton"] = ClassTrainerFrameMoneyFrameGoldButton -- inherited
-ClassTrainerFrameMoneyFrame["trialErrorButton"] = ClassTrainerFrameMoneyFrameTrialErrorButton -- inherited
+--- @class ClassTrainerFrame_money : Frame, SmallMoneyFrameTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TrainerUI/Mainline/Blizzard_TrainerUI.xml#L105)
---- child of ClassTrainerFrameSkillStepButtonMoneyFrame (created in template SmallMoneyFrameTemplate)
---- @type SmallMoneyFrameTemplate_CopperButton
-ClassTrainerFrameSkillStepButtonMoneyFrameCopperButton = {}
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TrainerUI/Mainline/Blizzard_TrainerUI.xml#L250)
+--- child of ClassTrainerFrame_trainingPoints
+--- @class ClassTrainerFrameTrainingPointsLabel : FontString, GameFontNormalSmall
+ClassTrainerFrameTrainingPointsLabel = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TrainerUI/Mainline/Blizzard_TrainerUI.xml#L124)
---- child of ClassTrainerFrameSkillStepButtonMoneyFrame (created in template SmallMoneyFrameTemplate)
---- @type SmallMoneyFrameTemplate_SilverButton
-ClassTrainerFrameSkillStepButtonMoneyFrameSilverButton = {}
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TrainerUI/Mainline/Blizzard_TrainerUI.xml#L243)
+--- child of ClassTrainerFrame
+--- @class ClassTrainerFrame_trainingPoints : Frame
+--- @field text ClassTrainerFrameTrainingPointsLabel
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TrainerUI/Mainline/Blizzard_TrainerUI.xml#L143)
---- child of ClassTrainerFrameSkillStepButtonMoneyFrame (created in template SmallMoneyFrameTemplate)
---- @type SmallMoneyFrameTemplate_GoldButton
-ClassTrainerFrameSkillStepButtonMoneyFrameGoldButton = {}
-
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TrainerUI/Mainline/Blizzard_TrainerUI.xml#L85)
---- child of ClassTrainerFrameSkillStepButtonMoneyFrame (created in template SmallMoneyFrameTemplate)
---- @type Texture
-ClassTrainerFrameSkillStepButtonMoneyFrameTrialErrorButton = {}
-
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TrainerUI/Mainline/Blizzard_TrainerUI.xml#L31)
---- child of ClassTrainerFrameSkillStepButton (created in template ClassTrainerSkillButtonTemplate)
---- @type ClassTrainerSkillButtonTemplate_MoneyFrame
-ClassTrainerFrameSkillStepButtonMoneyFrame = {}
-ClassTrainerFrameSkillStepButtonMoneyFrame["small"] = 1 -- inherited
-ClassTrainerFrameSkillStepButtonMoneyFrame["CopperButton"] = ClassTrainerFrameSkillStepButtonMoneyFrameCopperButton -- inherited
-ClassTrainerFrameSkillStepButtonMoneyFrame["SilverButton"] = ClassTrainerFrameSkillStepButtonMoneyFrameSilverButton -- inherited
-ClassTrainerFrameSkillStepButtonMoneyFrame["GoldButton"] = ClassTrainerFrameSkillStepButtonMoneyFrameGoldButton -- inherited
-ClassTrainerFrameSkillStepButtonMoneyFrame["trialErrorButton"] = ClassTrainerFrameSkillStepButtonMoneyFrameTrialErrorButton -- inherited
-
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TrainerUI/Mainline/Blizzard_TrainerUI.xml#L45)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TrainerUI/Mainline/Blizzard_TrainerUI.xml#L73)
 --- child of ClassTrainerFrameSkillStepButton (created in template ClassTrainerSkillButtonTemplate)
 --- @type Texture
 ClassTrainerFrameSkillStepButtonIcon = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TrainerUI/Mainline/Blizzard_TrainerUI.xml#L51)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TrainerUI/Mainline/Blizzard_TrainerUI.xml#L79)
 --- child of ClassTrainerFrameSkillStepButton (created in template ClassTrainerSkillButtonTemplate)
 --- @type ClassTrainerSkillButtonTemplate_Name
 ClassTrainerFrameSkillStepButtonName = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TrainerUI/Mainline/Blizzard_TrainerUI.xml#L58)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TrainerUI/Mainline/Blizzard_TrainerUI.xml#L85)
 --- child of ClassTrainerFrameSkillStepButton (created in template ClassTrainerSkillButtonTemplate)
 --- @type ClassTrainerSkillButtonTemplate_SubText
 ClassTrainerFrameSkillStepButtonSubText = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TrainerUI/Mainline/Blizzard_TrainerUI.xml#L90)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TrainerUI/Mainline/Blizzard_TrainerUI.xml#L91)
+--- child of ClassTrainerFrameSkillStepButton (created in template ClassTrainerSkillButtonTemplate)
+--- @type ClassTrainerSkillButtonTemplate_NameSubText
+ClassTrainerFrameSkillStepButtonNameSubText = {}
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TrainerUI/Mainline/Blizzard_TrainerUI.xml#L129)
 --- child of ClassTrainerFrameSkillStepButton (created in template ClassTrainerSkillButtonTemplate)
 --- @type Texture
 ClassTrainerFrameSkillStepButtonHighlight = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TrainerUI/Mainline/Blizzard_TrainerUI.xml#L195)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TrainerUI/Mainline/Blizzard_TrainerUI.xml#L264)
 --- child of ClassTrainerFrame
 --- @class ClassTrainerFrameSkillStepButton : Button, ClassTrainerSkillButtonTemplate
 ClassTrainerFrameSkillStepButton = {}
-ClassTrainerFrameSkillStepButton["money"] = ClassTrainerFrameSkillStepButtonMoneyFrame -- inherited
+ClassTrainerFrameSkillStepButton["buttonContext"] = "ButtonContext_TrainerUISkill" -- inherited
 ClassTrainerFrameSkillStepButton["icon"] = ClassTrainerFrameSkillStepButtonIcon -- inherited
 ClassTrainerFrameSkillStepButton["name"] = ClassTrainerFrameSkillStepButtonName -- inherited
 ClassTrainerFrameSkillStepButton["subText"] = ClassTrainerFrameSkillStepButtonSubText -- inherited
+ClassTrainerFrameSkillStepButton["nameSubText"] = ClassTrainerFrameSkillStepButtonNameSubText -- inherited
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TrainerUI/Mainline/Blizzard_TrainerUI.xml#L201)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TrainerUI/Mainline/Blizzard_TrainerUI.xml#L270)
 --- child of ClassTrainerFrame
 --- @class ClassTrainerFrame_ScrollBox : Frame, WowScrollBoxList
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TrainerUI/Mainline/Blizzard_TrainerUI.xml#L207)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TrainerUI/Mainline/Blizzard_TrainerUI.xml#L276)
 --- child of ClassTrainerFrame
 --- @class ClassTrainerFrame_ScrollBar : EventFrame, MinimalScrollBar
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TrainerUI/Mainline/Blizzard_TrainerUI.xml#L213)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TrainerUI/Mainline/Blizzard_TrainerUI.xml#L282)
 --- child of ClassTrainerFrame
 --- @class ClassTrainerFrameBottomInset : Frame, InsetFrameTemplate
 ClassTrainerFrameBottomInset = {}
 ClassTrainerFrameBottomInset["layoutType"] = "InsetFrameTemplate" -- inherited
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TrainerUI/Mainline/Blizzard_TrainerUI.xml#L113)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TrainerUI/Mainline/Blizzard_TrainerUI.xml#L152)
 --- child of ClassTrainerFrame
 --- @class ClassTrainerFrameMoneyBg : Texture
 ClassTrainerFrameMoneyBg = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TrainerUI/Mainline/Blizzard_TrainerUI.xml#L121)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TrainerUI/Mainline/Blizzard_TrainerUI.xml#L160)
 --- child of ClassTrainerFrame
 --- @class ClassTrainerFrameBg : Texture
 ClassTrainerFrameBg = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TrainerUI/Mainline/Blizzard_TrainerUI.xml#L686)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TrainerUI/Mainline/Blizzard_TrainerUI.xml#L712)
 --- child of ClassTrainerFrame (created in template ButtonFrameTemplate)
 --- @type ButtonFrameTemplate_Inset
 ClassTrainerFrameInset = {}
 ClassTrainerFrameInset["layoutType"] = "InsetFrameTemplate" -- inherited
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TrainerUI/Mainline/Blizzard_TrainerUI.xml#L680)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TrainerUI/Mainline/Blizzard_TrainerUI.xml#L706)
 --- child of ClassTrainerFrame (created in template ButtonFrameBaseTemplate)
 --- @type ButtonFrameBaseTemplate_CloseButton
 ClassTrainerFrameCloseButton = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TrainerUI/Mainline/Blizzard_TrainerUI.xml#L663)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TrainerUI/Mainline/Blizzard_TrainerUI.xml#L689)
 --- child of ClassTrainerFrame (created in template ButtonFrameBaseTemplate)
 --- @type Texture
 ClassTrainerFrameBg = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TrainerUI/Mainline/Blizzard_TrainerUI.xml#L110)
---- @class ClassTrainerFrame : Frame, ButtonFrameTemplate
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TrainerUI/Mainline/Blizzard_TrainerUI.xml#L149)
+--- @class ClassTrainerFrame : Frame, ButtonFrameTemplate, ClassTrainerFrameMixin
 --- @field FilterDropdown ClassTrainerFrame_FilterDropdown
+--- @field FilterInputHint ClassTrainerFrame_FilterInputHint
+--- @field TrainButton ClassTrainerTrainButton
+--- @field money ClassTrainerFrame_money
+--- @field trainingPoints ClassTrainerFrame_trainingPoints
 --- @field skillStepButton ClassTrainerFrameSkillStepButton
 --- @field ScrollBox ClassTrainerFrame_ScrollBox
 --- @field ScrollBar ClassTrainerFrame_ScrollBar
 --- @field bottomInset ClassTrainerFrameBottomInset
 --- @field BG ClassTrainerFrameBg
 ClassTrainerFrame = {}
+ClassTrainerFrame["TrainButton"] = ClassTrainerTrainButton
 ClassTrainerFrame["skillStepButton"] = ClassTrainerFrameSkillStepButton
 ClassTrainerFrame["bottomInset"] = ClassTrainerFrameBottomInset
 ClassTrainerFrame["BG"] = ClassTrainerFrameBg

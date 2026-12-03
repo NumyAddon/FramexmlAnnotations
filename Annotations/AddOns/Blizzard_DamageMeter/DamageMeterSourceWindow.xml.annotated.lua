@@ -1,30 +1,30 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_DamageMeter/DamageMeterSourceWindow.xml#L24)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_DamageMeter/DamageMeterSourceWindow.xml#L23)
 --- child of DamageMeterSourceWindowTemplate
 --- @class DamageMeterSourceWindowTemplate_ScrollBox : Frame, WowScrollBoxList
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_DamageMeter/DamageMeterSourceWindow.xml#L29)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_DamageMeter/DamageMeterSourceWindow.xml#L28)
 --- child of DamageMeterSourceWindowTemplate
 --- @class DamageMeterSourceWindowTemplate_ScrollBar : EventFrame, MinimalScrollBar
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_DamageMeter/DamageMeterSourceWindow.xml#L35)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_DamageMeter/DamageMeterSourceWindow.xml#L34)
 --- child of DamageMeterSourceWindowTemplate
 --- @class DamageMeterSourceWindowTemplate_ResizeButton : Button
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_DamageMeter/DamageMeterSourceWindow.xml#L44)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_DamageMeter/DamageMeterSourceWindow.xml#L46)
 --- child of DamageMeterSourceWindowTemplate
 --- @class DamageMeterSourceWindowTemplate_CloseButton : Button, UIPanelCloseButton
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_DamageMeter/DamageMeterSourceWindow.xml#L51)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_DamageMeter/DamageMeterSourceWindow.xml#L53)
 --- child of DamageMeterSourceWindowTemplate
 --- @class DamageMeterSourceWindowTemplate_ShowResizeButton : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_DamageMeter/DamageMeterSourceWindow.xml#L54)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_DamageMeter/DamageMeterSourceWindow.xml#L56)
 --- child of DamageMeterSourceWindowTemplate
 --- @class DamageMeterSourceWindowTemplate_EmphasizeScrollBar : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_DamageMeter/DamageMeterSourceWindow.xml#L3)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_DamageMeter/DamageMeterSourceWindow.xml#L2)
 --- Template
 --- @class DamageMeterSourceWindowTemplate : Frame, DamageMeterSourceWindowMixin
 --- @field ScrollBox DamageMeterSourceWindowTemplate_ScrollBox

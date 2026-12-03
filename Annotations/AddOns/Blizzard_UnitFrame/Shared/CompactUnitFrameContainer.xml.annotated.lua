@@ -1,12 +1,12 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UnitFrame/Shared/CompactUnitFrameContainer.xml#L4)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UnitFrame/Shared/CompactUnitFrameContainer.xml#L3)
 --- Explicitly protected
 --- Template
 --- @class ContainedCompactUnitFrameTemplate : Button, CompactUnitFrameTemplate
 --- @field ignoreCUFNameRequirement boolean # true
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UnitFrame/Shared/CompactUnitFrameContainer.xml#L10)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UnitFrame/Shared/CompactUnitFrameContainer.xml#L9)
 --- Template
 --- @class CompactUnitFrameContainerTemplate : Frame, GridLayoutFrame, CompactUnitFrameContainerMixin
 --- @field childXPadding number # 0

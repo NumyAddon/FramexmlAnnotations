@@ -1,41 +1,41 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Commentator/Mainline/Blizzard_CommentatorUnitFrame.xml#L3)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Commentator/Mainline/Blizzard_CommentatorUnitFrame.xml#L2)
 --- Template
 --- @class CommentatorUFStatusBarTemplate : StatusBar, SmoothStatusBarMixin
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Commentator/Mainline/Blizzard_CommentatorUnitFrame.xml#L7)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Commentator/Mainline/Blizzard_CommentatorUnitFrame.xml#L6)
 --- Template
 --- @class CommentatorUnitFrameStatusBar : StatusBar, CommentatorUFStatusBarTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Commentator/Mainline/Blizzard_CommentatorUnitFrame.xml#L11)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Commentator/Mainline/Blizzard_CommentatorUnitFrame.xml#L10)
 --- Template
 --- @class CommentatorRadialCooldownTemplate : Cooldown
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Commentator/Mainline/Blizzard_CommentatorUnitFrame.xml#L15)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Commentator/Mainline/Blizzard_CommentatorUnitFrame.xml#L14)
 --- Template
 --- @class CommentatorTeamOverlayTemplate : Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Commentator/Mainline/Blizzard_CommentatorUnitFrame.xml#L50)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Commentator/Mainline/Blizzard_CommentatorUnitFrame.xml#L49)
 --- child of CooldownCircleTrackerTemplate
 --- @class CooldownCircleTrackerTemplate_Cooldown : Cooldown, CommentatorRadialCooldownTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Commentator/Mainline/Blizzard_CommentatorUnitFrame.xml#L22)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Commentator/Mainline/Blizzard_CommentatorUnitFrame.xml#L21)
 --- Template
 --- @class CooldownCircleTrackerTemplate : Frame, CooldownCircleTrackerMixin
 --- @field Cooldown CooldownCircleTrackerTemplate_Cooldown
 --- @field Icon Texture
 --- @field Overlay Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Commentator/Mainline/Blizzard_CommentatorUnitFrame.xml#L151)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Commentator/Mainline/Blizzard_CommentatorUnitFrame.xml#L150)
 --- child of CommentatorUnitFrameTemplate_Circle
 --- @class CommentatorUnitFrameTemplate_Circle_CCCooldown : Cooldown, CommentatorRadialCooldownTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Commentator/Mainline/Blizzard_CommentatorUnitFrame.xml#L130)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Commentator/Mainline/Blizzard_CommentatorUnitFrame.xml#L129)
 --- child of CommentatorUnitFrameTemplate_Circle
 --- @class CommentatorUnitFrameTemplate_Circle_CCText : FontString, CommentatorCCFont
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Commentator/Mainline/Blizzard_CommentatorUnitFrame.xml#L66)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Commentator/Mainline/Blizzard_CommentatorUnitFrame.xml#L65)
 --- child of CommentatorUnitFrameTemplate
 --- @class CommentatorUnitFrameTemplate_Circle : Frame
 --- @field CCCooldown CommentatorUnitFrameTemplate_Circle_CCCooldown
@@ -47,33 +47,33 @@
 --- @field CCText CommentatorUnitFrameTemplate_Circle_CCText
 --- @field TeamOverlays table<number, CommentatorTeamOverlayTemplate>
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Commentator/Mainline/Blizzard_CommentatorUnitFrame.xml#L159)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Commentator/Mainline/Blizzard_CommentatorUnitFrame.xml#L158)
 --- child of CommentatorUnitFrameTemplate
 --- @class CommentatorUnitFrameTemplate_Role : Frame
 --- @field Icon Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Commentator/Mainline/Blizzard_CommentatorUnitFrame.xml#L174)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Commentator/Mainline/Blizzard_CommentatorUnitFrame.xml#L173)
 --- child of CommentatorUnitFrameTemplate
 --- @class CommentatorUnitFrameTemplate_CCRemover : Frame, CooldownCircleTrackerTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Commentator/Mainline/Blizzard_CommentatorUnitFrame.xml#L179)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Commentator/Mainline/Blizzard_CommentatorUnitFrame.xml#L178)
 --- child of CommentatorUnitFrameTemplate
 --- @class CommentatorUnitFrameTemplate_RacialAbilityTracker : Frame, CooldownCircleTrackerTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Commentator/Mainline/Blizzard_CommentatorUnitFrame.xml#L195)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Commentator/Mainline/Blizzard_CommentatorUnitFrame.xml#L194)
 --- child of CommentatorUnitFrameTemplate_Bars
 --- @class CommentatorUnitFrameTemplate_Bars_HealthBar : StatusBar, CommentatorUnitFrameStatusBar
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Commentator/Mainline/Blizzard_CommentatorUnitFrame.xml#L208)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Commentator/Mainline/Blizzard_CommentatorUnitFrame.xml#L207)
 --- child of CommentatorUnitFrameTemplate_Bars
 --- @class CommentatorUnitFrameTemplate_Bars_AbsorbBar : StatusBar, CommentatorUFStatusBarTemplate
 --- @field OverAbsorb Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Commentator/Mainline/Blizzard_CommentatorUnitFrame.xml#L225)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Commentator/Mainline/Blizzard_CommentatorUnitFrame.xml#L224)
 --- child of CommentatorUnitFrameTemplate_Bars
 --- @class CommentatorUnitFrameTemplate_Bars_PowerBar : StatusBar, CommentatorUnitFrameStatusBar
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Commentator/Mainline/Blizzard_CommentatorUnitFrame.xml#L184)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Commentator/Mainline/Blizzard_CommentatorUnitFrame.xml#L183)
 --- child of CommentatorUnitFrameTemplate
 --- @class CommentatorUnitFrameTemplate_Bars : Frame
 --- @field HealthBar CommentatorUnitFrameTemplate_Bars_HealthBar
@@ -81,27 +81,27 @@
 --- @field PowerBar CommentatorUnitFrameTemplate_Bars_PowerBar
 --- @field Overlay Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Commentator/Mainline/Blizzard_CommentatorUnitFrame.xml#L240)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Commentator/Mainline/Blizzard_CommentatorUnitFrame.xml#L239)
 --- child of CommentatorUnitFrameTemplate
 --- @class CommentatorUnitFrameTemplate_DefensiveSpellTray : Frame, CommentatorDefensiveTrayTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Commentator/Mainline/Blizzard_CommentatorUnitFrame.xml#L245)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Commentator/Mainline/Blizzard_CommentatorUnitFrame.xml#L244)
 --- child of CommentatorUnitFrameTemplate
 --- @class CommentatorUnitFrameTemplate_DebuffSpellTray : Frame, CommentatorDebuffTrayTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Commentator/Mainline/Blizzard_CommentatorUnitFrame.xml#L250)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Commentator/Mainline/Blizzard_CommentatorUnitFrame.xml#L249)
 --- child of CommentatorUnitFrameTemplate
 --- @class CommentatorUnitFrameTemplate_OffensiveSpellTray : Frame, CommentatorOffensiveTrayTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Commentator/Mainline/Blizzard_CommentatorUnitFrame.xml#L255)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Commentator/Mainline/Blizzard_CommentatorUnitFrame.xml#L254)
 --- child of CommentatorUnitFrameTemplate
 --- @class CommentatorUnitFrameTemplate_ModelScene : ModelScene, CommentatorModelSceneTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Commentator/Mainline/Blizzard_CommentatorUnitFrame.xml#L281)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Commentator/Mainline/Blizzard_CommentatorUnitFrame.xml#L280)
 --- child of CommentatorUnitFrameTemplate
 --- @class CommentatorUnitFrameTemplate_Name : FontString, CommentatorFontMedium, ShrinkUntilTruncateFontStringMixin
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Commentator/Mainline/Blizzard_CommentatorUnitFrame.xml#L63)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Commentator/Mainline/Blizzard_CommentatorUnitFrame.xml#L62)
 --- Template
 --- @class CommentatorUnitFrameTemplate : Frame, CommentatorUnitFrameMixin
 --- @field Circle CommentatorUnitFrameTemplate_Circle

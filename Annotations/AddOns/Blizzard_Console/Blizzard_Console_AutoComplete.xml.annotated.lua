@@ -1,22 +1,22 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Console/Blizzard_Console_AutoComplete.xml#L13)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Console/Blizzard_Console_AutoComplete.xml#L12)
 --- child of DeveloperConsoleAutoCompleteEntryTemplate
 --- @class DeveloperConsoleAutoCompleteEntryTemplate_Text : FontString, NumberFont_Shadow_Small
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Console/Blizzard_Console_AutoComplete.xml#L21)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Console/Blizzard_Console_AutoComplete.xml#L20)
 --- child of DeveloperConsoleAutoCompleteEntryTemplate
 --- @class DeveloperConsoleAutoCompleteEntryTemplate_Value : FontString, NumberFont_Shadow_Small
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Console/Blizzard_Console_AutoComplete.xml#L29)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Console/Blizzard_Console_AutoComplete.xml#L28)
 --- child of DeveloperConsoleAutoCompleteEntryTemplate
 --- @class DeveloperConsoleAutoCompleteEntryTemplate_Type : FontString, NumberFont_Shadow_Tiny
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Console/Blizzard_Console_AutoComplete.xml#L37)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Console/Blizzard_Console_AutoComplete.xml#L36)
 --- child of DeveloperConsoleAutoCompleteEntryTemplate
 --- @class DeveloperConsoleAutoCompleteEntryTemplate_Help : FontString, NumberFont_Shadow_Tiny
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Console/Blizzard_Console_AutoComplete.xml#L3)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Console/Blizzard_Console_AutoComplete.xml#L2)
 --- Template
 --- @class DeveloperConsoleAutoCompleteEntryTemplate : Frame
 --- @field Selected Texture
@@ -26,11 +26,11 @@
 --- @field Help DeveloperConsoleAutoCompleteEntryTemplate_Help
 --- @field Highlight Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Console/Blizzard_Console_AutoComplete.xml#L69)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Console/Blizzard_Console_AutoComplete.xml#L68)
 --- child of DeveloperConsoleAutoCompleteEntryTooltipTemplate
 --- @class DeveloperConsoleAutoCompleteEntryTooltipTemplate_Text : FontString, NumberFont_Shadow_Small
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Console/Blizzard_Console_AutoComplete.xml#L65)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Console/Blizzard_Console_AutoComplete.xml#L64)
 --- Template
 --- @class DeveloperConsoleAutoCompleteEntryTooltipTemplate : Frame
 --- @field Text DeveloperConsoleAutoCompleteEntryTooltipTemplate_Text
@@ -40,11 +40,11 @@
 --- @field BorderLeft Texture
 --- @field BorderBottom Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Console/Blizzard_Console_AutoComplete.xml#L177)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Console/Blizzard_Console_AutoComplete.xml#L176)
 --- child of DeveloperConsoleAutoCompleteTemplate
 --- @class DeveloperConsoleAutoCompleteTemplate_Tooltip : Frame, DeveloperConsoleAutoCompleteEntryTooltipTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Console/Blizzard_Console_AutoComplete.xml#L130)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Console/Blizzard_Console_AutoComplete.xml#L129)
 --- Template
 --- @class DeveloperConsoleAutoCompleteTemplate : Frame, DeveloperConsoleAutoCompleteMixin
 --- @field Tooltip DeveloperConsoleAutoCompleteTemplate_Tooltip

@@ -6,10 +6,11 @@
 --- @field baseWidth number # 13
 --- @field baseHeight number # 13
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_MoneyFrame/Mainline/MoneyInputFrame.xml#L3)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_MoneyFrame/Mainline/MoneyInputFrame.xml#L2)
 --- Template
 --- @class MoneyFrameEditBoxTemplate : EditBox, MoneyFrameEditBoxMixin
 --- @field baseHeight number # 20
+--- @field customSmartNavOffsetX number # 0
 --- @field left Texture
 --- @field right Texture
 --- @field texture MoneyFrameEditBoxTemplate_texture

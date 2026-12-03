@@ -1,35 +1,35 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_BuffFrame/BuffFrame.xml#L4)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_BuffFrame/BuffFrame.xml#L3)
 --- Template
 --- @class BaseAuraFrameTemplate : Frame, AuraFrameEditModeTemplate, BaseAuraFrameMixin
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_BuffFrame/BuffFrame.xml#L14)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_BuffFrame/BuffFrame.xml#L13)
 --- child of BuffFrame
 --- @class BuffFrame_CollapseAndExpandButton : CheckButton, CollapseAndExpandButtonMixin
 --- @field NormalTexture Texture
 --- @field HighlightTexture Texture
 --- @field PushedTexture Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_BuffFrame/BuffFrame.xml#L55)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_BuffFrame/BuffFrame.xml#L54)
 --- child of BuffFrame_ConsolidatedBuffs_Tooltip
 --- @class BuffFrame_ConsolidatedBuffs_Tooltip_Auras : Frame, AuraFrameTemplate, ConsolidatedBuffsTooltipAurasMixin
 --- @field maxAuras any # BUFF_MAX_DISPLAY
 --- @field ignoreDisabledAurasForSize boolean # true
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_BuffFrame/BuffFrame.xml#L44)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_BuffFrame/BuffFrame.xml#L43)
 --- child of BuffFrame_ConsolidatedBuffs
 --- @class BuffFrame_ConsolidatedBuffs_Tooltip : Frame, TooltipBackdropTemplate, ResizeLayoutFrame, ConsolidatedBuffsTooltipMixin
 --- @field widthPadding number # 9
 --- @field heightPadding number # 2
 --- @field Auras BuffFrame_ConsolidatedBuffs_Tooltip_Auras
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_BuffFrame/BuffFrame.xml#L42)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_BuffFrame/BuffFrame.xml#L41)
 --- child of BuffFrame
 --- @class BuffFrame_ConsolidatedBuffs : Button, AuraButtonCodeTemplate, ConsolidatedBuffsMixin
 --- @field Tooltip BuffFrame_ConsolidatedBuffs_Tooltip
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_BuffFrame/BuffFrame.xml#L6)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_BuffFrame/BuffFrame.xml#L5)
 --- @class BuffFrame : Frame, BaseAuraFrameTemplate, BuffFrameMixin
 --- @field exampleAuraType string # Buff
 --- @field maxAuras any # BUFF_MAX_DISPLAY
@@ -45,37 +45,37 @@ BuffFrame["systemNameString"] = HUD_EDIT_MODE_BUFF_FRAME_LABEL
 BuffFrame["system"] = Enum.EditModeSystem.AuraFrame -- inherited
 BuffFrame["defaultHideSelection"] = true -- inherited
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_BuffFrame/BuffFrame.xml#L102)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_BuffFrame/BuffFrame.xml#L101)
 --- child of DebuffFrame
 --- @class DebuffFrame_privateAuraAnchor1 : Frame, BuffFramePrivateAuraAnchorTemplate
 --- @field auraIndex number # 1
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_BuffFrame/BuffFrame.xml#L107)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_BuffFrame/BuffFrame.xml#L106)
 --- child of DebuffFrame
 --- @class DebuffFrame_privateAuraAnchor2 : Frame, BuffFramePrivateAuraAnchorTemplate
 --- @field auraIndex number # 2
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_BuffFrame/BuffFrame.xml#L112)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_BuffFrame/BuffFrame.xml#L111)
 --- child of DebuffFrame
 --- @class DebuffFrame_privateAuraAnchor3 : Frame, BuffFramePrivateAuraAnchorTemplate
 --- @field auraIndex number # 3
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_BuffFrame/BuffFrame.xml#L117)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_BuffFrame/BuffFrame.xml#L116)
 --- child of DebuffFrame
 --- @class DebuffFrame_privateAuraAnchor4 : Frame, BuffFramePrivateAuraAnchorTemplate
 --- @field auraIndex number # 4
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_BuffFrame/BuffFrame.xml#L122)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_BuffFrame/BuffFrame.xml#L121)
 --- child of DebuffFrame
 --- @class DebuffFrame_privateAuraAnchor5 : Frame, BuffFramePrivateAuraAnchorTemplate
 --- @field auraIndex number # 5
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_BuffFrame/BuffFrame.xml#L127)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_BuffFrame/BuffFrame.xml#L126)
 --- child of DebuffFrame
 --- @class DebuffFrame_privateAuraAnchor6 : Frame, BuffFramePrivateAuraAnchorTemplate
 --- @field auraIndex number # 6
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_BuffFrame/BuffFrame.xml#L87)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_BuffFrame/BuffFrame.xml#L86)
 --- @class DebuffFrame : Frame, BaseAuraFrameTemplate, DebuffFrameMixin
 --- @field maxPrivateAuras number # 6
 --- @field exampleAuraType string # Debuff
@@ -100,15 +100,15 @@ DebuffFrame["doNotAnchorDisabledFrames"] = true
 DebuffFrame["system"] = Enum.EditModeSystem.AuraFrame -- inherited
 DebuffFrame["defaultHideSelection"] = true -- inherited
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_BuffFrame/BuffFrame.xml#L156)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_BuffFrame/BuffFrame.xml#L155)
 --- child of DeadlyDebuffFrame
 --- @class DeadlyDebuffFrame_Debuff : Button, AuraButtonTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_BuffFrame/BuffFrame.xml#L146)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_BuffFrame/BuffFrame.xml#L145)
 --- child of DeadlyDebuffFrame
 --- @class DeadlyDebuffFrame_WarningText : FontString, GameFontNormalHuge
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_BuffFrame/BuffFrame.xml#L139)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_BuffFrame/BuffFrame.xml#L138)
 --- @class DeadlyDebuffFrame : Frame, DeadlyDebuffFrameMixin
 --- @field Debuff DeadlyDebuffFrame_Debuff
 --- @field WarningText DeadlyDebuffFrame_WarningText

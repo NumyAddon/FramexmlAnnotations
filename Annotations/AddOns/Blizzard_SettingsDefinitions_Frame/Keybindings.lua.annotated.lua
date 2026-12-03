@@ -4,7 +4,7 @@
  --- @class SettingsKeybindingSectionMixin : SettingsExpandableSectionMixin
 SettingsKeybindingSectionMixin = CreateFromMixins(SettingsExpandableSectionMixin)
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SettingsDefinitions_Frame/Keybindings.lua#L357)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SettingsDefinitions_Frame/Keybindings.lua#L367)
  --- @class SettingsKeybindingPrefaceMixin
 SettingsKeybindingPrefaceMixin = {}
 
@@ -26,5 +26,5 @@ function SettingsKeybindingSectionMixin:OnExpandedChanged(expanded) end
 --- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SettingsDefinitions_Frame/Keybindings.lua#L119)
 function SettingsKeybindingSectionMixin:EvaluateVisibility(expanded) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SettingsDefinitions_Frame/Keybindings.lua#L359)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SettingsDefinitions_Frame/Keybindings.lua#L369)
 function SettingsKeybindingPrefaceMixin:Init(prefaceText) end

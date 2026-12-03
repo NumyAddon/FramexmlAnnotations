@@ -35,13 +35,19 @@ function ColorMixin:SetRGBA(r, g, b, a) end
 function ColorMixin:SetRGB(r, g, b) end
 
 --- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXMLBase/Color.lua#L56)
-function ColorMixin:GenerateHexColor() end
+function ColorMixin:SetA(a) end
 
 --- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXMLBase/Color.lua#L60)
-function ColorMixin:GenerateHexColorNoAlpha() end
+function ColorMixin:GetA() end
 
 --- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXMLBase/Color.lua#L64)
-function ColorMixin:GenerateHexColorMarkup() end
+function ColorMixin:GenerateHexColor() end
 
 --- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXMLBase/Color.lua#L68)
+function ColorMixin:GenerateHexColorNoAlpha() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXMLBase/Color.lua#L72)
+function ColorMixin:GenerateHexColorMarkup() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXMLBase/Color.lua#L76)
 function ColorMixin:WrapTextInColorCode(text) end

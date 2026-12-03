@@ -1,26 +1,26 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ActionBar/Shared/ExtraActionBar.xml#L48)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ActionBar/Shared/ExtraActionBar.xml#L47)
 --- child of ExtraActionButtonTemplate
 --- @class ExtraActionButtonTemplate_Cooldown : Cooldown, CooldownFrameTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ActionBar/Shared/ExtraActionBar.xml#L54)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ActionBar/Shared/ExtraActionBar.xml#L53)
 --- child of ExtraActionButtonTemplate
 --- @class ExtraActionButtonTemplate_lossOfControlCooldown : Cooldown, CooldownFrameTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ActionBar/Shared/ExtraActionBar.xml#L64)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ActionBar/Shared/ExtraActionBar.xml#L63)
 --- child of ExtraActionButtonTemplate
 --- @class ExtraActionButtonTemplate_chargeCooldown : Cooldown, CooldownFrameTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ActionBar/Shared/ExtraActionBar.xml#L19)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ActionBar/Shared/ExtraActionBar.xml#L18)
 --- child of ExtraActionButtonTemplate
 --- @class ExtraActionButtonTemplate_HotKey : FontString, NumberFontNormalGray
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ActionBar/Shared/ExtraActionBar.xml#L25)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ActionBar/Shared/ExtraActionBar.xml#L24)
 --- child of ExtraActionButtonTemplate
 --- @class ExtraActionButtonTemplate_Count : FontString, NumberFontNormal
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ActionBar/Shared/ExtraActionBar.xml#L3)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ActionBar/Shared/ExtraActionBar.xml#L2)
 --- Explicitly protected
 --- Template
 --- @class ExtraActionButtonTemplate : CheckButton, ActionBarButtonCodeTemplate, PingableActionButtonTemplate, ExtraActionButtonMixin
@@ -38,32 +38,32 @@
 --- @field HighlightTexture Texture
 --- @field PushedTexture Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ActionBar/Shared/ExtraActionBar.xml#L48)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ActionBar/Shared/ExtraActionBar.xml#L47)
 --- child of ExtraActionButton1 (created in template ExtraActionButtonTemplate)
 --- @type ExtraActionButtonTemplate_Cooldown
 ExtraActionButton1Cooldown = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ActionBar/Shared/ExtraActionBar.xml#L7)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ActionBar/Shared/ExtraActionBar.xml#L6)
 --- child of ExtraActionButton1 (created in template ExtraActionButtonTemplate)
 --- @type Texture
 ExtraActionButton1Icon = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ActionBar/Shared/ExtraActionBar.xml#L19)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ActionBar/Shared/ExtraActionBar.xml#L18)
 --- child of ExtraActionButton1 (created in template ExtraActionButtonTemplate)
 --- @type ExtraActionButtonTemplate_HotKey
 ExtraActionButton1HotKey = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ActionBar/Shared/ExtraActionBar.xml#L25)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ActionBar/Shared/ExtraActionBar.xml#L24)
 --- child of ExtraActionButton1 (created in template ExtraActionButtonTemplate)
 --- @type ExtraActionButtonTemplate_Count
 ExtraActionButton1Count = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ActionBar/Shared/ExtraActionBar.xml#L32)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ActionBar/Shared/ExtraActionBar.xml#L31)
 --- child of ExtraActionButton1 (created in template ExtraActionButtonTemplate)
 --- @type Texture
 ExtraActionButton1Flash = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ActionBar/Shared/ExtraActionBar.xml#L116)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ActionBar/Shared/ExtraActionBar.xml#L115)
 --- Explicitly protected
 --- child of ExtraActionBarFrame
 --- @class ExtraActionButton1 : CheckButton, ExtraActionButtonTemplate
@@ -78,15 +78,15 @@ ExtraActionButton1["HotKey"] = ExtraActionButton1HotKey -- inherited
 ExtraActionButton1["Count"] = ExtraActionButton1Count -- inherited
 ExtraActionButton1["Flash"] = ExtraActionButton1Flash -- inherited
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ActionBar/Shared/ExtraActionBar.xml#L96)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ActionBar/Shared/ExtraActionBar.xml#L95)
 --- child of ExtraActionBarFrame
 --- @class ExtraActionBarFrame_intro : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ActionBar/Shared/ExtraActionBar.xml#L104)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ActionBar/Shared/ExtraActionBar.xml#L103)
 --- child of ExtraActionBarFrame
 --- @class ExtraActionBarFrame_outro : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ActionBar/Shared/ExtraActionBar.xml#L93)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ActionBar/Shared/ExtraActionBar.xml#L92)
 --- Implicitly protected
 --- @class ExtraActionBarFrame : Frame
 --- @field button ExtraActionButton1 # Explicitly protected

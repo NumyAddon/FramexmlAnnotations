@@ -1,19 +1,19 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CovenantSanctum/Blizzard_CovenantSanctumUpgrades.xml#L74)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CovenantSanctum/Blizzard_CovenantSanctumUpgrades.xml#L73)
 --- child of CovenantSanctumUpgradeTreeTemplate
 --- @class CovenantSanctumUpgradeTreeTemplate_Cooldown : Cooldown
 --- @field Background Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CovenantSanctum/Blizzard_CovenantSanctumUpgrades.xml#L59)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CovenantSanctum/Blizzard_CovenantSanctumUpgrades.xml#L58)
 --- child of CovenantSanctumUpgradeTreeTemplate
 --- @class CovenantSanctumUpgradeTreeTemplate_Tier : FontString, GameFontNormal
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CovenantSanctum/Blizzard_CovenantSanctumUpgrades.xml#L88)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CovenantSanctum/Blizzard_CovenantSanctumUpgrades.xml#L87)
 --- child of CovenantSanctumUpgradeTreeTemplate
 --- @class CovenantSanctumUpgradeTreeTemplate_GlowAnim : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CovenantSanctum/Blizzard_CovenantSanctumUpgrades.xml#L5)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CovenantSanctum/Blizzard_CovenantSanctumUpgrades.xml#L4)
 --- Template
 --- @class CovenantSanctumUpgradeTreeTemplate : Frame, CovenantSanctumUpgradeTreeMixin
 --- @field Cooldown CovenantSanctumUpgradeTreeTemplate_Cooldown
@@ -28,20 +28,20 @@
 --- @field Glow Texture
 --- @field GlowAnim CovenantSanctumUpgradeTreeTemplate_GlowAnim
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CovenantSanctum/Blizzard_CovenantSanctumUpgrades.xml#L118)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CovenantSanctum/Blizzard_CovenantSanctumUpgrades.xml#L117)
 --- child of CovenantSanctumUpgradeReservoirTemplate
 --- @class CovenantSanctumUpgradeReservoirTemplate_ModelScene : ModelScene, ScriptAnimatedModelSceneTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CovenantSanctum/Blizzard_CovenantSanctumUpgrades.xml#L136)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CovenantSanctum/Blizzard_CovenantSanctumUpgrades.xml#L135)
 --- child of CovenantSanctumUpgradeReservoirTemplate_ClippedElements_FillBackground
 --- @class CovenantSanctumUpgradeReservoirTemplate_ClippedElements_FillBackground_Anim : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CovenantSanctum/Blizzard_CovenantSanctumUpgrades.xml#L131)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CovenantSanctum/Blizzard_CovenantSanctumUpgrades.xml#L130)
 --- child of CovenantSanctumUpgradeReservoirTemplate_ClippedElements
 --- @class CovenantSanctumUpgradeReservoirTemplate_ClippedElements_FillBackground : Texture
 --- @field Anim CovenantSanctumUpgradeReservoirTemplate_ClippedElements_FillBackground_Anim
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CovenantSanctum/Blizzard_CovenantSanctumUpgrades.xml#L149)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CovenantSanctum/Blizzard_CovenantSanctumUpgrades.xml#L148)
 --- child of CovenantSanctumUpgradeReservoirTemplate_ClippedElements_InnerGlow
 --- @class CovenantSanctumUpgradeReservoirTemplate_ClippedElements_InnerGlow_AlphaAnim : AnimationGroup
 --- @field Step1 Alpha
@@ -49,55 +49,55 @@
 --- @field Step3 Alpha
 --- @field Step4 Alpha
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CovenantSanctum/Blizzard_CovenantSanctumUpgrades.xml#L155)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CovenantSanctum/Blizzard_CovenantSanctumUpgrades.xml#L154)
 --- child of CovenantSanctumUpgradeReservoirTemplate_ClippedElements_InnerGlow
 --- @class CovenantSanctumUpgradeReservoirTemplate_ClippedElements_InnerGlow_RotateAnim : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CovenantSanctum/Blizzard_CovenantSanctumUpgrades.xml#L144)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CovenantSanctum/Blizzard_CovenantSanctumUpgrades.xml#L143)
 --- child of CovenantSanctumUpgradeReservoirTemplate_ClippedElements
 --- @class CovenantSanctumUpgradeReservoirTemplate_ClippedElements_InnerGlow : Texture
 --- @field AlphaAnim CovenantSanctumUpgradeReservoirTemplate_ClippedElements_InnerGlow_AlphaAnim
 --- @field RotateAnim CovenantSanctumUpgradeReservoirTemplate_ClippedElements_InnerGlow_RotateAnim
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CovenantSanctum/Blizzard_CovenantSanctumUpgrades.xml#L211)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CovenantSanctum/Blizzard_CovenantSanctumUpgrades.xml#L210)
 --- child of CovenantSanctumUpgradeReservoirTemplate_ClippedElements_LowSpeck1
 --- @class CovenantSanctumUpgradeReservoirTemplate_ClippedElements_LowSpeck1_Anim : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CovenantSanctum/Blizzard_CovenantSanctumUpgrades.xml#L206)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CovenantSanctum/Blizzard_CovenantSanctumUpgrades.xml#L205)
 --- child of CovenantSanctumUpgradeReservoirTemplate_ClippedElements
 --- @class CovenantSanctumUpgradeReservoirTemplate_ClippedElements_LowSpeck1 : Texture
 --- @field Anim CovenantSanctumUpgradeReservoirTemplate_ClippedElements_LowSpeck1_Anim
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CovenantSanctum/Blizzard_CovenantSanctumUpgrades.xml#L223)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CovenantSanctum/Blizzard_CovenantSanctumUpgrades.xml#L222)
 --- child of CovenantSanctumUpgradeReservoirTemplate_ClippedElements_LowSpeck2
 --- @class CovenantSanctumUpgradeReservoirTemplate_ClippedElements_LowSpeck2_Anim : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CovenantSanctum/Blizzard_CovenantSanctumUpgrades.xml#L218)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CovenantSanctum/Blizzard_CovenantSanctumUpgrades.xml#L217)
 --- child of CovenantSanctumUpgradeReservoirTemplate_ClippedElements
 --- @class CovenantSanctumUpgradeReservoirTemplate_ClippedElements_LowSpeck2 : Texture
 --- @field Anim CovenantSanctumUpgradeReservoirTemplate_ClippedElements_LowSpeck2_Anim
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CovenantSanctum/Blizzard_CovenantSanctumUpgrades.xml#L256)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CovenantSanctum/Blizzard_CovenantSanctumUpgrades.xml#L255)
 --- child of CovenantSanctumUpgradeReservoirTemplate_ClippedElements
 --- @class CovenantSanctumUpgradeReservoirTemplate_ClippedElements_SpiralsAnim : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CovenantSanctum/Blizzard_CovenantSanctumUpgrades.xml#L261)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CovenantSanctum/Blizzard_CovenantSanctumUpgrades.xml#L260)
 --- child of CovenantSanctumUpgradeReservoirTemplate_ClippedElements
 --- @class CovenantSanctumUpgradeReservoirTemplate_ClippedElements_PulseAlphaAnim : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CovenantSanctum/Blizzard_CovenantSanctumUpgrades.xml#L265)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CovenantSanctum/Blizzard_CovenantSanctumUpgrades.xml#L264)
 --- child of CovenantSanctumUpgradeReservoirTemplate_ClippedElements
 --- @class CovenantSanctumUpgradeReservoirTemplate_ClippedElements_PulseRotateAnim : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CovenantSanctum/Blizzard_CovenantSanctumUpgrades.xml#L269)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CovenantSanctum/Blizzard_CovenantSanctumUpgrades.xml#L268)
 --- child of CovenantSanctumUpgradeReservoirTemplate_ClippedElements
 --- @class CovenantSanctumUpgradeReservoirTemplate_ClippedElements_Pulse2AlphaAnim : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CovenantSanctum/Blizzard_CovenantSanctumUpgrades.xml#L273)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CovenantSanctum/Blizzard_CovenantSanctumUpgrades.xml#L272)
 --- child of CovenantSanctumUpgradeReservoirTemplate_ClippedElements
 --- @class CovenantSanctumUpgradeReservoirTemplate_ClippedElements_Pulse2RotateAnim : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CovenantSanctum/Blizzard_CovenantSanctumUpgrades.xml#L124)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CovenantSanctum/Blizzard_CovenantSanctumUpgrades.xml#L123)
 --- child of CovenantSanctumUpgradeReservoirTemplate
 --- @class CovenantSanctumUpgradeReservoirTemplate_ClippedElements : Frame
 --- @field FillBackground CovenantSanctumUpgradeReservoirTemplate_ClippedElements_FillBackground
@@ -119,33 +119,33 @@
 --- @field Pulse2AlphaAnim CovenantSanctumUpgradeReservoirTemplate_ClippedElements_Pulse2AlphaAnim
 --- @field Pulse2RotateAnim CovenantSanctumUpgradeReservoirTemplate_ClippedElements_Pulse2RotateAnim
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CovenantSanctum/Blizzard_CovenantSanctumUpgrades.xml#L287)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CovenantSanctum/Blizzard_CovenantSanctumUpgrades.xml#L286)
 --- child of CovenantSanctumUpgradeReservoirTemplate_FullElements_HighSpeck1
 --- @class CovenantSanctumUpgradeReservoirTemplate_FullElements_HighSpeck1_Anim : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CovenantSanctum/Blizzard_CovenantSanctumUpgrades.xml#L282)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CovenantSanctum/Blizzard_CovenantSanctumUpgrades.xml#L281)
 --- child of CovenantSanctumUpgradeReservoirTemplate_FullElements
 --- @class CovenantSanctumUpgradeReservoirTemplate_FullElements_HighSpeck1 : Texture
 --- @field Anim CovenantSanctumUpgradeReservoirTemplate_FullElements_HighSpeck1_Anim
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CovenantSanctum/Blizzard_CovenantSanctumUpgrades.xml#L299)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CovenantSanctum/Blizzard_CovenantSanctumUpgrades.xml#L298)
 --- child of CovenantSanctumUpgradeReservoirTemplate_FullElements_HighSpeck2
 --- @class CovenantSanctumUpgradeReservoirTemplate_FullElements_HighSpeck2_Anim : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CovenantSanctum/Blizzard_CovenantSanctumUpgrades.xml#L294)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CovenantSanctum/Blizzard_CovenantSanctumUpgrades.xml#L293)
 --- child of CovenantSanctumUpgradeReservoirTemplate_FullElements
 --- @class CovenantSanctumUpgradeReservoirTemplate_FullElements_HighSpeck2 : Texture
 --- @field Anim CovenantSanctumUpgradeReservoirTemplate_FullElements_HighSpeck2_Anim
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CovenantSanctum/Blizzard_CovenantSanctumUpgrades.xml#L343)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CovenantSanctum/Blizzard_CovenantSanctumUpgrades.xml#L342)
 --- child of CovenantSanctumUpgradeReservoirTemplate_FullElements
 --- @class CovenantSanctumUpgradeReservoirTemplate_FullElements_GlowAnim : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CovenantSanctum/Blizzard_CovenantSanctumUpgrades.xml#L351)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CovenantSanctum/Blizzard_CovenantSanctumUpgrades.xml#L350)
 --- child of CovenantSanctumUpgradeReservoirTemplate_FullElements
 --- @class CovenantSanctumUpgradeReservoirTemplate_FullElements_SparkGlowAnim : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CovenantSanctum/Blizzard_CovenantSanctumUpgrades.xml#L279)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CovenantSanctum/Blizzard_CovenantSanctumUpgrades.xml#L278)
 --- child of CovenantSanctumUpgradeReservoirTemplate
 --- @class CovenantSanctumUpgradeReservoirTemplate_FullElements : Frame
 --- @field HighSpeck1 CovenantSanctumUpgradeReservoirTemplate_FullElements_HighSpeck1
@@ -158,7 +158,7 @@
 --- @field GlowAnim CovenantSanctumUpgradeReservoirTemplate_FullElements_GlowAnim
 --- @field SparkGlowAnim CovenantSanctumUpgradeReservoirTemplate_FullElements_SparkGlowAnim
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CovenantSanctum/Blizzard_CovenantSanctumUpgrades.xml#L99)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CovenantSanctum/Blizzard_CovenantSanctumUpgrades.xml#L98)
 --- Template
 --- @class CovenantSanctumUpgradeReservoirTemplate : Frame, CovenantSanctumUpgradeReservoirMixin
 --- @field ModelScene CovenantSanctumUpgradeReservoirTemplate_ModelScene
@@ -167,25 +167,25 @@
 --- @field Shadow Texture
 --- @field Background Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CovenantSanctum/Blizzard_CovenantSanctumUpgrades.xml#L428)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CovenantSanctum/Blizzard_CovenantSanctumUpgrades.xml#L427)
 --- child of CovenantSanctumUpgradeTalentTemplate
 --- @class CovenantSanctumUpgradeTalentTemplate_Cooldown : Cooldown
 --- @field Background Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CovenantSanctum/Blizzard_CovenantSanctumUpgrades.xml#L380)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CovenantSanctum/Blizzard_CovenantSanctumUpgrades.xml#L379)
 --- child of CovenantSanctumUpgradeTalentTemplate
 --- @class CovenantSanctumUpgradeTalentTemplate_Name : FontString, SystemFont_Shadow_Med2, AutoScalingFontStringMixin
 --- @field minLineHeight number # 12
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CovenantSanctum/Blizzard_CovenantSanctumUpgrades.xml#L389)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CovenantSanctum/Blizzard_CovenantSanctumUpgrades.xml#L388)
 --- child of CovenantSanctumUpgradeTalentTemplate
 --- @class CovenantSanctumUpgradeTalentTemplate_InfoText : FontString, GameFontHighlight
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CovenantSanctum/Blizzard_CovenantSanctumUpgrades.xml#L417)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CovenantSanctum/Blizzard_CovenantSanctumUpgrades.xml#L416)
 --- child of CovenantSanctumUpgradeTalentTemplate
 --- @class CovenantSanctumUpgradeTalentTemplate_Tier : FontString, GameFontNormal
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CovenantSanctum/Blizzard_CovenantSanctumUpgrades.xml#L365)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CovenantSanctum/Blizzard_CovenantSanctumUpgrades.xml#L364)
 --- Template
 --- @class CovenantSanctumUpgradeTalentTemplate : Frame, CovenantSanctumUpgradeTalentMixin
 --- @field Cooldown CovenantSanctumUpgradeTalentTemplate_Cooldown

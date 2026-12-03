@@ -1,6 +1,6 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_NamePlates/Mainline/Blizzard_ClassNameplateBar_Warlock.xml#L4)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_NamePlates/Mainline/Blizzard_ClassNameplateBar_Warlock.xml#L3)
 --- @class ClassNameplateBarWarlockFrame : Frame, WarlockPowerFrameTemplate, ClassNameplateBar, ClassNameplateBarWarlock
 --- @field scale number # 0.7
 --- @field resourceBarMixin any # ClassNameplateBar
@@ -20,8 +20,7 @@ ClassNameplateBarWarlockFrame["powerType"] = Enum.PowerType.SoulShards -- inheri
 ClassNameplateBarWarlockFrame["tooltip1"] = SOUL_SHARDS_POWER -- inherited
 ClassNameplateBarWarlockFrame["tooltip2"] = SOUL_SHARDS_TOOLTIP -- inherited
 ClassNameplateBarWarlockFrame["resourcePointTemplate"] = "ShardTemplate" -- inherited
-ClassNameplateBarWarlockFrame["resourcePointSetupFunc"] = WarlockShardMixin.Setup -- inherited
-ClassNameplateBarWarlockFrame["resourcePointReleaseFunc"] = WarlockShardMixin.OnRelease -- inherited
+ClassNameplateBarWarlockFrame["resourcePointMixin"] = WarlockShardMixin -- inherited
 ClassNameplateBarWarlockFrame["class"] = "WARLOCK" -- inherited
 ClassNameplateBarWarlockFrame["requiredShownLevel"] = 10 -- inherited
 ClassNameplateBarWarlockFrame["maxUsablePoints"] = 5 -- inherited

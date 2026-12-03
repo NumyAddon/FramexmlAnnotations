@@ -1,29 +1,29 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L20)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L19)
 --- child of NeighborhoodRosterEntryTemplate_NameFrame
 --- @class NeighborhoodRosterEntryTemplate_NameFrame_Name : FontString, GameFontHighlightSmall
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L7)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L6)
 --- child of NeighborhoodRosterEntryTemplate
 --- @class NeighborhoodRosterEntryTemplate_NameFrame : Frame
 --- @field PresenceIcon Texture
 --- @field Name NeighborhoodRosterEntryTemplate_NameFrame_Name
 --- @field RankIcon Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L38)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L37)
 --- child of NeighborhoodRosterEntryTemplate
 --- @class NeighborhoodRosterEntryTemplate_Status : FontString, GameFontHighlightSmall
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L44)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L43)
 --- child of NeighborhoodRosterEntryTemplate
 --- @class NeighborhoodRosterEntryTemplate_Plot : FontString, GameFontHighlightSmall
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L50)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L49)
 --- child of NeighborhoodRosterEntryTemplate
 --- @class NeighborhoodRosterEntryTemplate_Subdivision : FontString, GameFontHighlightSmall
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L4)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L3)
 --- Template
 --- @class NeighborhoodRosterEntryTemplate : Button, NeighborhoodRosterEntryMixin
 --- @field NameFrame NeighborhoodRosterEntryTemplate_NameFrame
@@ -33,41 +33,41 @@
 --- @field Divider Texture
 --- @field NormalTexture Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L76)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L75)
 --- Template
 --- @class BulletinBoardColumnDisplayButtonTemplate : Button
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L95)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L94)
 --- Template
 --- @class BulletinBoardColumnDisplayTemplate : Frame, BulletinBoardColumnDisplayMixin
 --- @field DecorativeLine Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L138)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L137)
 --- child of NeighborhoodRosterTemplate
 --- @class NeighborhoodRosterTemplate_LoadingSpinner : Frame, SpinnerTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L144)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L143)
 --- child of NeighborhoodRosterTemplate
 --- @class NeighborhoodRosterTemplate_InviteResidentButton : Button, UIPanelButtonTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L154)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L153)
 --- child of NeighborhoodRosterTemplate
 --- @class NeighborhoodRosterTemplate_ColumnDisplay : Frame, BulletinBoardColumnDisplayTemplate
 --- @field sortingFunction any # HousingBulletinBoardRosterColumnDisplay_OnClick
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L163)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L162)
 --- child of NeighborhoodRosterTemplate
 --- @class NeighborhoodRosterTemplate_ScrollBox : Frame, WowScrollBoxList
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L169)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L168)
 --- child of NeighborhoodRosterTemplate
 --- @class NeighborhoodRosterTemplate_ScrollBar : EventFrame, MinimalScrollBar
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L130)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L129)
 --- child of NeighborhoodRosterTemplate
 --- @class NeighborhoodRosterTemplate_NeighborhoodNameText : FontString, Game15Font_Shadow
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L112)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L111)
 --- Template
 --- @class NeighborhoodRosterTemplate : Frame, NeighborhoodRosterMixin
 --- @field LoadingSpinner NeighborhoodRosterTemplate_LoadingSpinner
@@ -78,19 +78,19 @@
 --- @field Background Texture
 --- @field NeighborhoodNameText NeighborhoodRosterTemplate_NeighborhoodNameText
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L200)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L199)
 --- child of PendingInviteTemplate
 --- @class PendingInviteTemplate_RemoveButton : Button
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L210)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L209)
 --- child of PendingInviteTemplate
 --- @class PendingInviteTemplate_LoadingSpinner : Frame, SpinnerTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L182)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L181)
 --- child of PendingInviteTemplate
 --- @class PendingInviteTemplate_PlayerNameText : FontString, GameFontHighlight
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L178)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L177)
 --- Template
 --- @class PendingInviteTemplate : Frame
 --- @field RemoveButton PendingInviteTemplate_RemoveButton
@@ -99,16 +99,16 @@
 --- @field Divider Texture
 --- @field Background Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L282)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L281)
 --- child of HousingInviteResidentFrame
 --- @class HousingInviteResidentFrameCloseButton : Button, UIPanelCloseButtonDefaultAnchors
 HousingInviteResidentFrameCloseButton = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L315)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L314)
 --- child of HousingInviteResidentFrame_PlayerSearchBox
 --- @class HousingInviteResidentFrame_PlayerSearchBox_FillText : FontString, FriendsFont_Small
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L284)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L283)
 --- child of HousingInviteResidentFrame
 --- @class HousingInviteResidentFrame_PlayerSearchBox : EditBox, AutoCompleteEditBoxTemplate, HousingInviteSearchBoxMixin
 --- @field LeftBorder Texture
@@ -116,26 +116,26 @@ HousingInviteResidentFrameCloseButton = {}
 --- @field MiddleBorder Texture
 --- @field FillText HousingInviteResidentFrame_PlayerSearchBox_FillText
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L334)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L333)
 --- child of HousingInviteResidentFrame
 --- @class HousingInviteResidentFrame_SendInviteButton : Button, UIPanelButtonTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L345)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L344)
 --- child of HousingInviteResidentFrame
 --- @class HousingInviteResidentFrame_InviteButtonLoadingSpinner : Frame, SpinnerTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L352)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L351)
 --- child of HousingInviteResidentFrame
 --- @class HousingInviteResidentFrame_PendingListLoadingSpinner : Frame, SpinnerTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L370)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L369)
 --- child of HousingInviteResidentFrame_ScrollFrame
 --- @class HousingInviteResidentFrame_ScrollFrame_InviteList : Frame, VerticalLayoutFrame
 --- @field leftPadding number # 5
 --- @field topPadding number # 5
 --- @field spacing number # 0
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L359)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L358)
 --- child of HousingInviteResidentFrame
 --- @class HousingInviteResidentFrame_ScrollFrame : ScrollFrame, ScrollFrameTemplate
 --- @field scrollBarX number # -13
@@ -143,23 +143,23 @@ HousingInviteResidentFrameCloseButton = {}
 --- @field scrollBarBottomY number # 4
 --- @field InviteList HousingInviteResidentFrame_ScrollFrame_InviteList
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L240)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L239)
 --- child of HousingInviteResidentFrame
 --- @class HousingInviteResidentFrame_InviteHeader : FontString, Game15Font_Shadow
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L246)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L245)
 --- child of HousingInviteResidentFrame
 --- @class HousingInviteResidentFrame_SearchLabel : FontString, Game13FontShadow
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L252)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L251)
 --- child of HousingInviteResidentFrame
 --- @class HousingInviteResidentFrame_ErrorText : FontString, Game13FontShadow, TruncatedTooltipFontStringTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L260)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L259)
 --- child of HousingInviteResidentFrame
 --- @class HousingInviteResidentFrame_PendingInvitesLabel : FontString, Game13FontShadow
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L219)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L218)
 --- @class HousingInviteResidentFrame : Frame, HousingInviteResidentFrameMixin
 --- @field CloseButton HousingInviteResidentFrameCloseButton
 --- @field PlayerSearchBox HousingInviteResidentFrame_PlayerSearchBox
@@ -178,35 +178,35 @@ HousingInviteResidentFrameCloseButton = {}
 HousingInviteResidentFrame = {}
 HousingInviteResidentFrame["CloseButton"] = HousingInviteResidentFrameCloseButton
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L417)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L416)
 --- child of HousingBulletinBoardFrame
 --- @class HousingBulletinBoardFrame_CloseButton : Button, UIPanelCloseButtonDefaultAnchors
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L418)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L417)
 --- child of HousingBulletinBoardFrame
 --- @class HousingBulletinBoardFrame_ResidentsTab : Frame, NeighborhoodRosterTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L430)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L429)
 --- child of HousingBulletinBoardFrame_RosterTabButton
 --- @class HousingBulletinBoardFrame_RosterTabButton_Label : FontString, Game13FontShadow
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L423)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L422)
 --- child of HousingBulletinBoardFrame
 --- @class HousingBulletinBoardFrame_RosterTabButton : Button
 --- @field Label HousingBulletinBoardFrame_RosterTabButton_Label
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L439)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L438)
 --- child of HousingBulletinBoardFrame
 --- @class HousingBulletinBoardFrame_FoliageDecoration : Frame
 --- @field PlantDecoLeft Texture
 --- @field PlantDecoButtonRight Texture
 --- @field PlantDecoRight Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L460)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L459)
 --- child of HousingBulletinBoardFrame
 --- @class HousingBulletinBoardFrame_GearDropdown : DropdownButton, UIPanelIconDropdownButtonTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L382)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L381)
 --- @class HousingBulletinBoardFrame : Frame, TabSystemOwnerTemplate, HousingBulletinBoardFrameMixin
 --- @field CloseButton HousingBulletinBoardFrame_CloseButton
 --- @field ResidentsTab HousingBulletinBoardFrame_ResidentsTab
@@ -219,93 +219,93 @@ HousingInviteResidentFrame["CloseButton"] = HousingInviteResidentFrameCloseButto
 --- @field Footer Texture
 HousingBulletinBoardFrame = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L520)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L519)
 --- child of NeighborhoodChangeNameDialog
 --- @class NeighborhoodChangeNameDialog_CostIcon : Frame, NeighborhoodChangeNameCostMixin
 --- @field Icon Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L536)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L535)
 --- child of NeighborhoodChangeNameDialog
 --- @class NeighborhoodChangeNameDialog_NameEditBox : EditBox, InputBoxInstructionsTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L542)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L541)
 --- child of NeighborhoodChangeNameDialog
 --- @class NeighborhoodChangeNameDialog_ConfirmButton : Button, SharedButtonSmallTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L550)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L549)
 --- child of NeighborhoodChangeNameDialog
 --- @class NeighborhoodChangeNameDialog_CancelButton : Button, SharedButtonSmallTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L481)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L480)
 --- child of NeighborhoodChangeNameDialog
 --- @class NeighborhoodChangeNameDialog_Title : FontString, Game12Font
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L487)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L486)
 --- child of NeighborhoodChangeNameDialog
 --- @class NeighborhoodChangeNameDialog_NameLabel : FontString, Game15Font_Shadow
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L493)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L492)
 --- child of NeighborhoodChangeNameDialog
 --- @class NeighborhoodChangeNameDialog_NameText : FontString, Game15Font_Shadow
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L498)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L497)
 --- child of NeighborhoodChangeNameDialog
 --- @class NeighborhoodChangeNameDialog_NewNameLabel : FontString, Game15Font_Shadow
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L504)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L503)
 --- child of NeighborhoodChangeNameDialog
 --- @class NeighborhoodChangeNameDialog_CostLabel : FontString, Game15Font_Shadow
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L510)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L509)
 --- child of NeighborhoodChangeNameDialog
 --- @class NeighborhoodChangeNameDialog_NameError : FontString, Game15Font_Shadow
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L988)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L987)
 --- child of NeighborhoodChangeNameDialog (created in template TranslucentFrameTemplate)
 --- @type Texture
 NeighborhoodChangeNameDialogBg = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L997)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L996)
 --- child of NeighborhoodChangeNameDialog (created in template TranslucentFrameTemplate)
 --- @type TranslucentFrameTemplate_TopLeftCorner
 NeighborhoodChangeNameDialogTopLeftCorner = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L1002)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L1001)
 --- child of NeighborhoodChangeNameDialog (created in template TranslucentFrameTemplate)
 --- @type TranslucentFrameTemplate_TopRightCorner
 NeighborhoodChangeNameDialogTopRightCorner = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L1007)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L1006)
 --- child of NeighborhoodChangeNameDialog (created in template TranslucentFrameTemplate)
 --- @type TranslucentFrameTemplate_BottomLeftCorner
 NeighborhoodChangeNameDialogBottomLeftCorner = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L1012)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L1011)
 --- child of NeighborhoodChangeNameDialog (created in template TranslucentFrameTemplate)
 --- @type TranslucentFrameTemplate_BottomRightCorner
 NeighborhoodChangeNameDialogBottomRightCorner = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L1017)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L1016)
 --- child of NeighborhoodChangeNameDialog (created in template TranslucentFrameTemplate)
 --- @type TranslucentFrameTemplate_TopBorder
 NeighborhoodChangeNameDialogTopBorder = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L1023)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L1022)
 --- child of NeighborhoodChangeNameDialog (created in template TranslucentFrameTemplate)
 --- @type TranslucentFrameTemplate_BottomBorder
 NeighborhoodChangeNameDialogBottomBorder = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L1029)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L1028)
 --- child of NeighborhoodChangeNameDialog (created in template TranslucentFrameTemplate)
 --- @type TranslucentFrameTemplate_LeftBorder
 NeighborhoodChangeNameDialogLeftBorder = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L1035)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L1034)
 --- child of NeighborhoodChangeNameDialog (created in template TranslucentFrameTemplate)
 --- @type TranslucentFrameTemplate_RightBorder
 NeighborhoodChangeNameDialogRightBorder = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L468)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingBulletinBoard/Blizzard_HousingBulletinBoard.xml#L467)
 --- @class NeighborhoodChangeNameDialog : Frame, TranslucentFrameTemplate, NeighborhoodChangeNameDialogMixin
 --- @field CostIcon NeighborhoodChangeNameDialog_CostIcon
 --- @field NameEditBox NeighborhoodChangeNameDialog_NameEditBox

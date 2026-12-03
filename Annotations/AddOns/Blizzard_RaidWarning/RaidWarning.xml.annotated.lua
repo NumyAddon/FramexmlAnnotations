@@ -1,10 +1,10 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RaidWarning/RaidWarning.xml#L3)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RaidWarning/RaidWarning.xml#L2)
 --- Template
 --- @class RaidWarningFrameTemplate : Frame, RaidWarningFrameMixin
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RaidWarning/RaidWarning.xml#L12)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RaidWarning/RaidWarning.xml#L11)
 --- @class RaidWarningFrame : Frame, RaidWarningFrameTemplate, EditModeRaidWarningSystemTemplate, GlobalRaidWarningFrameMixin
 --- @field maxMessageSlots number # 4
 --- @field minReservedSlots number # 2
@@ -19,7 +19,7 @@ RaidWarningFrame["system"] = Enum.EditModeSystem.RaidWarning -- inherited
 RaidWarningFrame["systemNameString"] = HUD_EDIT_MODE_RAID_WARNING_LABEL -- inherited
 RaidWarningFrame["defaultHideSelection"] = true -- inherited
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RaidWarning/RaidWarning.xml#L27)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_RaidWarning/RaidWarning.xml#L26)
 --- @class PrivateRaidBossEmoteFrameAnchor : Frame, PingTopLevelPassThroughAttributeTemplate, PrivateRaidBossEmoteFrameAnchorMixin
 PrivateRaidBossEmoteFrameAnchor = {}
 

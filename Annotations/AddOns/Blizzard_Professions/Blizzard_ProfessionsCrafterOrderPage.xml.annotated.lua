@@ -1,10 +1,10 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafterOrderPage.xml#L23)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafterOrderPage.xml#L22)
 --- child of ProfessionsCraftingOrderTypeTabTemplate
 --- @class ProfessionsCraftingOrderTypeTabTemplate_GlowAnim : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafterOrderPage.xml#L5)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafterOrderPage.xml#L4)
 --- Template
 --- Adds itself to the parent inside the array `orderTypeTabs`
 --- @class ProfessionsCraftingOrderTypeTabTemplate : Button, TabSystemButtonArtTemplate
@@ -14,50 +14,50 @@
 --- @field Glow Texture
 --- @field GlowAnim ProfessionsCraftingOrderTypeTabTemplate_GlowAnim
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafterOrderPage.xml#L32)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafterOrderPage.xml#L31)
 --- Template
 --- @class ProfessionsCrafterOrderListElementTemplate : Button, ProfessionsCrafterOrderListElementMixin
 --- @field HighlightTexture Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafterOrderPage.xml#L56)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafterOrderPage.xml#L55)
 --- child of ProfessionsCraftingOrderPageTemplate_BrowseFrame
 --- @class ProfessionsCraftingOrderPageTemplate_BrowseFrame_RecipeList : Frame, ProfessionsRecipeListTemplate
 --- @field hideCraftableCount boolean # true
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafterOrderPage.xml#L66)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafterOrderPage.xml#L65)
 --- child of ProfessionsCraftingOrderPageTemplate_BrowseFrame
 --- @class ProfessionsCraftingOrderPageTemplate_BrowseFrame_FavoritesSearchButton : Button, SquareIconButtonTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafterOrderPage.xml#L72)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafterOrderPage.xml#L71)
 --- child of ProfessionsCraftingOrderPageTemplate_BrowseFrame
 --- @class ProfessionsCraftingOrderPageTemplate_BrowseFrame_SearchButton : Button, UIPanelButtonTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafterOrderPage.xml#L79)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafterOrderPage.xml#L78)
 --- child of ProfessionsCraftingOrderPageTemplate_BrowseFrame
 --- @class ProfessionsCraftingOrderPageTemplate_BrowseFrame_BackButton : Button, UIPanelButtonTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafterOrderPage.xml#L115)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafterOrderPage.xml#L114)
 --- child of ProfessionsCraftingOrderPageTemplate_BrowseFrame_OrderList
 --- @class ProfessionsCraftingOrderPageTemplate_BrowseFrame_OrderList_NineSlice : Frame, NineSlicePanelTemplate
 --- @field layoutType string # InsetFrameTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafterOrderPage.xml#L124)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafterOrderPage.xml#L123)
 --- child of ProfessionsCraftingOrderPageTemplate_BrowseFrame_OrderList
 --- @class ProfessionsCraftingOrderPageTemplate_BrowseFrame_OrderList_ScrollBox : Frame, WowScrollBoxList
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafterOrderPage.xml#L130)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafterOrderPage.xml#L129)
 --- child of ProfessionsCraftingOrderPageTemplate_BrowseFrame_OrderList
 --- @class ProfessionsCraftingOrderPageTemplate_BrowseFrame_OrderList_ScrollBar : EventFrame, MinimalScrollBar
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafterOrderPage.xml#L136)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafterOrderPage.xml#L135)
 --- child of ProfessionsCraftingOrderPageTemplate_BrowseFrame_OrderList
 --- @class ProfessionsCraftingOrderPageTemplate_BrowseFrame_OrderList_LoadingSpinner : Frame, SpinnerTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafterOrderPage.xml#L145)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafterOrderPage.xml#L144)
 --- child of ProfessionsCraftingOrderPageTemplate_BrowseFrame_OrderList
 --- @class ProfessionsCraftingOrderPageTemplate_BrowseFrame_OrderList_ResultsText : FontString, GameFontNormal
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafterOrderPage.xml#L90)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafterOrderPage.xml#L89)
 --- child of ProfessionsCraftingOrderPageTemplate_BrowseFrame
 --- @class ProfessionsCraftingOrderPageTemplate_BrowseFrame_OrderList : Frame
 --- @field HeaderContainer Frame
@@ -68,41 +68,41 @@
 --- @field Background Texture
 --- @field ResultsText ProfessionsCraftingOrderPageTemplate_BrowseFrame_OrderList_ResultsText
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafterOrderPage.xml#L162)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafterOrderPage.xml#L161)
 --- child of ProfessionsCraftingOrderPageTemplate_BrowseFrame
 --- @class ProfessionsCraftingOrderPageTemplate_BrowseFrame_PublicOrdersButton : Button, ProfessionsCraftingOrderTypeTabTemplate
 --- @field orderType any # Enum.CraftingOrderType.Public
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafterOrderPage.xml#L170)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafterOrderPage.xml#L169)
 --- child of ProfessionsCraftingOrderPageTemplate_BrowseFrame
 --- @class ProfessionsCraftingOrderPageTemplate_BrowseFrame_GuildOrdersButton : Button, ProfessionsCraftingOrderTypeTabTemplate
 --- @field orderType any # Enum.CraftingOrderType.Guild
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafterOrderPage.xml#L178)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafterOrderPage.xml#L177)
 --- child of ProfessionsCraftingOrderPageTemplate_BrowseFrame
 --- @class ProfessionsCraftingOrderPageTemplate_BrowseFrame_NpcOrdersButton : Button, ProfessionsCraftingOrderTypeTabTemplate
 --- @field orderType any # Enum.CraftingOrderType.Npc
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafterOrderPage.xml#L186)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafterOrderPage.xml#L185)
 --- child of ProfessionsCraftingOrderPageTemplate_BrowseFrame
 --- @class ProfessionsCraftingOrderPageTemplate_BrowseFrame_NpcOrdersNewFeature : Frame, NewFeatureLabelNoAnimateTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafterOrderPage.xml#L191)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafterOrderPage.xml#L190)
 --- child of ProfessionsCraftingOrderPageTemplate_BrowseFrame
 --- @class ProfessionsCraftingOrderPageTemplate_BrowseFrame_PersonalOrdersButton : Button, ProfessionsCraftingOrderTypeTabTemplate
 --- @field orderType any # Enum.CraftingOrderType.Personal
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafterOrderPage.xml#L214)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafterOrderPage.xml#L213)
 --- child of ProfessionsCraftingOrderPageTemplate_BrowseFrame_OrdersRemainingDisplay
 --- @class ProfessionsCraftingOrderPageTemplate_BrowseFrame_OrdersRemainingDisplay_OrdersRemaining : FontString, GameFontNormal
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafterOrderPage.xml#L200)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafterOrderPage.xml#L199)
 --- child of ProfessionsCraftingOrderPageTemplate_BrowseFrame
 --- @class ProfessionsCraftingOrderPageTemplate_BrowseFrame_OrdersRemainingDisplay : Frame
 --- @field Background Texture
 --- @field OrdersRemaining ProfessionsCraftingOrderPageTemplate_BrowseFrame_OrdersRemainingDisplay_OrdersRemaining
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafterOrderPage.xml#L54)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafterOrderPage.xml#L53)
 --- child of ProfessionsCraftingOrderPageTemplate
 --- @class ProfessionsCraftingOrderPageTemplate_BrowseFrame : Frame
 --- @field RecipeList ProfessionsCraftingOrderPageTemplate_BrowseFrame_RecipeList
@@ -118,11 +118,11 @@
 --- @field OrdersRemainingDisplay ProfessionsCraftingOrderPageTemplate_BrowseFrame_OrdersRemainingDisplay
 --- @field orderTypeTabs table<number, ProfessionsCraftingOrderPageTemplate_BrowseFrame_PublicOrdersButton | ProfessionsCraftingOrderPageTemplate_BrowseFrame_GuildOrdersButton | ProfessionsCraftingOrderPageTemplate_BrowseFrame_NpcOrdersButton | ProfessionsCraftingOrderPageTemplate_BrowseFrame_PersonalOrdersButton>
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafterOrderPage.xml#L226)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafterOrderPage.xml#L225)
 --- child of ProfessionsCraftingOrderPageTemplate
 --- @class ProfessionsCraftingOrderPageTemplate_OrderView : Frame, ProfessionsCrafterOrderViewTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafterOrderPage.xml#L46)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Professions/Blizzard_ProfessionsCrafterOrderPage.xml#L45)
 --- Template
 --- @class ProfessionsCraftingOrderPageTemplate : Frame, ProfessionsCraftingOrderPageMixin
 --- @field BrowseFrame ProfessionsCraftingOrderPageTemplate_BrowseFrame

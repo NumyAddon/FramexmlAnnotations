@@ -151,7 +151,7 @@ CompactRaidFrameManagerDisplayFrameEditMode = {}
 CompactRaidFrameManagerDisplayFrameEditMode["tooltip"] = CRF_EDIT_MODE
 CompactRaidFrameManagerDisplayFrameEditMode["atlasKey"] = "GM-icon-menu"
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CompactRaidFrames/Mainline/Blizzard_CompactRaidFrameManager.xml#L263)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CompactRaidFrames/Mainline/Blizzard_CompactRaidFrameManager.xml#L262)
 --- child of CompactRaidFrameManagerDisplayFrame
 --- @class CompactRaidFrameManagerDisplayFrameSettings : Button, CRFManagerTooltipTemplate, RaidFrameSettingsMixin
 --- @field tooltip any # CRF_SETTINGS
@@ -160,7 +160,7 @@ CompactRaidFrameManagerDisplayFrameSettings = {}
 CompactRaidFrameManagerDisplayFrameSettings["tooltip"] = CRF_SETTINGS
 CompactRaidFrameManagerDisplayFrameSettings["atlasKey"] = "GM-icon-settings"
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CompactRaidFrames/Mainline/Blizzard_CompactRaidFrameManager.xml#L275)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CompactRaidFrames/Mainline/Blizzard_CompactRaidFrameManager.xml#L274)
 --- child of CompactRaidFrameManagerDisplayFrame
 --- @class CompactRaidFrameManagerDisplayFrameHiddenModeToggle : Button, CRFManagerTooltipTemplate, RaidFrameHiddenModeToggleMixin
 --- @field tooltip any # CRF_HIDE_GROUPS
@@ -169,7 +169,7 @@ CompactRaidFrameManagerDisplayFrameHiddenModeToggle = {}
 CompactRaidFrameManagerDisplayFrameHiddenModeToggle["tooltip"] = CRF_HIDE_GROUPS
 CompactRaidFrameManagerDisplayFrameHiddenModeToggle["atlasKey"] = "GM-icon-visible"
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CompactRaidFrames/Mainline/Blizzard_CompactRaidFrameManager.xml#L287)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CompactRaidFrames/Mainline/Blizzard_CompactRaidFrameManager.xml#L286)
 --- child of CompactRaidFrameManagerDisplayFrame
 --- @class CompactRaidFrameManagerDisplayFrameEveryoneIsAssistButton : CheckButton, CRFManagerTooltipTemplate, RaidFrameEveryoneIsAssistMixin
 --- @field tooltip any # CRF_ALL_ASSIST

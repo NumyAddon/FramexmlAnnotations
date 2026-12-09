@@ -80,7 +80,7 @@
 --- @field RingHighlight Texture
 --- @field CircleMask MaskTexture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.xml#L203)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.xml#L204)
 --- Template
 --- @class CharCustomizeConditionalModelButtonTemplate : CheckButton, CustomizationMaskedButtonTemplate, CharCustomizeRidingDrakeButtonMixin
 --- @field ringAtlas string # charactercreate-ring-metallight
@@ -90,7 +90,7 @@
 --- @field tooltipYOffset number # -5
 --- @field tooltipMinWidth any # nil
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.xml#L215)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.xml#L216)
 --- Template
 --- @class CharCustomizeBodyTypeButtonTemplate : CheckButton, CustomizationMaskedButtonTemplate, CharCustomizeBodyTypeButtonMixin
 --- @field ringAtlas string # charactercreate-ring-metaldark
@@ -102,54 +102,54 @@
 --- @field tooltipMinWidth any # nil
 --- @field BlackBG Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.xml#L244)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.xml#L245)
 --- child of CharCustomizeFrame
 --- @class CharCustomizeFrame_AlteredForms : Frame, ScaleToFitHorizontalLayoutFrame
 --- @field spacing number # 18
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.xml#L253)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.xml#L254)
 --- child of CharCustomizeFrame
 --- @class CharCustomizeFrame_FormsDropdown : DropdownButton, CharCustomizeAlteredFormsDropdownTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.xml#L259)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.xml#L260)
 --- child of CharCustomizeFrame
 --- @class CharCustomizeFrame_Categories : Frame, SpaceToFitHorizontalLayoutFrame
 --- @field baseSpacing number # -21
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.xml#L269)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.xml#L270)
 --- child of CharCustomizeFrame
 --- @class CharCustomizeFrame_RandomizeAppearanceButton : Button, CustomizationRandomizeAppearanceButtonTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.xml#L275)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.xml#L276)
 --- child of CharCustomizeFrame
 --- @class CharCustomizeFrame_Options : Frame, CharacterCustomizeOptions
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.xml#L285)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.xml#L286)
 --- child of CharCustomizeFrame_SmallButtons
 --- @class CharCustomizeFrame_SmallButtons_ResetCameraButton : Button, CustomizationResetCameraButtonTemplate
 --- @field layoutIndex number # 1
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.xml#L290)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.xml#L291)
 --- child of CharCustomizeFrame_SmallButtons
 --- @class CharCustomizeFrame_SmallButtons_ZoomOutButton : Button, CustomizationZoomOutButtonTemplate
 --- @field layoutIndex number # 2
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.xml#L295)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.xml#L296)
 --- child of CharCustomizeFrame_SmallButtons
 --- @class CharCustomizeFrame_SmallButtons_ZoomInButton : Button, CustomizationZoomInButtonTemplate
 --- @field layoutIndex number # 3
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.xml#L300)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.xml#L301)
 --- child of CharCustomizeFrame_SmallButtons
 --- @class CharCustomizeFrame_SmallButtons_RotateLeftButton : Button, CustomizationRotateLeftButtonTemplate
 --- @field layoutIndex number # 4
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.xml#L305)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.xml#L306)
 --- child of CharCustomizeFrame_SmallButtons
 --- @class CharCustomizeFrame_SmallButtons_RotateRightButton : Button, CustomizationRotateRightButtonTemplate
 --- @field layoutIndex number # 5
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.xml#L277)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.xml#L278)
 --- child of CharCustomizeFrame
 --- @class CharCustomizeFrame_SmallButtons : Frame, HorizontalLayoutFrame
 --- @field spacing number # -5
@@ -160,7 +160,7 @@
 --- @field RotateRightButton CharCustomizeFrame_SmallButtons_RotateRightButton
 --- @field ControlButtons table<number, CharCustomizeFrame_SmallButtons_ResetCameraButton | CharCustomizeFrame_SmallButtons_ZoomOutButton | CharCustomizeFrame_SmallButtons_ZoomInButton | CharCustomizeFrame_SmallButtons_RotateLeftButton | CharCustomizeFrame_SmallButtons_RotateRightButton>
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.xml#L239)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.xml#L240)
 --- @class CharCustomizeFrame : Frame, CustomizationFrameBaseTemplate, CharCustomizeMixin
 --- @field categoryButtonTemplate string # CharCustomizeCategoryButtonTemplate
 --- @field AlteredForms CharCustomizeFrame_AlteredForms

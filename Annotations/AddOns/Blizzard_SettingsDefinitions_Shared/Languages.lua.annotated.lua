@@ -131,6 +131,8 @@ end
 LanguageRestartNeededMixin = CreateFromMixins(SettingsListElementMixin); --- @class LanguageRestartNeededMixin : SettingsListElementMixin
 
 function LanguageRestartNeededMixin:EvaluateState()
+	self:EvaluateShown();
+
 	local textLocaleCurrent = GetCVar("textLocale");
 	self.RestartNeeded:SetShown(textLocaleCurrent ~= self.data.textLocaleOriginal);
 

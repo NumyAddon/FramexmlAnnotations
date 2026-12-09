@@ -16,12 +16,12 @@
 --- @field menuRelativePoint string # BOTTOMRIGHT
 --- @field Texture Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ProfessionsTemplates/Blizzard_ProfessionsRankBar.xml#L94)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ProfessionsTemplates/Blizzard_ProfessionsRankBar.xml#L95)
 --- child of ProfessionsRankBarTemplate
 --- @class ProfessionsRankBarTemplate_BarAnimation : AnimationGroup
 --- @field Flipbook FlipBook
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ProfessionsTemplates/Blizzard_ProfessionsRankBar.xml#L97)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ProfessionsTemplates/Blizzard_ProfessionsRankBar.xml#L98)
 --- child of ProfessionsRankBarTemplate
 --- @class ProfessionsRankBarTemplate_FlareFadeOut : AnimationGroup
 

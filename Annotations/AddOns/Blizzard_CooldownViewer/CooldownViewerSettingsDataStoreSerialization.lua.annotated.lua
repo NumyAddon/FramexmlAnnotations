@@ -20,6 +20,9 @@ CooldownViewerDataStoreSerializationMixin = {}; --- @class CooldownViewerDataSto
 function CooldownViewerDataStoreSerializationMixin:Init(layoutManager, persistenceObject)
 	self:SetSerializationPersistenceObject(persistenceObject);
 	self.layoutManager = layoutManager;
+
+	-- The underlying data can be replaced externally (e.g. C_CooldownViewer.SetLayoutData), so never trust a previously cached copy when (re)loading.
+	self.cachedSerializedData = nil;
 	self:ReadData();
 end
 

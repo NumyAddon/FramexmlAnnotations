@@ -17,7 +17,7 @@
 --- @field Pip Texture
 --- @field Checkmark Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardHouseUpgrade.xml#L70)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardHouseUpgrade.xml#L72)
 --- child of HouseUpgradeRewardFrameLargeTemplate_PortraitFrame
 --- @class HouseUpgradeRewardFrameLargeTemplate_PortraitFrame_ModelScene : ModelScene, NonInteractableModelSceneMixinTemplate
 
@@ -30,19 +30,19 @@
 --- @field Overlay Texture
 --- @field UpArrow Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardHouseUpgrade.xml#L93)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardHouseUpgrade.xml#L95)
 --- child of HouseUpgradeRewardFrameLargeTemplate_ValueIncreaseReward
 --- @class HouseUpgradeRewardFrameLargeTemplate_ValueIncreaseReward_ValueName : FontString, GameFontHighlight
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardHouseUpgrade.xml#L100)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardHouseUpgrade.xml#L102)
 --- child of HouseUpgradeRewardFrameLargeTemplate_ValueIncreaseReward
 --- @class HouseUpgradeRewardFrameLargeTemplate_ValueIncreaseReward_OldValue : FontString, GameFontHighlightLarge
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardHouseUpgrade.xml#L110)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardHouseUpgrade.xml#L112)
 --- child of HouseUpgradeRewardFrameLargeTemplate_ValueIncreaseReward
 --- @class HouseUpgradeRewardFrameLargeTemplate_ValueIncreaseReward_NewValue : FontString, GameFontHighlightLarge
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardHouseUpgrade.xml#L78)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardHouseUpgrade.xml#L80)
 --- child of HouseUpgradeRewardFrameLargeTemplate
 --- @class HouseUpgradeRewardFrameLargeTemplate_ValueIncreaseReward : Frame
 --- @field Divider Texture
@@ -51,11 +51,11 @@
 --- @field Arrow Texture
 --- @field NewValue HouseUpgradeRewardFrameLargeTemplate_ValueIncreaseReward_NewValue
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardHouseUpgrade.xml#L127)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardHouseUpgrade.xml#L129)
 --- child of HouseUpgradeRewardFrameLargeTemplate_ObjectReward
 --- @class HouseUpgradeRewardFrameLargeTemplate_ObjectReward_ObjectName : FontString, GameFontHighlight
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardHouseUpgrade.xml#L118)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardHouseUpgrade.xml#L120)
 --- child of HouseUpgradeRewardFrameLargeTemplate
 --- @class HouseUpgradeRewardFrameLargeTemplate_ObjectReward : Frame
 --- @field ObjectName HouseUpgradeRewardFrameLargeTemplate_ObjectReward_ObjectName
@@ -68,15 +68,15 @@
 --- @field ObjectReward HouseUpgradeRewardFrameLargeTemplate_ObjectReward
 --- @field Background Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardHouseUpgrade.xml#L144)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardHouseUpgrade.xml#L146)
 --- Template
 --- @class HouseUpgradeRewardFrameSmallTemplate : Frame, HouseUpgradeRewardFrameLargeTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardHouseUpgrade.xml#L275)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardHouseUpgrade.xml#L277)
 --- child of HousingUpgradeFrameTemplate_CurrentLevelFrame_HouseBarFrame_Bar_BarFill
 --- @class HousingUpgradeFrameTemplate_CurrentLevelFrame_HouseBarFrame_Bar_BarFill_BarAnimation : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardHouseUpgrade.xml#L231)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardHouseUpgrade.xml#L233)
 --- child of HousingUpgradeFrameTemplate_CurrentLevelFrame_HouseBarFrame_Bar
 --- @class HousingUpgradeFrameTemplate_CurrentLevelFrame_HouseBarFrame_Bar_BarFill : Cooldown, HouseUpgradeProgressBarMixin
 --- @field Threshold Texture
@@ -85,16 +85,16 @@
 --- @field BarMask MaskTexture
 --- @field BarAnimation HousingUpgradeFrameTemplate_CurrentLevelFrame_HouseBarFrame_Bar_BarFill_BarAnimation
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardHouseUpgrade.xml#L225)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardHouseUpgrade.xml#L227)
 --- child of HousingUpgradeFrameTemplate_CurrentLevelFrame_HouseBarFrame
 --- @class HousingUpgradeFrameTemplate_CurrentLevelFrame_HouseBarFrame_Bar : Frame
 --- @field BarFill HousingUpgradeFrameTemplate_CurrentLevelFrame_HouseBarFrame_Bar_BarFill
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardHouseUpgrade.xml#L328)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardHouseUpgrade.xml#L330)
 --- child of HousingUpgradeFrameTemplate_CurrentLevelFrame_HouseBarFrame
 --- @class HousingUpgradeFrameTemplate_CurrentLevelFrame_HouseBarFrame_LeafAnimation : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardHouseUpgrade.xml#L219)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardHouseUpgrade.xml#L221)
 --- child of HousingUpgradeFrameTemplate_CurrentLevelFrame
 --- @class HousingUpgradeFrameTemplate_CurrentLevelFrame_HouseBarFrame : Frame, EasyFrameAnimationsTemplate
 --- @field Bar HousingUpgradeFrameTemplate_CurrentLevelFrame_HouseBarFrame_Bar
@@ -107,21 +107,21 @@
 --- @field leaf6 Texture
 --- @field LeafAnimation HousingUpgradeFrameTemplate_CurrentLevelFrame_HouseBarFrame_LeafAnimation
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardHouseUpgrade.xml#L211)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardHouseUpgrade.xml#L213)
 --- child of HousingUpgradeFrameTemplate_CurrentLevelFrame
 --- @class HousingUpgradeFrameTemplate_CurrentLevelFrame_HouseLevelText : FontString, Game48Font
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardHouseUpgrade.xml#L204)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardHouseUpgrade.xml#L206)
 --- child of HousingUpgradeFrameTemplate
 --- @class HousingUpgradeFrameTemplate_CurrentLevelFrame : Frame, HouseUpgradeCurrentLevelFrameMixin
 --- @field HouseBarFrame HousingUpgradeFrameTemplate_CurrentLevelFrame_HouseBarFrame
 --- @field HouseLevelText HousingUpgradeFrameTemplate_CurrentLevelFrame_HouseLevelText
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardHouseUpgrade.xml#L407)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardHouseUpgrade.xml#L409)
 --- child of HousingUpgradeFrameTemplate_TrackFrame
 --- @class HousingUpgradeFrameTemplate_TrackFrame_ReminderText : FontString, GameFontHighlightLarge
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardHouseUpgrade.xml#L375)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardHouseUpgrade.xml#L377)
 --- child of HousingUpgradeFrameTemplate
 --- @class HousingUpgradeFrameTemplate_TrackFrame : Frame, RewardTrackFrameTemplate, HouseLevelTrackFrameMixin
 --- @field elementTemplate string # HouseUpgradeLevelFrameTemplate
@@ -132,21 +132,21 @@
 --- @field Background Texture
 --- @field ReminderText HousingUpgradeFrameTemplate_TrackFrame_ReminderText
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardHouseUpgrade.xml#L430)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardHouseUpgrade.xml#L432)
 --- child of HousingUpgradeFrameTemplate_WatchFavorButton
 --- @class HousingUpgradeFrameTemplate_WatchFavorButton_Label : FontString, GameFontHighlightSmall
 --- @field minLineHeight number # 8
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardHouseUpgrade.xml#L423)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardHouseUpgrade.xml#L425)
 --- child of HousingUpgradeFrameTemplate
 --- @class HousingUpgradeFrameTemplate_WatchFavorButton : CheckButton, UICheckButtonArtTemplate, HouseWatchFavorButtonMixin
 --- @field Label HousingUpgradeFrameTemplate_WatchFavorButton_Label
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardHouseUpgrade.xml#L450)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardHouseUpgrade.xml#L452)
 --- child of HousingUpgradeFrameTemplate_RewardsFrame
 --- @class HousingUpgradeFrameTemplate_RewardsFrame_ComingSoonText : FontString, GameFontHighlightLarge
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardHouseUpgrade.xml#L446)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardHouseUpgrade.xml#L448)
 --- child of HousingUpgradeFrameTemplate
 --- @class HousingUpgradeFrameTemplate_RewardsFrame : Frame, GridLayoutFrame
 --- @field stride number # 2
@@ -157,15 +157,15 @@
 --- @field childYPadding number # 8
 --- @field ComingSoonText HousingUpgradeFrameTemplate_RewardsFrame_ComingSoonText
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardHouseUpgrade.xml#L183)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardHouseUpgrade.xml#L185)
 --- child of HousingUpgradeFrameTemplate
 --- @class HousingUpgradeFrameTemplate_OwnerText : FontString, GameFontHighlightHuge
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardHouseUpgrade.xml#L194)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardHouseUpgrade.xml#L196)
 --- child of HousingUpgradeFrameTemplate
 --- @class HousingUpgradeFrameTemplate_AddressText : FontString, GameFontHighlightLarge
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardHouseUpgrade.xml#L148)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingDashboardHouseUpgrade.xml#L150)
 --- Template
 --- @class HousingUpgradeFrameTemplate : Frame, HousingUpgradeFrameMixin
 --- @field CurrentLevelFrame HousingUpgradeFrameTemplate_CurrentLevelFrame

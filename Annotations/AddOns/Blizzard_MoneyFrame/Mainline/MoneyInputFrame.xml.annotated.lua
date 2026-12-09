@@ -16,7 +16,7 @@
 --- @field texture MoneyFrameEditBoxTemplate_texture
 --- @field label FontString
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_MoneyFrame/Mainline/MoneyInputFrame.xml#L79)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_MoneyFrame/Mainline/MoneyInputFrame.xml#L78)
 --- child of MoneyInputFrameTemplate
 --- @class MoneyInputFrameTemplate_Gold : EditBox, MoneyFrameEditBoxTemplate
 --- @field coinAtlas string # coin-gold
@@ -25,21 +25,21 @@
 --- @field darkenOnDigits number # 9
 --- @field baseWidth number # 70
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_MoneyFrame/Mainline/MoneyInputFrame.xml#L96)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_MoneyFrame/Mainline/MoneyInputFrame.xml#L95)
 --- child of MoneyInputFrameTemplate
 --- @class MoneyInputFrameTemplate_Silver : EditBox, MoneyFrameEditBoxTemplate
 --- @field coinAtlas string # coin-silver
 --- @field coinSymbol any # SILVER_AMOUNT_SYMBOL
 --- @field baseWidth number # 48
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_MoneyFrame/Mainline/MoneyInputFrame.xml#L111)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_MoneyFrame/Mainline/MoneyInputFrame.xml#L110)
 --- child of MoneyInputFrameTemplate
 --- @class MoneyInputFrameTemplate_Copper : EditBox, MoneyFrameEditBoxTemplate
 --- @field coinAtlas string # coin-copper
 --- @field coinSymbol any # COPPER_AMOUNT_SYMBOL
 --- @field baseWidth number # 48
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_MoneyFrame/Mainline/MoneyInputFrame.xml#L72)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_MoneyFrame/Mainline/MoneyInputFrame.xml#L71)
 --- Template
 --- @class MoneyInputFrameTemplate : Frame, MoneyInputFrameMixin
 --- @field baseWidth number # 176

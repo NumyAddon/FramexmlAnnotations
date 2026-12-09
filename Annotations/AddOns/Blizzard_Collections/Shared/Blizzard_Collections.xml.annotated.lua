@@ -1,31 +1,31 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Collections/Shared/Blizzard_Collections.xml#L16)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Collections/Shared/Blizzard_Collections.xml#L6)
 --- child of CollectionsJournal_TabContainer (created in template CollectionsJournalTabContainer)
 --- @type CollectionsJournalTabContainer_Tab1
 CollectionsJournalTab1 = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Collections/Shared/Blizzard_Collections.xml#L17)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Collections/Shared/Blizzard_Collections.xml#L7)
 --- child of CollectionsJournal_TabContainer (created in template CollectionsJournalTabContainer)
 --- @type CollectionsJournalTabContainer_Tab2
 CollectionsJournalTab2 = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Collections/Shared/Blizzard_Collections.xml#L18)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Collections/Shared/Blizzard_Collections.xml#L8)
 --- child of CollectionsJournal_TabContainer (created in template CollectionsJournalTabContainer)
 --- @type CollectionsJournalTabContainer_Tab3
 CollectionsJournalTab3 = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Collections/Shared/Blizzard_Collections.xml#L19)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Collections/Shared/Blizzard_Collections.xml#L9)
 --- child of CollectionsJournal_TabContainer (created in template CollectionsJournalTabContainer)
 --- @type CollectionsJournalTabContainer_Tab4
 CollectionsJournalTab4 = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Collections/Shared/Blizzard_Collections.xml#L20)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Collections/Shared/Blizzard_Collections.xml#L10)
 --- child of CollectionsJournal_TabContainer (created in template CollectionsJournalTabContainer)
 --- @type CollectionsJournalTabContainer_Tab5
 CollectionsJournalTab5 = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Collections/Shared/Blizzard_Collections.xml#L21)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Collections/Shared/Blizzard_Collections.xml#L11)
 --- child of CollectionsJournal_TabContainer (created in template CollectionsJournalTabContainer)
 --- @type CollectionsJournalTabContainer_Tab6
 CollectionsJournalTab6 = {}

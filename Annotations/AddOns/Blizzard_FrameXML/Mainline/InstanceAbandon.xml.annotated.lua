@@ -69,7 +69,7 @@ InstanceAbandonPopupMoneyInputFrameGoldRight = {}
 --- @type Texture
 InstanceAbandonPopupMoneyInputFrameGoldMiddle = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/Mainline/InstanceAbandon.xml#L79)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/Mainline/InstanceAbandon.xml#L78)
 --- child of InstanceAbandonPopupMoneyInputFrame (created in template MoneyInputFrameTemplate)
 --- @type MoneyInputFrameTemplate_Gold
 InstanceAbandonPopupMoneyInputFrameGold = {}
@@ -98,7 +98,7 @@ InstanceAbandonPopupMoneyInputFrameSilverRight = {}
 --- @type Texture
 InstanceAbandonPopupMoneyInputFrameSilverMiddle = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/Mainline/InstanceAbandon.xml#L96)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/Mainline/InstanceAbandon.xml#L95)
 --- child of InstanceAbandonPopupMoneyInputFrame (created in template MoneyInputFrameTemplate)
 --- @type MoneyInputFrameTemplate_Silver
 InstanceAbandonPopupMoneyInputFrameSilver = {}
@@ -125,7 +125,7 @@ InstanceAbandonPopupMoneyInputFrameCopperRight = {}
 --- @type Texture
 InstanceAbandonPopupMoneyInputFrameCopperMiddle = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/Mainline/InstanceAbandon.xml#L111)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/Mainline/InstanceAbandon.xml#L110)
 --- child of InstanceAbandonPopupMoneyInputFrame (created in template MoneyInputFrameTemplate)
 --- @type MoneyInputFrameTemplate_Copper
 InstanceAbandonPopupMoneyInputFrameCopper = {}

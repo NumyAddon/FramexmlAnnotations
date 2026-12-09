@@ -36,6 +36,7 @@ local BattleNetFriendPartyInviteRestrictionType = {
     ["DifferentRegion"] = 12,
     ["QuestSession"] = 13,
     ["IncompatibleGameMode"] = 14,
+    ["IncompatibleRuleSet"] = 15,
 }
 
 --- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/WorldMapBountyBoard.lua#L1)
@@ -191,7 +192,7 @@ local ProfessionsCustomerOrdersMode = {
     ["Orders"] = 2,
 }
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ProfessionsTemplates/Blizzard_Professions.lua#L1614)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ProfessionsTemplates/Blizzard_Professions.lua#L1648)
  --- @enum ProfessionsSortOrder
 local ProfessionsSortOrder = {
     ["Name"] = 1,

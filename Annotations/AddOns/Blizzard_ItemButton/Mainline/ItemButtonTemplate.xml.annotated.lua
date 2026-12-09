@@ -96,3 +96,8 @@
 --- @class ItemSlotDropStateTemplate : Frame, ItemSlotDropStateMixin
 --- @field DropStateTexture Texture
 
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ItemButton/Mainline/ItemButtonTemplate.xml#L289)
+--- Template
+--- @class ItemButtonGamepadTemplate : Frame, ItemButtonGamepadMixin
+--- @field buttonContext string # ButtonContext_ItemButton
+

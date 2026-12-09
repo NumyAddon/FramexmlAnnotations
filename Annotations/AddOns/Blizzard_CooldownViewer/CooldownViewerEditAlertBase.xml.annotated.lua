@@ -26,7 +26,7 @@
 
 --- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/CooldownViewerEditAlertBase.xml#L3)
 --- Template
---- @class CooldownViewerEditAlertBaseTemplate : Frame, CooldownViewerEditAlertBaseMixin
+--- @class CooldownViewerEditAlertBaseTemplate : Frame, FocusFramesInterfaceTemplate, CooldownViewerEditAlertBaseMixin
 --- @field BG CooldownViewerEditAlertBaseTemplate_BG
 --- @field CloseButton CooldownViewerEditAlertBaseTemplate_CloseButton
 --- @field AddButton CooldownViewerEditAlertBaseTemplate_AddButton

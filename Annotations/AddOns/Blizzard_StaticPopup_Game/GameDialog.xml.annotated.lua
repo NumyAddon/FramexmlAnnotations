@@ -260,7 +260,7 @@ StaticPopup1MoneyInputFrameGoldRight = {}
 --- @type Texture
 StaticPopup1MoneyInputFrameGoldMiddle = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StaticPopup_Game/GameDialog.xml#L79)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StaticPopup_Game/GameDialog.xml#L78)
 --- child of StaticPopup1MoneyInputFrame (created in template MoneyInputFrameTemplate)
 --- @type MoneyInputFrameTemplate_Gold
 StaticPopup1MoneyInputFrameGold = {}
@@ -289,7 +289,7 @@ StaticPopup1MoneyInputFrameSilverRight = {}
 --- @type Texture
 StaticPopup1MoneyInputFrameSilverMiddle = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StaticPopup_Game/GameDialog.xml#L96)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StaticPopup_Game/GameDialog.xml#L95)
 --- child of StaticPopup1MoneyInputFrame (created in template MoneyInputFrameTemplate)
 --- @type MoneyInputFrameTemplate_Silver
 StaticPopup1MoneyInputFrameSilver = {}
@@ -316,7 +316,7 @@ StaticPopup1MoneyInputFrameCopperRight = {}
 --- @type Texture
 StaticPopup1MoneyInputFrameCopperMiddle = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StaticPopup_Game/GameDialog.xml#L111)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StaticPopup_Game/GameDialog.xml#L110)
 --- child of StaticPopup1MoneyInputFrame (created in template MoneyInputFrameTemplate)
 --- @type MoneyInputFrameTemplate_Copper
 StaticPopup1MoneyInputFrameCopper = {}
@@ -432,7 +432,7 @@ StaticPopup2MoneyInputFrameGoldRight = {}
 --- @type Texture
 StaticPopup2MoneyInputFrameGoldMiddle = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StaticPopup_Game/GameDialog.xml#L79)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StaticPopup_Game/GameDialog.xml#L78)
 --- child of StaticPopup2MoneyInputFrame (created in template MoneyInputFrameTemplate)
 --- @type MoneyInputFrameTemplate_Gold
 StaticPopup2MoneyInputFrameGold = {}
@@ -461,7 +461,7 @@ StaticPopup2MoneyInputFrameSilverRight = {}
 --- @type Texture
 StaticPopup2MoneyInputFrameSilverMiddle = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StaticPopup_Game/GameDialog.xml#L96)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StaticPopup_Game/GameDialog.xml#L95)
 --- child of StaticPopup2MoneyInputFrame (created in template MoneyInputFrameTemplate)
 --- @type MoneyInputFrameTemplate_Silver
 StaticPopup2MoneyInputFrameSilver = {}
@@ -488,7 +488,7 @@ StaticPopup2MoneyInputFrameCopperRight = {}
 --- @type Texture
 StaticPopup2MoneyInputFrameCopperMiddle = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StaticPopup_Game/GameDialog.xml#L111)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StaticPopup_Game/GameDialog.xml#L110)
 --- child of StaticPopup2MoneyInputFrame (created in template MoneyInputFrameTemplate)
 --- @type MoneyInputFrameTemplate_Copper
 StaticPopup2MoneyInputFrameCopper = {}
@@ -604,7 +604,7 @@ StaticPopup3MoneyInputFrameGoldRight = {}
 --- @type Texture
 StaticPopup3MoneyInputFrameGoldMiddle = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StaticPopup_Game/GameDialog.xml#L79)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StaticPopup_Game/GameDialog.xml#L78)
 --- child of StaticPopup3MoneyInputFrame (created in template MoneyInputFrameTemplate)
 --- @type MoneyInputFrameTemplate_Gold
 StaticPopup3MoneyInputFrameGold = {}
@@ -633,7 +633,7 @@ StaticPopup3MoneyInputFrameSilverRight = {}
 --- @type Texture
 StaticPopup3MoneyInputFrameSilverMiddle = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StaticPopup_Game/GameDialog.xml#L96)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StaticPopup_Game/GameDialog.xml#L95)
 --- child of StaticPopup3MoneyInputFrame (created in template MoneyInputFrameTemplate)
 --- @type MoneyInputFrameTemplate_Silver
 StaticPopup3MoneyInputFrameSilver = {}
@@ -660,7 +660,7 @@ StaticPopup3MoneyInputFrameCopperRight = {}
 --- @type Texture
 StaticPopup3MoneyInputFrameCopperMiddle = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StaticPopup_Game/GameDialog.xml#L111)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StaticPopup_Game/GameDialog.xml#L110)
 --- child of StaticPopup3MoneyInputFrame (created in template MoneyInputFrameTemplate)
 --- @type MoneyInputFrameTemplate_Copper
 StaticPopup3MoneyInputFrameCopper = {}
@@ -776,7 +776,7 @@ StaticPopup4MoneyInputFrameGoldRight = {}
 --- @type Texture
 StaticPopup4MoneyInputFrameGoldMiddle = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StaticPopup_Game/GameDialog.xml#L79)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StaticPopup_Game/GameDialog.xml#L78)
 --- child of StaticPopup4MoneyInputFrame (created in template MoneyInputFrameTemplate)
 --- @type MoneyInputFrameTemplate_Gold
 StaticPopup4MoneyInputFrameGold = {}
@@ -805,7 +805,7 @@ StaticPopup4MoneyInputFrameSilverRight = {}
 --- @type Texture
 StaticPopup4MoneyInputFrameSilverMiddle = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StaticPopup_Game/GameDialog.xml#L96)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StaticPopup_Game/GameDialog.xml#L95)
 --- child of StaticPopup4MoneyInputFrame (created in template MoneyInputFrameTemplate)
 --- @type MoneyInputFrameTemplate_Silver
 StaticPopup4MoneyInputFrameSilver = {}
@@ -832,7 +832,7 @@ StaticPopup4MoneyInputFrameCopperRight = {}
 --- @type Texture
 StaticPopup4MoneyInputFrameCopperMiddle = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StaticPopup_Game/GameDialog.xml#L111)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StaticPopup_Game/GameDialog.xml#L110)
 --- child of StaticPopup4MoneyInputFrame (created in template MoneyInputFrameTemplate)
 --- @type MoneyInputFrameTemplate_Copper
 StaticPopup4MoneyInputFrameCopper = {}

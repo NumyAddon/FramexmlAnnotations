@@ -51,7 +51,7 @@
 --- @field HighlightTexture Texture
 --- @field PushedTexture Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FriendsFrame/Mainline/FriendRequestsListTemplates.xml#L111)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FriendsFrame/Mainline/FriendRequestsListTemplates.xml#L112)
 --- Template
 --- @class FriendRequestsListSocialCardDeclineButtonTemplate : DropdownButton, UserScaledFrameTemplate, FriendRequestsListSocialCardDeclineButtonMixin
 --- @field baseWidth number # 23
@@ -60,32 +60,30 @@
 --- @field useScaleWeightForHeight boolean # true
 --- @field scaleWeight number # 0.6
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FriendsFrame/Mainline/FriendRequestsListTemplates.xml#L150)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FriendsFrame/Mainline/FriendRequestsListTemplates.xml#L149)
 --- child of FriendRequestsListSocialCardTemplate
 --- @class FriendRequestsListSocialCardTemplate_AcceptButton : Button, FriendRequestsListSocialCardAcceptButtonTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FriendsFrame/Mainline/FriendRequestsListTemplates.xml#L154)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FriendsFrame/Mainline/FriendRequestsListTemplates.xml#L153)
 --- child of FriendRequestsListSocialCardTemplate
 --- @class FriendRequestsListSocialCardTemplate_DeclineButton : DropdownButton, FriendRequestsListSocialCardDeclineButtonTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FriendsFrame/Mainline/FriendRequestsListTemplates.xml#L167)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FriendsFrame/Mainline/FriendRequestsListTemplates.xml#L166)
 --- child of FriendRequestsListSocialCardTemplate
 --- @class FriendRequestsListSocialCardTemplate_RequestTimestamp : FontString, UserScaledFontBody
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FriendsFrame/Mainline/FriendRequestsListTemplates.xml#L173)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FriendsFrame/Mainline/FriendRequestsListTemplates.xml#L172)
 --- child of FriendRequestsListSocialCardTemplate
 --- @class FriendRequestsListSocialCardTemplate_Name : FontString, UserScaledFontHeader
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FriendsFrame/Mainline/FriendRequestsListTemplates.xml#L179)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FriendsFrame/Mainline/FriendRequestsListTemplates.xml#L178)
 --- child of FriendRequestsListSocialCardTemplate
 --- @class FriendRequestsListSocialCardTemplate_FriendType : FontString, UserScaledFontBody
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FriendsFrame/Mainline/FriendRequestsListTemplates.xml#L127)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FriendsFrame/Mainline/FriendRequestsListTemplates.xml#L128)
 --- Template
 --- @class FriendRequestsListSocialCardTemplate : Button, FriendRequestsListSocialCardMixin
 --- @field baseHeight number # 70
---- @field useScaleWeightForHeight boolean # true
---- @field scaleWeight number # 0.6
 --- @field textHolderTopLeftXOffset number # 10
 --- @field textHolderTopLeftYOffset number # -11
 --- @field textHolderRightXOffset number # -6

@@ -7,8 +7,6 @@ local FlyoutPopupEvent_Hidden = "FlyoutPopupEvent.Hidden";
 FlyoutButtonMixin = CreateFromMixins(ButtonStateBehaviorMixin); --- @class FlyoutButtonMixin : ButtonStateBehaviorMixin
 
 function FlyoutButtonMixin:OnLoad()
-	ButtonStateBehaviorMixin.OnLoad(self);
-
 	self.Arrow:SetSize(self.arrowMainAxisSize, self.arrowCrossAxisSize);
 
 	self:UpdateArrowShown();

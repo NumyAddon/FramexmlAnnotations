@@ -2,8 +2,6 @@
 MinimalScrollBarStepperScriptsMixin = CreateFromMixins(ButtonStateBehaviorMixin); --- @class MinimalScrollBarStepperScriptsMixin : ButtonStateBehaviorMixin
 
 function MinimalScrollBarStepperScriptsMixin:OnLoad()
-	ButtonStateBehaviorMixin.OnLoad(self);
-
 	local x, y = 1, -1;
 	self:SetDisplacedRegions(x, y, self.Texture);
 
@@ -28,8 +26,6 @@ end
 MinimalScrollBarThumbScriptsMixin = CreateFromMixins(ButtonStateBehaviorMixin); --- @class MinimalScrollBarThumbScriptsMixin : ButtonStateBehaviorMixin
 
 function MinimalScrollBarThumbScriptsMixin:OnLoad()
-	ButtonStateBehaviorMixin.OnLoad(self);
-
 	self:DesaturateIfDisabled();
 end
 

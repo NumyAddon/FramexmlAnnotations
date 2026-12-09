@@ -11,7 +11,7 @@
 --- @field SpellHighlightTexture Texture
 --- @field SpellHighlightAnim PetActionButtonTemplate_SpellHighlightAnim
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ActionBar/Mainline/PetActionBar.xml#L31)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ActionBar/Mainline/PetActionBar.xml#L32)
 --- @class PetActionBar : Frame, EditModeActionBarTemplate, PetActionBarMixin
 --- @field buttonTemplate string # PetActionButtonTemplate
 --- @field commandNamePrefix string # BONUSACTION

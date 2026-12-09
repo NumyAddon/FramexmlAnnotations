@@ -1,8 +1,6 @@
 OribosScrollBarButtonScriptsMixin = CreateFromMixins(ButtonStateBehaviorMixin); --- @class OribosScrollBarButtonScriptsMixin : ButtonStateBehaviorMixin
 
 function OribosScrollBarButtonScriptsMixin:OnLoad()
-	ButtonStateBehaviorMixin.OnLoad(self);
-
 	self:DesaturateIfDisabled();
 end
 

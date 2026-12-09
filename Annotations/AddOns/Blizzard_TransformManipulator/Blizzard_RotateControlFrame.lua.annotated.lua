@@ -32,20 +32,20 @@ function RotateControlFrameMixin:UpdateActiveState() end
 --- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TransformManipulator/Blizzard_RotateControlFrame.lua#L61)
 function RotateControlArrowButtonMixin:OnLoad() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TransformManipulator/Blizzard_RotateControlFrame.lua#L69)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TransformManipulator/Blizzard_RotateControlFrame.lua#L67)
 function RotateControlArrowButtonMixin:OnButtonStateChanged() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TransformManipulator/Blizzard_RotateControlFrame.lua#L74)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TransformManipulator/Blizzard_RotateControlFrame.lua#L72)
 function RotateControlArrowButtonMixin:SetHoverCallbacks(onEnterCallback, onLeaveCallback) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TransformManipulator/Blizzard_RotateControlFrame.lua#L79)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TransformManipulator/Blizzard_RotateControlFrame.lua#L77)
 function RotateControlArrowButtonMixin:OnEnter() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TransformManipulator/Blizzard_RotateControlFrame.lua#L86)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TransformManipulator/Blizzard_RotateControlFrame.lua#L84)
 function RotateControlArrowButtonMixin:OnLeave() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TransformManipulator/Blizzard_RotateControlFrame.lua#L93)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TransformManipulator/Blizzard_RotateControlFrame.lua#L91)
 function RotateControlArrowButtonMixin:OnMouseDown() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TransformManipulator/Blizzard_RotateControlFrame.lua#L99)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TransformManipulator/Blizzard_RotateControlFrame.lua#L97)
 function RotateControlArrowButtonMixin:OnMouseUp() end

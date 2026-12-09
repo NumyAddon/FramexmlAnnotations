@@ -86,11 +86,11 @@
 --- @field Background Texture
 --- @field Buttons table<number, GuildBankFrameColumnTemplate_Button1 | GuildBankFrameColumnTemplate_Button2 | GuildBankFrameColumnTemplate_Button3 | GuildBankFrameColumnTemplate_Button4 | GuildBankFrameColumnTemplate_Button5 | GuildBankFrameColumnTemplate_Button6 | GuildBankFrameColumnTemplate_Button7 | GuildBankFrameColumnTemplate_Button8 | GuildBankFrameColumnTemplate_Button9 | GuildBankFrameColumnTemplate_Button10 | GuildBankFrameColumnTemplate_Button11 | GuildBankFrameColumnTemplate_Button12 | GuildBankFrameColumnTemplate_Button13 | GuildBankFrameColumnTemplate_Button14>
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L125)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L127)
 --- child of GuildBankTabTemplate_Button
 --- @class GuildBankTabTemplate_Button_Count : FontString, NumberFontNormal
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L117)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L119)
 --- child of GuildBankTabTemplate
 --- @class GuildBankTabTemplate_Button : CheckButton, GuildBankTabButtonMixin
 --- @field IconTexture Texture
@@ -104,71 +104,71 @@
 --- @class GuildBankTabTemplate : Frame, GuildBankTabMixin
 --- @field Button GuildBankTabTemplate_Button
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L158)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L160)
 --- Template
 --- @class GuildBankFrameTabTemplate : Button, PanelTabButtonTemplate, GuildBankFrameTabMixin
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L385)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L388)
 --- child of GuildBankFrame_Emblem
 --- @class GuildBankEmblemBackgroundUL : Texture
 GuildBankEmblemBackgroundUL = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L392)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L395)
 --- child of GuildBankFrame_Emblem
 --- @class GuildBankEmblemBackgroundUR : Texture
 GuildBankEmblemBackgroundUR = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L399)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L402)
 --- child of GuildBankFrame_Emblem
 --- @class GuildBankEmblemBackgroundBL : Texture
 GuildBankEmblemBackgroundBL = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L406)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L409)
 --- child of GuildBankFrame_Emblem
 --- @class GuildBankEmblemBackgroundBR : Texture
 GuildBankEmblemBackgroundBR = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L415)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L418)
 --- child of GuildBankFrame_Emblem
 --- @class GuildBankEmblemBorderUL : Texture
 GuildBankEmblemBorderUL = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L422)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L425)
 --- child of GuildBankFrame_Emblem
 --- @class GuildBankEmblemBorderUR : Texture
 GuildBankEmblemBorderUR = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L429)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L432)
 --- child of GuildBankFrame_Emblem
 --- @class GuildBankEmblemBorderBL : Texture
 GuildBankEmblemBorderBL = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L436)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L439)
 --- child of GuildBankFrame_Emblem
 --- @class GuildBankEmblemBorderBR : Texture
 GuildBankEmblemBorderBR = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L443)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L446)
 --- child of GuildBankFrame_Emblem
 --- @class GuildBankEmblemUL : Texture
 GuildBankEmblemUL = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L450)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L453)
 --- child of GuildBankFrame_Emblem
 --- @class GuildBankEmblemUR : Texture
 GuildBankEmblemUR = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L457)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L460)
 --- child of GuildBankFrame_Emblem
 --- @class GuildBankEmblemBL : Texture
 GuildBankEmblemBL = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L464)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L467)
 --- child of GuildBankFrame_Emblem
 --- @class GuildBankEmblemBR : Texture
 GuildBankEmblemBR = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L362)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L365)
 --- child of GuildBankFrame
 --- @class GuildBankFrame_Emblem : Frame
 --- @field Left Texture
@@ -186,40 +186,40 @@ GuildBankEmblemBR = {}
 --- @field BL GuildBankEmblemBL
 --- @field BR GuildBankEmblemBR
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L474)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L477)
 --- child of GuildBankFrame
 --- @class GuildBankFrame_Column1 : Frame, GuildBankFrameColumnTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L479)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L482)
 --- child of GuildBankFrame
 --- @class GuildBankFrame_Column2 : Frame, GuildBankFrameColumnTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L484)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L487)
 --- child of GuildBankFrame
 --- @class GuildBankFrame_Column3 : Frame, GuildBankFrameColumnTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L489)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L492)
 --- child of GuildBankFrame
 --- @class GuildBankFrame_Column4 : Frame, GuildBankFrameColumnTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L494)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L497)
 --- child of GuildBankFrame
 --- @class GuildBankFrame_Column5 : Frame, GuildBankFrameColumnTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L499)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L502)
 --- child of GuildBankFrame
 --- @class GuildBankFrame_Column6 : Frame, GuildBankFrameColumnTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L504)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L507)
 --- child of GuildBankFrame
 --- @class GuildBankFrame_Column7 : Frame, GuildBankFrameColumnTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L516)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L519)
 --- child of GuildBankFrame_MoneyFrameBG
 --- @class GuildBankMoneyLimitLabel : FontString, GameFontNormalSmall
 GuildBankMoneyLimitLabel = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L522)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L525)
 --- child of GuildBankFrame_MoneyFrameBG
 --- @class GuildBankMoneyUnlimitedLabel : FontString, GameFontHighlightSmall
 GuildBankMoneyUnlimitedLabel = {}
@@ -239,7 +239,7 @@ GuildBankFrameRight = {}
 --- @type Texture
 GuildBankFrameMiddle = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L509)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L512)
 --- child of GuildBankFrame
 --- @class GuildBankFrame_MoneyFrameBG : Frame, ThinGoldEdgeTemplate
 --- @field LimitLabel GuildBankMoneyLimitLabel
@@ -265,7 +265,7 @@ GuildBankMoneyFrameGoldButton = {}
 --- @type Texture
 GuildBankMoneyFrameTrialErrorButton = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L531)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L534)
 --- child of GuildBankFrame
 --- @class GuildBankMoneyFrame : Frame, SmallMoneyFrameTemplate
 GuildBankMoneyFrame = {}
@@ -296,7 +296,7 @@ GuildBankWithdrawMoneyFrameGoldButton = {}
 --- @type Texture
 GuildBankWithdrawMoneyFrameTrialErrorButton = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L541)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L544)
 --- child of GuildBankFrame
 --- @class GuildBankWithdrawMoneyFrame : Frame, SmallMoneyFrameTemplate
 GuildBankWithdrawMoneyFrame = {}
@@ -307,73 +307,74 @@ GuildBankWithdrawMoneyFrame["SilverButton"] = GuildBankWithdrawMoneyFrameSilverB
 GuildBankWithdrawMoneyFrame["GoldButton"] = GuildBankWithdrawMoneyFrameGoldButton -- inherited
 GuildBankWithdrawMoneyFrame["trialErrorButton"] = GuildBankWithdrawMoneyFrameTrialErrorButton -- inherited
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L551)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L554)
 --- child of GuildBankFrame
 --- @class GuildBankFrame_DepositButton : Button, UIPanelButtonTemplate, GuildBankFrameDepositButtonMixin
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L560)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L563)
 --- child of GuildBankFrame
 --- @class GuildBankFrame_WithdrawButton : Button, UIPanelButtonTemplate, GuildBankFrameWithdrawButtonMixin
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L569)
---- child of GuildBankFrame
---- @class GuildBankFrameTab1 : Button, GuildBankFrameTabTemplate
-GuildBankFrameTab1 = {}
-
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L574)
---- child of GuildBankFrame
---- @class GuildBankFrameTab2 : Button, GuildBankFrameTabTemplate
-GuildBankFrameTab2 = {}
-
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L575)
---- child of GuildBankFrame
---- @class GuildBankFrameTab3 : Button, GuildBankFrameTabTemplate
-GuildBankFrameTab3 = {}
-
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L576)
---- child of GuildBankFrame
---- @class GuildBankFrameTab4 : Button, GuildBankFrameTabTemplate
-GuildBankFrameTab4 = {}
-
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L577)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L572)
 --- child of GuildBankFrame
 --- @class GuildBankTab1 : Frame, GuildBankTabTemplate
 GuildBankTab1 = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L582)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L577)
 --- child of GuildBankFrame
 --- @class GuildBankTab2 : Frame, GuildBankTabTemplate
 GuildBankTab2 = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L587)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L582)
 --- child of GuildBankFrame
 --- @class GuildBankTab3 : Frame, GuildBankTabTemplate
 GuildBankTab3 = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L592)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L587)
 --- child of GuildBankFrame
 --- @class GuildBankTab4 : Frame, GuildBankTabTemplate
 GuildBankTab4 = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L597)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L592)
 --- child of GuildBankFrame
 --- @class GuildBankTab5 : Frame, GuildBankTabTemplate
 GuildBankTab5 = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L602)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L597)
 --- child of GuildBankFrame
 --- @class GuildBankTab6 : Frame, GuildBankTabTemplate
 GuildBankTab6 = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L607)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L602)
 --- child of GuildBankFrame
 --- @class GuildBankTab7 : Frame, GuildBankTabTemplate
 GuildBankTab7 = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L612)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L607)
 --- child of GuildBankFrame
 --- @class GuildBankTab8 : Frame, GuildBankTabTemplate
 GuildBankTab8 = {}
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L14)
+--- child of GuildBankFrame_TabIndicators (created in template GamepadTabIndicatorsTemplate)
+--- @type GamepadTabIndicatorsTemplate_LeftTabButton
+GuildBankFrameLeftTabButton = {}
+GuildBankFrameLeftTabButton["offset"] = -1
+GuildBankFrameLeftTabButton["useDropShadow"] = true -- inherited
+GuildBankFrameLeftTabButton["smartNavigationIgnored"] = true -- inherited
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L19)
+--- child of GuildBankFrame_TabIndicators (created in template GamepadTabIndicatorsTemplate)
+--- @type GamepadTabIndicatorsTemplate_RightTabButton
+GuildBankFrameRightTabButton = {}
+GuildBankFrameRightTabButton["offset"] = 1
+GuildBankFrameRightTabButton["useDropShadow"] = true -- inherited
+GuildBankFrameRightTabButton["smartNavigationIgnored"] = true -- inherited
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L612)
+--- child of GuildBankFrame
+--- @class GuildBankFrame_TabIndicators : Frame, GamepadTabIndicatorsTemplate
+--- @field isVertical boolean # false
 
 --- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L108)
 --- child of GuildBankFrameTabCostMoneyFrame (created in template SmallMoneyFrameTemplate)
@@ -482,100 +483,134 @@ GuildBankInfo = {}
 GuildBankInfo["SaveButton"] = GuildBankInfoSaveButton
 GuildBankInfo["ScrollFrame"] = GuildBankInfoScrollFrame
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L192)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L790)
+--- child of GuildBankFrame
+--- @class GuildBankFrame_tabDropdown : DropdownButton, WowStyle1DropdownTemplate
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L795)
+--- child of GuildBankFrame
+--- @class GuildBankFrame_dropdownIcon : Frame, InputIconTextureFrameTemplate
+--- @field mappedButtonKey any # GAMEPAD_MENU_RIGHT
+--- @field useDropShadow boolean # true
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L225)
+--- child of GuildItemSearchBox (created in template SearchBoxTemplate)
+--- @type SearchBoxTemplate_ClearButton
+GuildItemSearchBoxClearButton = {}
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L216)
+--- child of GuildItemSearchBox (created in template SearchBoxTemplate)
+--- @type Texture
+GuildItemSearchBoxSearchIcon = {}
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L806)
+--- child of GuildBankFrame
+--- @class GuildItemSearchBox : EditBox, BagSearchBoxTemplate
+GuildItemSearchBox = {}
+GuildItemSearchBox["instructionText"] = SEARCH -- inherited
+GuildItemSearchBox["clearButton"] = GuildItemSearchBoxClearButton -- inherited
+GuildItemSearchBox["searchIcon"] = GuildItemSearchBoxSearchIcon -- inherited
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L812)
+--- child of GuildBankFrame
+--- @class GuildBankFrame_searchIcon : Frame, InputIconTextureFrameTemplate
+--- @field mappedButtonKey any # GAMEPAD_MENU_LEFT
+--- @field useDropShadow boolean # true
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L195)
 --- child of GuildBankFrame
 --- @class GuildBankFrame_TabTitle : FontString, GameFontNormal
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L218)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L221)
 --- child of GuildBankFrame
 --- @class GuildBankFrame_LimitLabel : FontString, GameFontNormalSmall
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L225)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L228)
 --- child of GuildBankFrame
 --- @class GuildBankFrame_ErrorMessage : FontString, GameFontNormal
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L232)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L235)
 --- child of GuildBankFrame
 --- @class GuildBankFrameBottomLeftOuter : Texture
 GuildBankFrameBottomLeftOuter = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L239)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L242)
 --- child of GuildBankFrame
 --- @class GuildBankFrameBottomRightOuter : Texture
 GuildBankFrameBottomRightOuter = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L246)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L249)
 --- child of GuildBankFrame
 --- @class GuildBankFrameTopRightOuter : Texture
 GuildBankFrameTopRightOuter = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L253)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L256)
 --- child of GuildBankFrame
 --- @class GuildBankFrameTopLeftOuter : Texture
 GuildBankFrameTopLeftOuter = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L260)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L263)
 --- child of GuildBankFrame
 --- @class GuildBankFrameLeftOuter : Texture
 GuildBankFrameLeftOuter = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L266)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L269)
 --- child of GuildBankFrame
 --- @class GuildBankFrameRightOuter : Texture
 GuildBankFrameRightOuter = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L272)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L275)
 --- child of GuildBankFrame
 --- @class GuildBankFrameTopOuter : Texture
 GuildBankFrameTopOuter = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L278)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L281)
 --- child of GuildBankFrame
 --- @class GuildBankFrameBottomOuter : Texture
 GuildBankFrameBottomOuter = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L284)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L287)
 --- child of GuildBankFrame
 --- @class GuildBankFrameBottomLeftInner : Texture
 GuildBankFrameBottomLeftInner = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L291)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L294)
 --- child of GuildBankFrame
 --- @class GuildBankFrameBottomRightInner : Texture
 GuildBankFrameBottomRightInner = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L298)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L301)
 --- child of GuildBankFrame
 --- @class GuildBankFrameTopRightInner : Texture
 GuildBankFrameTopRightInner = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L305)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L308)
 --- child of GuildBankFrame
 --- @class GuildBankFrameTopLeftInner : Texture
 GuildBankFrameTopLeftInner = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L312)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L315)
 --- child of GuildBankFrame
 --- @class GuildBankFrameLeftInner : Texture
 GuildBankFrameLeftInner = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L318)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L321)
 --- child of GuildBankFrame
 --- @class GuildBankFrameRightInner : Texture
 GuildBankFrameRightInner = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L324)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L327)
 --- child of GuildBankFrame
 --- @class GuildBankFrameTopInner : Texture
 GuildBankFrameTopInner = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L330)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L333)
 --- child of GuildBankFrame
 --- @class GuildBankFrameBottomInner : Texture
 GuildBankFrameBottomInner = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L164)
---- @class GuildBankFrame : Frame, BasicFrameTemplate, GuildBankFrameMixin
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L166)
+--- @class GuildBankFrame : Frame, BasicFrameTemplate, FocusFramesInterfaceTemplate, GuildBankFrameMixin
 --- @field Emblem GuildBankFrame_Emblem
 --- @field Column1 GuildBankFrame_Column1
 --- @field Column2 GuildBankFrame_Column2
@@ -589,9 +624,13 @@ GuildBankFrameBottomInner = {}
 --- @field WithdrawMoneyFrame GuildBankWithdrawMoneyFrame
 --- @field DepositButton GuildBankFrame_DepositButton
 --- @field WithdrawButton GuildBankFrame_WithdrawButton
+--- @field TabIndicators GuildBankFrame_TabIndicators
 --- @field BuyInfo GuildBankFrame_BuyInfo
 --- @field Log GuildBankFrame_Log
 --- @field Info GuildBankInfo
+--- @field tabDropdown GuildBankFrame_tabDropdown
+--- @field dropdownIcon GuildBankFrame_dropdownIcon
+--- @field searchIcon GuildBankFrame_searchIcon
 --- @field TabTitleBG Texture
 --- @field TabTitleBGLeft Texture
 --- @field TabTitleBGRight Texture
@@ -605,34 +644,16 @@ GuildBankFrameBottomInner = {}
 --- @field RedMarbleBG Texture
 --- @field BlackBG Texture
 --- @field Columns table<number, GuildBankFrame_Column1 | GuildBankFrame_Column2 | GuildBankFrame_Column3 | GuildBankFrame_Column4 | GuildBankFrame_Column5 | GuildBankFrame_Column6 | GuildBankFrame_Column7>
---- @field Tabs table<number, GuildBankFrameTab1 | GuildBankFrameTab2 | GuildBankFrameTab3 | GuildBankFrameTab4>
 --- @field BankTabs table<number, GuildBankTab1 | GuildBankTab2 | GuildBankTab3 | GuildBankTab4 | GuildBankTab5 | GuildBankTab6 | GuildBankTab7 | GuildBankTab8>
 GuildBankFrame = {}
 GuildBankFrame["MoneyFrame"] = GuildBankMoneyFrame
 GuildBankFrame["WithdrawMoneyFrame"] = GuildBankWithdrawMoneyFrame
 GuildBankFrame["Info"] = GuildBankInfo
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L798)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L831)
 --- @class GuildBankPopupFrame : Frame, IconSelectorPopupFrameTemplate, GuildBankPopupFrameMixin
 --- @field editBoxHeaderText any # GUILDBANK_POPUP_TEXT
 GuildBankPopupFrame = {}
 GuildBankPopupFrame["editBoxHeaderText"] = GUILDBANK_POPUP_TEXT
 GuildBankPopupFrame["layoutType"] = "DialogFrameTemplate" -- inherited
-
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L225)
---- child of GuildItemSearchBox (created in template SearchBoxTemplate)
---- @type SearchBoxTemplate_ClearButton
-GuildItemSearchBoxClearButton = {}
-
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L216)
---- child of GuildItemSearchBox (created in template SearchBoxTemplate)
---- @type Texture
-GuildItemSearchBoxSearchIcon = {}
-
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GuildBankUI/Mainline/Blizzard_GuildBankUI.xml#L807)
---- @class GuildItemSearchBox : EditBox, BagSearchBoxTemplate
-GuildItemSearchBox = {}
-GuildItemSearchBox["instructionText"] = SEARCH -- inherited
-GuildItemSearchBox["clearButton"] = GuildItemSearchBoxClearButton -- inherited
-GuildItemSearchBox["searchIcon"] = GuildItemSearchBoxSearchIcon -- inherited
 

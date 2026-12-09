@@ -16,7 +16,7 @@ function ExternalEventURLMinimapButtonMixin:ApplyEffectStyle() end
 --- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Minimap/Shared/ExternalEventURLMinimapButton.lua#L41)
 function ExternalEventURLMinimapButtonMixin:OnLoad() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Minimap/Shared/ExternalEventURLMinimapButton.lua#L55)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Minimap/Shared/ExternalEventURLMinimapButton.lua#L53)
 function ExternalEventURLMinimapButtonMixin:OnShow() end
 
 --- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Minimap/Shared/ExternalEventURLMinimapButton.lua#L59)

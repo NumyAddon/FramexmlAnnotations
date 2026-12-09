@@ -7,17 +7,17 @@ ToolWindowOwnerMixin = {}
 --- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/ToolWindowOwnerMixin.lua#L3)
 function ToolWindowOwnerMixin:MoveToNewWindow(title, width, height, minWidth, minHeight, topMost) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/ToolWindowOwnerMixin.lua#L61)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/ToolWindowOwnerMixin.lua#L64)
 function ToolWindowOwnerMixin:SetMinSize(minWidth, minHeight) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/ToolWindowOwnerMixin.lua#L72)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/ToolWindowOwnerMixin.lua#L75)
 function ToolWindowOwnerMixin:SetWindowFocus() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/ToolWindowOwnerMixin.lua#L81)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/ToolWindowOwnerMixin.lua#L84)
 function ToolWindowOwnerMixin:IsTopmost() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/ToolWindowOwnerMixin.lua#L90)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/ToolWindowOwnerMixin.lua#L93)
 function ToolWindowOwnerMixin:SetTopmost(topmost) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/ToolWindowOwnerMixin.lua#L99)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/ToolWindowOwnerMixin.lua#L102)
 function ToolWindowOwnerMixin:MoveToMainWindow() end

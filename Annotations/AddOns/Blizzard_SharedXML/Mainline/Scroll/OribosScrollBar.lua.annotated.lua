@@ -7,5 +7,5 @@ OribosScrollBarButtonScriptsMixin = CreateFromMixins(ButtonStateBehaviorMixin)
 --- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Mainline/Scroll/OribosScrollBar.lua#L3)
 function OribosScrollBarButtonScriptsMixin:OnLoad() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Mainline/Scroll/OribosScrollBar.lua#L9)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Mainline/Scroll/OribosScrollBar.lua#L7)
 function OribosScrollBarButtonScriptsMixin:OnButtonStateChanged() end

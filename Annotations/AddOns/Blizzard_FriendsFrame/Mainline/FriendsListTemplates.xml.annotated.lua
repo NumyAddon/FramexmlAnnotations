@@ -47,40 +47,44 @@
 --- @field Cooldown FriendsListSocialCardRAFSummonButtonTemplate_Cooldown
 --- @field ActionIcon Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FriendsFrame/Mainline/FriendsListTemplates.xml#L117)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FriendsFrame/Mainline/FriendsListTemplates.xml#L115)
 --- child of FriendsListSocialCardTemplate
 --- @class FriendsListSocialCardTemplate_PresenceHolder : Frame, SocialCardPresenceHolderTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FriendsFrame/Mainline/FriendsListTemplates.xml#L121)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FriendsFrame/Mainline/FriendsListTemplates.xml#L119)
 --- child of FriendsListSocialCardTemplate
 --- @class FriendsListSocialCardTemplate_PartyButton : Button, FriendsListSocialCardPartyButtonTemplate
 --- @field smartNavigationIgnored boolean # true
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FriendsFrame/Mainline/FriendsListTemplates.xml#L134)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FriendsFrame/Mainline/FriendsListTemplates.xml#L132)
 --- child of FriendsListSocialCardTemplate
 --- @class FriendsListSocialCardTemplate_GameIconHolder : Frame, FriendsListSocialCardGameIconHolderTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FriendsFrame/Mainline/FriendsListTemplates.xml#L144)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FriendsFrame/Mainline/FriendsListTemplates.xml#L142)
 --- child of FriendsListSocialCardTemplate
 --- @class FriendsListSocialCardTemplate_StateDisplay : Frame, FriendsListSocialCardStateDisplayTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FriendsFrame/Mainline/FriendsListTemplates.xml#L153)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FriendsFrame/Mainline/FriendsListTemplates.xml#L151)
 --- child of FriendsListSocialCardTemplate
 --- @class FriendsListSocialCardTemplate_FriendName : FontString, UserScaledFontHeader
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FriendsFrame/Mainline/FriendsListTemplates.xml#L158)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FriendsFrame/Mainline/FriendsListTemplates.xml#L156)
 --- child of FriendsListSocialCardTemplate
 --- @class FriendsListSocialCardTemplate_Name : FontString, UserScaledFontBody
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FriendsFrame/Mainline/FriendsListTemplates.xml#L163)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FriendsFrame/Mainline/FriendsListTemplates.xml#L161)
 --- child of FriendsListSocialCardTemplate
 --- @class FriendsListSocialCardTemplate_Level : FontString, UserScaledFontBody
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FriendsFrame/Mainline/FriendsListTemplates.xml#L169)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FriendsFrame/Mainline/FriendsListTemplates.xml#L167)
 --- child of FriendsListSocialCardTemplate
 --- @class FriendsListSocialCardTemplate_Class : FontString, UserScaledFontBody
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FriendsFrame/Mainline/FriendsListTemplates.xml#L176)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FriendsFrame/Mainline/FriendsListTemplates.xml#L174)
+--- child of FriendsListSocialCardTemplate
+--- @class FriendsListSocialCardTemplate_CharacterRuleSetOrServer : FontString, UserScaledFontBody
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FriendsFrame/Mainline/FriendsListTemplates.xml#L177)
 --- child of FriendsListSocialCardTemplate
 --- @class FriendsListSocialCardTemplate_Location : FontString, UserScaledFontBody
 
@@ -88,8 +92,6 @@
 --- Template
 --- @class FriendsListSocialCardTemplate : Button, FriendsListSocialCardMixin
 --- @field baseHeight number # 70
---- @field useScaleWeightForHeight boolean # true
---- @field scaleWeight number # 0.6
 --- @field presenceHolderXOffset number # 3
 --- @field presenceHolderYOffset number # -4
 --- @field textHolderTopLeftXOffset number # -4
@@ -111,5 +113,6 @@
 --- @field Name FriendsListSocialCardTemplate_Name
 --- @field Level FriendsListSocialCardTemplate_Level
 --- @field Class FriendsListSocialCardTemplate_Class
+--- @field CharacterRuleSetOrServer FriendsListSocialCardTemplate_CharacterRuleSetOrServer
 --- @field Location FriendsListSocialCardTemplate_Location
 

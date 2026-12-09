@@ -4,7 +4,7 @@
  --- @class SettingsKeybindingSectionMixin : SettingsExpandableSectionMixin
 SettingsKeybindingSectionMixin = CreateFromMixins(SettingsExpandableSectionMixin)
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SettingsDefinitions_Frame/Keybindings.lua#L367)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SettingsDefinitions_Frame/Keybindings.lua#L369)
  --- @class SettingsKeybindingPrefaceMixin
 SettingsKeybindingPrefaceMixin = {}
 
@@ -17,14 +17,14 @@ function SettingsKeybindingSectionMixin:Init(initializer) end
 --- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SettingsDefinitions_Frame/Keybindings.lua#L94)
 function SettingsKeybindingSectionMixin:Release(initializer) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SettingsDefinitions_Frame/Keybindings.lua#L105)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SettingsDefinitions_Frame/Keybindings.lua#L107)
 function SettingsKeybindingSectionMixin:CalculateHeight() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SettingsDefinitions_Frame/Keybindings.lua#L110)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SettingsDefinitions_Frame/Keybindings.lua#L112)
 function SettingsKeybindingSectionMixin:OnExpandedChanged(expanded) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SettingsDefinitions_Frame/Keybindings.lua#L119)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SettingsDefinitions_Frame/Keybindings.lua#L121)
 function SettingsKeybindingSectionMixin:EvaluateVisibility(expanded) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SettingsDefinitions_Frame/Keybindings.lua#L369)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SettingsDefinitions_Frame/Keybindings.lua#L371)
 function SettingsKeybindingPrefaceMixin:Init(prefaceText) end

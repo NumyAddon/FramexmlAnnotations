@@ -1,6 +1,6 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L755)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L756)
  --- @class StableBeastMasterSecondaryPetButtonMixin : StableActivePetButtonTemplateMixin
 StableBeastMasterSecondaryPetButtonMixin = CreateFromMixins(StableActivePetButtonTemplateMixin)
 
@@ -44,35 +44,35 @@ StableSearchBoxMixin = {}
  --- @class StableActivePetButtonTemplateMixin
 StableActivePetButtonTemplateMixin = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L782)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L783)
  --- @class StablePetInfoMixin
 StablePetInfoMixin = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L797)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L798)
  --- @class StablePetTypeStringMixin
 StablePetTypeStringMixin = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L817)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L818)
  --- @class StabledPetListCategoryMixin
 StabledPetListCategoryMixin = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L833)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L834)
  --- @class StableStabledPetListMixin
 StableStabledPetListMixin = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L1089)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L1090)
  --- @class StableTutorialButtonMixin
 StableTutorialButtonMixin = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L1095)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L1096)
  --- @class StablePetAbilityMixin
 StablePetAbilityMixin = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L1136)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L1137)
  --- @class StablePetAbilitiesListMixin
 StablePetAbilitiesListMixin = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L1192)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L1193)
  --- @class StablePetSpecializationMixin
 StablePetSpecializationMixin = {}
 
@@ -199,125 +199,125 @@ function StableActivePetButtonTemplateMixin:SetDesaturated(desaturate) end
 --- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L611)
 function StableActivePetButtonTemplateMixin:SetPet(petData) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L624)
-function StableActivePetButtonTemplateMixin:IsEnabled() end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L625)
+function StableActivePetButtonTemplateMixin:IsSlotSupported() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L632)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L633)
 function StableActivePetButtonTemplateMixin:Reset() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L636)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L637)
 function StableActivePetButtonTemplateMixin:OnLoad() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L646)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L647)
 function StableActivePetButtonTemplateMixin:OnPetSelected(pet) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L651)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L652)
 function StableActivePetButtonTemplateMixin:OnHide() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L656)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L657)
 function StableActivePetButtonTemplateMixin:OnClick(mouseButton) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L677)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L678)
 function StableActivePetButtonTemplateMixin:RefreshTooltip() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L720)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L721)
 function StableActivePetButtonTemplateMixin:OnEnter() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L728)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L729)
 function StableActivePetButtonTemplateMixin:OnLeave() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L735)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L736)
 function StableActivePetButtonTemplateMixin:OnDragStart() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L741)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L742)
 function StableActivePetButtonTemplateMixin:OnReceiveDrag() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L745)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L746)
 function StableActivePetButtonTemplateMixin:TryAcceptPetSwap() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L757)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L758)
 function StableBeastMasterSecondaryPetButtonMixin:OnShow() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L763)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L764)
 function StableBeastMasterSecondaryPetButtonMixin:OnHide() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L767)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L768)
 function StableBeastMasterSecondaryPetButtonMixin:OnEvent(event, ...) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L773)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L774)
 function StableBeastMasterSecondaryPetButtonMixin:Refresh() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L784)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L785)
 function StablePetInfoMixin:SetPet(petData) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L799)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L800)
 function StablePetTypeStringMixin:GetPetInfoFrame() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L803)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L804)
 function StablePetTypeStringMixin:OnEnter() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L813)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L814)
 function StablePetTypeStringMixin:OnLeave() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L819)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L820)
 function StabledPetListCategoryMixin:OnEnter() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L823)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L824)
 function StabledPetListCategoryMixin:OnLeave() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L827)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L828)
 function StabledPetListCategoryMixin:SetCollapseState(collapsed) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L835)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L836)
 function StableStabledPetListMixin:OnLoad() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L893)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L894)
 function StableStabledPetListMixin:OnShow() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L899)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L900)
 function StableStabledPetListMixin:SetSortMode(sortMode) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L906)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L907)
 function StableStabledPetListMixin:ToggleShowExoticOnly() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L911)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L912)
 function StableStabledPetListMixin:SetSearchString(string) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L915)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L916)
 function StableStabledPetListMixin:Refresh() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L936)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L937)
 function StableStabledPetListMixin:BuildListCategories() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L974)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L975)
 function StableStabledPetListMixin:UpdateDisplayedPets() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L1035)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L1036)
 function StableStabledPetListMixin:PetPassesSearch(pet) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L1080)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L1081)
 function StableFrameMixin:ToggleHelpPlates() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L1091)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L1092)
 function StableTutorialButtonMixin:OnClick() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L1097)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L1098)
 function StablePetAbilityMixin:Initialize(spellID, specialization) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L1122)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L1123)
 function StablePetAbilityMixin:OnEnter() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L1132)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L1133)
 function StablePetAbilityMixin:OnLeave() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L1138)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L1139)
 function StablePetAbilitiesListMixin:OnLoad() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L1153)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L1154)
 function StablePetAbilitiesListMixin:OnPetSelected(pet) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L1194)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L1195)
 function StablePetSpecializationMixin:OnLoad() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L1206)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_StableUI/Standard/Blizzard_StableUI.lua#L1207)
 function StablePetSpecializationMixin:Refresh() end

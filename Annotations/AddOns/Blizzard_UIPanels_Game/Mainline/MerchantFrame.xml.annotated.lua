@@ -13,6 +13,7 @@
 --- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L86)
 --- child of MerchantItemTemplate
 --- @class MerchantItemTemplate_AltCurrencyFrame : Frame, SmallAlternateCurrencyFrameTemplate
+--- @field smartNavigationIgnored boolean # true
 
 --- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L18)
 --- child of MerchantItemTemplate
@@ -96,6 +97,7 @@ MerchantItem1AltCurrencyFrameItem3 = {}
 --- child of MerchantItem1 (created in template MerchantItemTemplate)
 --- @type MerchantItemTemplate_AltCurrencyFrame
 MerchantItem1AltCurrencyFrame = {}
+MerchantItem1AltCurrencyFrame["smartNavigationIgnored"] = true
 
 --- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L6)
 --- child of MerchantItem1 (created in template MerchantItemTemplate)
@@ -112,7 +114,7 @@ MerchantItem1NameFrame = {}
 --- @type MerchantItemTemplate_Name
 MerchantItem1Name = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L129)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L132)
 --- child of MerchantFrame
 --- @class MerchantItem1 : Frame, MerchantItemTemplate
 MerchantItem1 = {}
@@ -191,6 +193,7 @@ MerchantItem2AltCurrencyFrameItem3 = {}
 --- child of MerchantItem2 (created in template MerchantItemTemplate)
 --- @type MerchantItemTemplate_AltCurrencyFrame
 MerchantItem2AltCurrencyFrame = {}
+MerchantItem2AltCurrencyFrame["smartNavigationIgnored"] = true
 
 --- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L6)
 --- child of MerchantItem2 (created in template MerchantItemTemplate)
@@ -207,7 +210,7 @@ MerchantItem2NameFrame = {}
 --- @type MerchantItemTemplate_Name
 MerchantItem2Name = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L134)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L137)
 --- child of MerchantFrame
 --- @class MerchantItem2 : Frame, MerchantItemTemplate
 MerchantItem2 = {}
@@ -286,6 +289,7 @@ MerchantItem3AltCurrencyFrameItem3 = {}
 --- child of MerchantItem3 (created in template MerchantItemTemplate)
 --- @type MerchantItemTemplate_AltCurrencyFrame
 MerchantItem3AltCurrencyFrame = {}
+MerchantItem3AltCurrencyFrame["smartNavigationIgnored"] = true
 
 --- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L6)
 --- child of MerchantItem3 (created in template MerchantItemTemplate)
@@ -302,7 +306,7 @@ MerchantItem3NameFrame = {}
 --- @type MerchantItemTemplate_Name
 MerchantItem3Name = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L139)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L142)
 --- child of MerchantFrame
 --- @class MerchantItem3 : Frame, MerchantItemTemplate
 MerchantItem3 = {}
@@ -381,6 +385,7 @@ MerchantItem4AltCurrencyFrameItem3 = {}
 --- child of MerchantItem4 (created in template MerchantItemTemplate)
 --- @type MerchantItemTemplate_AltCurrencyFrame
 MerchantItem4AltCurrencyFrame = {}
+MerchantItem4AltCurrencyFrame["smartNavigationIgnored"] = true
 
 --- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L6)
 --- child of MerchantItem4 (created in template MerchantItemTemplate)
@@ -397,7 +402,7 @@ MerchantItem4NameFrame = {}
 --- @type MerchantItemTemplate_Name
 MerchantItem4Name = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L144)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L147)
 --- child of MerchantFrame
 --- @class MerchantItem4 : Frame, MerchantItemTemplate
 MerchantItem4 = {}
@@ -476,6 +481,7 @@ MerchantItem5AltCurrencyFrameItem3 = {}
 --- child of MerchantItem5 (created in template MerchantItemTemplate)
 --- @type MerchantItemTemplate_AltCurrencyFrame
 MerchantItem5AltCurrencyFrame = {}
+MerchantItem5AltCurrencyFrame["smartNavigationIgnored"] = true
 
 --- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L6)
 --- child of MerchantItem5 (created in template MerchantItemTemplate)
@@ -492,7 +498,7 @@ MerchantItem5NameFrame = {}
 --- @type MerchantItemTemplate_Name
 MerchantItem5Name = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L149)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L152)
 --- child of MerchantFrame
 --- @class MerchantItem5 : Frame, MerchantItemTemplate
 MerchantItem5 = {}
@@ -571,6 +577,7 @@ MerchantItem6AltCurrencyFrameItem3 = {}
 --- child of MerchantItem6 (created in template MerchantItemTemplate)
 --- @type MerchantItemTemplate_AltCurrencyFrame
 MerchantItem6AltCurrencyFrame = {}
+MerchantItem6AltCurrencyFrame["smartNavigationIgnored"] = true
 
 --- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L6)
 --- child of MerchantItem6 (created in template MerchantItemTemplate)
@@ -587,7 +594,7 @@ MerchantItem6NameFrame = {}
 --- @type MerchantItemTemplate_Name
 MerchantItem6Name = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L154)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L157)
 --- child of MerchantFrame
 --- @class MerchantItem6 : Frame, MerchantItemTemplate
 MerchantItem6 = {}
@@ -666,6 +673,7 @@ MerchantItem7AltCurrencyFrameItem3 = {}
 --- child of MerchantItem7 (created in template MerchantItemTemplate)
 --- @type MerchantItemTemplate_AltCurrencyFrame
 MerchantItem7AltCurrencyFrame = {}
+MerchantItem7AltCurrencyFrame["smartNavigationIgnored"] = true
 
 --- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L6)
 --- child of MerchantItem7 (created in template MerchantItemTemplate)
@@ -682,7 +690,7 @@ MerchantItem7NameFrame = {}
 --- @type MerchantItemTemplate_Name
 MerchantItem7Name = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L159)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L162)
 --- child of MerchantFrame
 --- @class MerchantItem7 : Frame, MerchantItemTemplate
 MerchantItem7 = {}
@@ -761,6 +769,7 @@ MerchantItem8AltCurrencyFrameItem3 = {}
 --- child of MerchantItem8 (created in template MerchantItemTemplate)
 --- @type MerchantItemTemplate_AltCurrencyFrame
 MerchantItem8AltCurrencyFrame = {}
+MerchantItem8AltCurrencyFrame["smartNavigationIgnored"] = true
 
 --- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L6)
 --- child of MerchantItem8 (created in template MerchantItemTemplate)
@@ -777,7 +786,7 @@ MerchantItem8NameFrame = {}
 --- @type MerchantItemTemplate_Name
 MerchantItem8Name = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L164)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L167)
 --- child of MerchantFrame
 --- @class MerchantItem8 : Frame, MerchantItemTemplate
 MerchantItem8 = {}
@@ -856,6 +865,7 @@ MerchantItem9AltCurrencyFrameItem3 = {}
 --- child of MerchantItem9 (created in template MerchantItemTemplate)
 --- @type MerchantItemTemplate_AltCurrencyFrame
 MerchantItem9AltCurrencyFrame = {}
+MerchantItem9AltCurrencyFrame["smartNavigationIgnored"] = true
 
 --- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L6)
 --- child of MerchantItem9 (created in template MerchantItemTemplate)
@@ -872,7 +882,7 @@ MerchantItem9NameFrame = {}
 --- @type MerchantItemTemplate_Name
 MerchantItem9Name = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L169)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L172)
 --- child of MerchantFrame
 --- @class MerchantItem9 : Frame, MerchantItemTemplate
 MerchantItem9 = {}
@@ -951,6 +961,7 @@ MerchantItem10AltCurrencyFrameItem3 = {}
 --- child of MerchantItem10 (created in template MerchantItemTemplate)
 --- @type MerchantItemTemplate_AltCurrencyFrame
 MerchantItem10AltCurrencyFrame = {}
+MerchantItem10AltCurrencyFrame["smartNavigationIgnored"] = true
 
 --- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L6)
 --- child of MerchantItem10 (created in template MerchantItemTemplate)
@@ -967,7 +978,7 @@ MerchantItem10NameFrame = {}
 --- @type MerchantItemTemplate_Name
 MerchantItem10Name = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L174)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L177)
 --- child of MerchantFrame
 --- @class MerchantItem10 : Frame, MerchantItemTemplate
 MerchantItem10 = {}
@@ -1046,6 +1057,7 @@ MerchantItem11AltCurrencyFrameItem3 = {}
 --- child of MerchantItem11 (created in template MerchantItemTemplate)
 --- @type MerchantItemTemplate_AltCurrencyFrame
 MerchantItem11AltCurrencyFrame = {}
+MerchantItem11AltCurrencyFrame["smartNavigationIgnored"] = true
 
 --- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L6)
 --- child of MerchantItem11 (created in template MerchantItemTemplate)
@@ -1062,7 +1074,7 @@ MerchantItem11NameFrame = {}
 --- @type MerchantItemTemplate_Name
 MerchantItem11Name = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L179)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L182)
 --- child of MerchantFrame
 --- @class MerchantItem11 : Frame, MerchantItemTemplate
 MerchantItem11 = {}
@@ -1141,6 +1153,7 @@ MerchantItem12AltCurrencyFrameItem3 = {}
 --- child of MerchantItem12 (created in template MerchantItemTemplate)
 --- @type MerchantItemTemplate_AltCurrencyFrame
 MerchantItem12AltCurrencyFrame = {}
+MerchantItem12AltCurrencyFrame["smartNavigationIgnored"] = true
 
 --- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L6)
 --- child of MerchantItem12 (created in template MerchantItemTemplate)
@@ -1157,7 +1170,7 @@ MerchantItem12NameFrame = {}
 --- @type MerchantItemTemplate_Name
 MerchantItem12Name = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L184)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L187)
 --- child of MerchantFrame
 --- @class MerchantItem12 : Frame, MerchantItemTemplate
 MerchantItem12 = {}
@@ -1165,48 +1178,48 @@ MerchantItem12["ItemButton"] = MerchantItem12ItemButton -- inherited
 MerchantItem12["SlotTexture"] = MerchantItem12SlotTexture -- inherited
 MerchantItem12["Name"] = MerchantItem12Name -- inherited
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L189)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L192)
 --- child of MerchantFrame
 --- @class MerchantPageTurnIndicatorLeft : Button, GamepadPrevPageButtonTemplate
 MerchantPageTurnIndicatorLeft = {}
 MerchantPageTurnIndicatorLeft["smartNavigationIgnored"] = true -- inherited
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L194)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L197)
 --- child of MerchantFrame
 --- @class MerchantPageTurnIndicatorRight : Button, GamepadNextPageButtonTemplate
 MerchantPageTurnIndicatorRight = {}
 MerchantPageTurnIndicatorRight["smartNavigationIgnored"] = true -- inherited
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L199)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L202)
 --- child of MerchantFrame
 --- @class MerchantSellAllJunkButton : Button
 --- @field Icon Texture
 MerchantSellAllJunkButton = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L232)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L235)
 --- child of MerchantFrame
 --- @class MerchantRepairAllButton : Button
 --- @field Icon Texture
 MerchantRepairAllButton = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L292)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L295)
 --- child of MerchantFrame
 --- @class MerchantRepairItemButton : Button
 --- @field Icon Texture
 MerchantRepairItemButton = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L324)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L327)
 --- child of MerchantFrame
 --- @class MerchantGuildBankRepairButton : Button
 --- @field Icon Texture
 MerchantGuildBankRepairButton = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L441)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L444)
 --- child of MerchantBuyBackItemItemButton
 --- @class MerchantBuyBackItemItemButton_UndoFrame : Frame
 --- @field Arrow Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L436)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L439)
 --- child of MerchantBuyBackItem
 --- @class MerchantBuyBackItemItemButton : ItemButton
 --- @field UndoFrame MerchantBuyBackItemItemButton_UndoFrame
@@ -1232,7 +1245,7 @@ MerchantBuyBackItemMoneyFrameGoldButton = {}
 --- @type Texture
 MerchantBuyBackItemMoneyFrameTrialErrorButton = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L482)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L485)
 --- child of MerchantBuyBackItem
 --- @class MerchantBuyBackItemMoneyFrame : Frame, SmallMoneyFrameTemplate
 MerchantBuyBackItemMoneyFrame = {}
@@ -1243,22 +1256,22 @@ MerchantBuyBackItemMoneyFrame["SilverButton"] = MerchantBuyBackItemMoneyFrameSil
 MerchantBuyBackItemMoneyFrame["GoldButton"] = MerchantBuyBackItemMoneyFrameGoldButton -- inherited
 MerchantBuyBackItemMoneyFrame["trialErrorButton"] = MerchantBuyBackItemMoneyFrameTrialErrorButton -- inherited
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L415)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L418)
 --- child of MerchantBuyBackItem
 --- @class MerchantBuyBackItemSlotTexture : Texture
 MerchantBuyBackItemSlotTexture = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L421)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L424)
 --- child of MerchantBuyBackItem
 --- @class MerchantBuyBackItemNameFrame : Texture
 MerchantBuyBackItemNameFrame = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L427)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L430)
 --- child of MerchantBuyBackItem
 --- @class MerchantBuyBackItemName : FontString, GameFontNormalSmall
 MerchantBuyBackItemName = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L408)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L411)
 --- child of MerchantFrame
 --- @class MerchantBuyBackItem : Frame
 --- @field ItemButton MerchantBuyBackItemItemButton
@@ -1269,7 +1282,7 @@ MerchantBuyBackItem["ItemButton"] = MerchantBuyBackItemItemButton
 MerchantBuyBackItem["SlotTexture"] = MerchantBuyBackItemSlotTexture
 MerchantBuyBackItem["Name"] = MerchantBuyBackItemName
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L495)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L498)
 --- child of MerchantFrame
 --- @class MerchantExtraCurrencyInset : Frame, InsetFrameTemplate
 MerchantExtraCurrencyInset = {}
@@ -1290,12 +1303,12 @@ MerchantExtraCurrencyBgRight = {}
 --- @type Texture
 MerchantExtraCurrencyBgMiddle = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L501)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L504)
 --- child of MerchantFrame
 --- @class MerchantExtraCurrencyBg : Frame, ThinGoldEdgeTemplate
 MerchantExtraCurrencyBg = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L508)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L511)
 --- child of MerchantFrame
 --- @class MerchantMoneyInset : Frame, InsetFrameTemplate
 MerchantMoneyInset = {}
@@ -1316,7 +1329,7 @@ MerchantMoneyBgRight = {}
 --- @type Texture
 MerchantMoneyBgMiddle = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L514)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L517)
 --- child of MerchantFrame
 --- @class MerchantMoneyBg : Frame, ThinGoldEdgeTemplate
 MerchantMoneyBg = {}
@@ -1341,7 +1354,7 @@ MerchantMoneyFrameGoldButton = {}
 --- @type Texture
 MerchantMoneyFrameTrialErrorButton = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L521)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L524)
 --- child of MerchantFrame
 --- @class MerchantMoneyFrame : Frame, SmallMoneyFrameTemplate
 MerchantMoneyFrame = {}
@@ -1352,27 +1365,27 @@ MerchantMoneyFrame["SilverButton"] = MerchantMoneyFrameSilverButton -- inherited
 MerchantMoneyFrame["GoldButton"] = MerchantMoneyFrameGoldButton -- inherited
 MerchantMoneyFrame["trialErrorButton"] = MerchantMoneyFrameTrialErrorButton -- inherited
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L526)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L529)
 --- child of MerchantFrame
 --- @class MerchantPrevPageButton : Button
 MerchantPrevPageButton = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L554)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L557)
 --- child of MerchantFrame
 --- @class MerchantNextPageButton : Button
 MerchantNextPageButton = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L582)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L585)
 --- child of MerchantFrame
 --- @class MerchantFrameTab1 : Button, PanelTabButtonTemplate
 MerchantFrameTab1 = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L598)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L601)
 --- child of MerchantFrame
 --- @class MerchantFrameTab2 : Button, PanelTabButtonTemplate
 MerchantFrameTab2 = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L614)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L617)
 --- child of MerchantFrame
 --- @class MerchantFrame_FilterDropdown : DropdownButton, WowStyle1DropdownTemplate
 
@@ -1392,29 +1405,29 @@ MerchantFrameTabIndicatorsRightTabButton["offset"] = 1
 MerchantFrameTabIndicatorsRightTabButton["useDropShadow"] = true -- inherited
 MerchantFrameTabIndicatorsRightTabButton["smartNavigationIgnored"] = true -- inherited
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L619)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L622)
 --- child of MerchantFrame
 --- @class MerchantFrameTabIndicators : Frame, GamepadTabIndicatorsTemplate
 MerchantFrameTabIndicators = {}
 MerchantFrameTabIndicators["LeftTabButton"] = MerchantFrameTabIndicatorsLeftTabButton -- inherited
 MerchantFrameTabIndicators["RightTabButton"] = MerchantFrameTabIndicatorsRightTabButton -- inherited
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L97)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L100)
 --- child of MerchantFrame
 --- @class MerchantFramePortrait : Texture
 MerchantFramePortrait = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L103)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L106)
 --- child of MerchantFrame
 --- @class BuybackBG : Texture
 BuybackBG = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L112)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L115)
 --- child of MerchantFrame
 --- @class MerchantPageText : FontString, GameFontNormal
 MerchantPageText = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L120)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L123)
 --- child of MerchantFrame
 --- @class MerchantFrameBottomLeftBorder : Texture
 MerchantFrameBottomLeftBorder = {}
@@ -1435,7 +1448,7 @@ MerchantFrameCloseButton = {}
 --- @type Texture
 MerchantFrameBg = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L93)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/MerchantFrame.xml#L96)
 --- @class MerchantFrame : Frame, ButtonFrameTemplate
 --- @field FilterDropdown MerchantFrame_FilterDropdown
 --- @field TabIndicators MerchantFrameTabIndicators

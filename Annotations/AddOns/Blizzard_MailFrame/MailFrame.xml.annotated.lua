@@ -656,7 +656,7 @@ SendMailMoneyGoldRight = {}
 --- @type Texture
 SendMailMoneyGoldMiddle = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_MailFrame/MailFrame.xml#L79)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_MailFrame/MailFrame.xml#L78)
 --- child of SendMailMoney (created in template MoneyInputFrameTemplate)
 --- @type MoneyInputFrameTemplate_Gold
 SendMailMoneyGold = {}
@@ -685,7 +685,7 @@ SendMailMoneySilverRight = {}
 --- @type Texture
 SendMailMoneySilverMiddle = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_MailFrame/MailFrame.xml#L96)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_MailFrame/MailFrame.xml#L95)
 --- child of SendMailMoney (created in template MoneyInputFrameTemplate)
 --- @type MoneyInputFrameTemplate_Silver
 SendMailMoneySilver = {}
@@ -712,7 +712,7 @@ SendMailMoneyCopperRight = {}
 --- @type Texture
 SendMailMoneyCopperMiddle = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_MailFrame/MailFrame.xml#L111)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_MailFrame/MailFrame.xml#L110)
 --- child of SendMailMoney (created in template MoneyInputFrameTemplate)
 --- @type MoneyInputFrameTemplate_Copper
 SendMailMoneyCopper = {}

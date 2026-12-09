@@ -12,7 +12,7 @@ ObjectPoolBaseMixin = {}
  --- @class PoolCollectionBaseMixin
 PoolCollectionBaseMixin = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXMLBase/Pools.lua#L637)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXMLBase/Pools.lua#L685)
  --- @class FramePoolCollectionConverterMixin
 FramePoolCollectionConverterMixin = {}
 
@@ -58,11 +58,11 @@ function PoolCollectionBaseMixin:GetOrCreatePoolWithArgs(args) end
 --- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXMLBase/Pools.lua#L366)
 function PoolCollectionBaseMixin:Dump() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXMLBase/Pools.lua#L643)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXMLBase/Pools.lua#L691)
 function FramePoolCollectionConverterMixin:CreatePoolKeyFromPoolArgs(args) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXMLBase/Pools.lua#L647)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXMLBase/Pools.lua#L695)
 function FramePoolCollectionConverterMixin:GetOrCreatePool(...) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXMLBase/Pools.lua#L652)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXMLBase/Pools.lua#L700)
 function FramePoolCollectionConverterMixin:CreatePool(...) end

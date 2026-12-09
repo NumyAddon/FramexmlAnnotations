@@ -1402,10 +1402,13 @@ function EditModeGroupFinderSystemMixin:UpdateSystemSettingSize() end
 function EditModeGroupFinderSystemMixin:UpdateSystemSetting(setting, entireSystemUpdate) end
 
 --- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_EditMode/Shared/EditModeSystemTemplates.lua#L4156)
+function EditModeLossOfControlSystemMixin:ApplySystemAnchor() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_EditMode/Shared/EditModeSystemTemplates.lua#L4170)
 function EditModeLossOfControlSystemMixin:OnEditModeExit() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_EditMode/Shared/EditModeSystemTemplates.lua#L4163)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_EditMode/Shared/EditModeSystemTemplates.lua#L4177)
 function EditModeLossOfControlSystemMixin:UpdateSystemSettingSize() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_EditMode/Shared/EditModeSystemTemplates.lua#L4167)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_EditMode/Shared/EditModeSystemTemplates.lua#L4181)
 function EditModeLossOfControlSystemMixin:UpdateSystemSetting(setting, entireSystemUpdate) end

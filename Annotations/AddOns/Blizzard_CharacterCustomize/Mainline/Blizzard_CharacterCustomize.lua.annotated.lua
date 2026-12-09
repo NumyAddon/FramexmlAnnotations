@@ -28,7 +28,7 @@ CharCustomizeBodyTypeButtonMixin = CreateFromMixins(CustomizationMaskedButtonMix
  --- @class CharCustomizeAlteredFormsDropdownMixin : ButtonStateBehaviorMixin, DropdownSelectionTextMixin
 CharCustomizeAlteredFormsDropdownMixin = CreateFromMixins(ButtonStateBehaviorMixin, DropdownSelectionTextMixin)
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.lua#L281)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.lua#L280)
  --- @class CharCustomizeMixin : CustomizationFrameBaseMixin
 CharCustomizeMixin = CreateFromMixins(CustomizationFrameBaseMixin)
 
@@ -109,110 +109,110 @@ function CharCustomizeAlteredFormDropdownItemMixin:SetBaseTextColor() end
 --- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.lua#L213)
 function CharCustomizeAlteredFormsDropdownMixin:OnLoad() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.lua#L243)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.lua#L242)
 function CharCustomizeAlteredFormsDropdownMixin:OnEnter() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.lua#L249)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.lua#L248)
 function CharCustomizeAlteredFormsDropdownMixin:OnLeave() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.lua#L255)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.lua#L254)
 function CharCustomizeAlteredFormsDropdownMixin:OnMenuOpened(menu) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.lua#L260)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.lua#L259)
 function CharCustomizeAlteredFormsDropdownMixin:OnMenuClosed(menu, closeReason) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.lua#L265)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.lua#L264)
 function CharCustomizeAlteredFormsDropdownMixin:UpdateArrow() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.lua#L271)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.lua#L270)
 function CharCustomizeAlteredFormsDropdownMixin:SetIconAtlas(atlasStr) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.lua#L275)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.lua#L274)
 function CharCustomizeAlteredFormsDropdownMixin:SetCount(count) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.lua#L283)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.lua#L282)
 function CharCustomizeMixin:OnLoad() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.lua#L298)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.lua#L297)
 function CharCustomizeMixin:OnShow() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.lua#L302)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.lua#L301)
 function CharCustomizeMixin:OnHide() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.lua#L307)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.lua#L306)
 function CharCustomizeMixin:GetAlteredFormsButtonPool() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.lua#L315)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.lua#L314)
 function CharCustomizeMixin:UpdateAlteredForms() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.lua#L323)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.lua#L322)
 function CharCustomizeMixin:UpdateAlteredFormButtons() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.lua#L353)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.lua#L352)
 function CharCustomizeMixin:SetAlteredFormsUseDropdown(useDropdown) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.lua#L359)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.lua#L358)
 function CharCustomizeMixin:UpdateAlteredFormsDropdown() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.lua#L430)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.lua#L429)
 function CharCustomizeMixin:GetAlteredFormsUnsafeLeftSpace() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.lua#L434)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.lua#L433)
 function CharCustomizeMixin:UpdateAlteredFormsMaxWidth() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.lua#L446)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.lua#L445)
 function CharCustomizeMixin:SetSelectedData(selectedRaceData, selectedSexID, viewingAlteredForm) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.lua#L454)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.lua#L453)
 function CharCustomizeMixin:SetViewingAlteredForm(viewingAlteredForm) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.lua#L469)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.lua#L468)
 function CharCustomizeMixin:ClearViewingShapeshiftForm() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.lua#L474)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.lua#L473)
 function CharCustomizeMixin:SetViewingShapeshiftForm(formID) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.lua#L481)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.lua#L480)
 function CharCustomizeMixin:ClearViewingChrModel() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.lua#L487)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.lua#L486)
 function CharCustomizeMixin:SetViewingChrModel(chrModelID) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.lua#L495)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.lua#L494)
 function CharCustomizeMixin:SetCharacterSex(sexID) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.lua#L499)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.lua#L498)
 function CharCustomizeMixin:GetFirstValidCategory() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.lua#L520)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.lua#L519)
 function CharCustomizeMixin:GetCategoryPool(categoryData) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.lua#L529)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.lua#L528)
 function CharCustomizeMixin:ProcessCategory(categoryData, interactingOption, optionsToSetup) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.lua#L548)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.lua#L547)
 function CharCustomizeMixin:UpdateOptionButtons(forceReset) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.lua#L562)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.lua#L561)
 function CharCustomizeMixin:UpdateOptionsContainer() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.lua#L578)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.lua#L577)
 function CharCustomizeMixin:UpdateCategoriesContainer() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.lua#L593)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.lua#L592)
 function CharCustomizeMixin:UpdateModelDressState() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.lua#L598)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.lua#L597)
 function CharCustomizeMixin:SetSelectedCategory(categoryData, keepState) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.lua#L619)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.lua#L618)
 function CharCustomizeMixin:SetSelectedSubcategory(categoryData, keepState) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.lua#L627)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.lua#L626)
 function CharCustomizeMixin:IsSelectedCategory(categoryData) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.lua#L646)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.lua#L645)
 function CharCustomizeMixin:UpdateZoomButtonStates() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.lua#L651)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CharacterCustomize/Mainline/Blizzard_CharacterCustomize.lua#L650)
 function CharCustomizeMixin:OnOptionButtonsUpdated() end

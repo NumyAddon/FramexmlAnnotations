@@ -93,6 +93,27 @@
 --- @field inactiveAtlas string # icon_buffreorder
 --- @field tooltipText any # COOLDOWN_VIEWER_SETTINGS_TAB_GROUP_AURAS
 
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/CooldownViewerSettings.xml#L14)
+--- child of CooldownViewerSettings_TabIndicators (created in template GamepadTabIndicatorsTemplate)
+--- @type GamepadTabIndicatorsTemplate_LeftTabButton
+CooldownViewerSettingsLeftTabButton = {}
+CooldownViewerSettingsLeftTabButton["offset"] = -1
+CooldownViewerSettingsLeftTabButton["useDropShadow"] = true -- inherited
+CooldownViewerSettingsLeftTabButton["smartNavigationIgnored"] = true -- inherited
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/CooldownViewerSettings.xml#L19)
+--- child of CooldownViewerSettings_TabIndicators (created in template GamepadTabIndicatorsTemplate)
+--- @type GamepadTabIndicatorsTemplate_RightTabButton
+CooldownViewerSettingsRightTabButton = {}
+CooldownViewerSettingsRightTabButton["offset"] = 1
+CooldownViewerSettingsRightTabButton["useDropShadow"] = true -- inherited
+CooldownViewerSettingsRightTabButton["smartNavigationIgnored"] = true -- inherited
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/CooldownViewerSettings.xml#L203)
+--- child of CooldownViewerSettings
+--- @class CooldownViewerSettings_TabIndicators : Frame, GamepadTabIndicatorsTemplate
+--- @field isVertical boolean # true
+
 --- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/CooldownViewerSettings.xml#L225)
 --- child of CooldownViewerSettings_SearchBox (created in template SearchBoxTemplate)
 --- @type SearchBoxTemplate_ClearButton
@@ -103,26 +124,27 @@ CooldownViewerSettingsClearButton = {}
 --- @type Texture
 CooldownViewerSettingsSearchIcon = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/CooldownViewerSettings.xml#L203)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/CooldownViewerSettings.xml#L208)
 --- child of CooldownViewerSettings
 --- @class CooldownViewerSettings_SearchBox : EditBox, SearchBoxTemplate, CooldownViewerSettingsSearchBoxMixin
 --- @field instructionText any # COOLDOWN_VIEWER_SETTINGS_SEARCH_INSTRUCTIONS
+--- @field smartNavigationIgnored boolean # true
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/CooldownViewerSettings.xml#L219)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/CooldownViewerSettings.xml#L225)
 --- child of CooldownViewerSettings
 --- @class CooldownViewerSettings_SettingsDropdown : DropdownButton, UIPanelIconDropdownButtonTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/CooldownViewerSettings.xml#L242)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/CooldownViewerSettings.xml#L248)
 --- child of CooldownViewerSettings_CooldownScroll_Content
 --- @class CooldownViewerSettings_CooldownScroll_Content_ReorderMarker : Frame, CooldownViewerSettingsReorderMarkerMixin
 --- @field Texture Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/CooldownViewerSettings.xml#L236)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/CooldownViewerSettings.xml#L242)
 --- child of CooldownViewerSettings_CooldownScroll
 --- @class CooldownViewerSettings_CooldownScroll_Content : Frame, CooldownViewerSettingsContentMixin
 --- @field ReorderMarker CooldownViewerSettings_CooldownScroll_Content_ReorderMarker
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/CooldownViewerSettings.xml#L224)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/CooldownViewerSettings.xml#L230)
 --- child of CooldownViewerSettings
 --- @class CooldownViewerSettings_CooldownScroll : ScrollFrame, ScrollFrameTemplate
 --- @field scrollBarHideIfUnscrollable boolean # false
@@ -131,17 +153,18 @@ CooldownViewerSettingsSearchIcon = {}
 --- @field scrollBarBottomY number # 0
 --- @field Content CooldownViewerSettings_CooldownScroll_Content
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/CooldownViewerSettings.xml#L259)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/CooldownViewerSettings.xml#L265)
 --- child of CooldownViewerSettings
 --- @class CooldownViewerSettings_GroupBuffFilter : Frame, GroupBuffFilterTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/CooldownViewerSettings.xml#L265)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/CooldownViewerSettings.xml#L271)
 --- child of CooldownViewerSettings
 --- @class CooldownViewerSettings_LayoutDropdown : DropdownButton, WowStyle1DropdownTemplate
 --- @field menuPoint string # BOTTOMLEFT
 --- @field menuRelativePoint string # TOPLEFT
+--- @field smartNavigationIgnored boolean # true
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/CooldownViewerSettings.xml#L274)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/CooldownViewerSettings.xml#L281)
 --- child of CooldownViewerSettings
 --- @class CooldownViewerSettings_UndoButton : Button, UIPanelButtonNoTooltipTemplate, UIButtonTemplate
 --- @field tooltipTitle any # COOLDOWN_VIEWER_SETTINGS_BUTTON_REVERT_CHANGES_TOOLTIP
@@ -168,6 +191,7 @@ CooldownViewerSettingsBg = {}
 --- @field SpellsTab CooldownViewerSettings_SpellsTab
 --- @field AurasTab CooldownViewerSettings_AurasTab
 --- @field GroupBuffsTab CooldownViewerSettings_GroupBuffsTab
+--- @field TabIndicators CooldownViewerSettings_TabIndicators
 --- @field SearchBox CooldownViewerSettings_SearchBox
 --- @field SettingsDropdown CooldownViewerSettings_SettingsDropdown
 --- @field CooldownScroll CooldownViewerSettings_CooldownScroll

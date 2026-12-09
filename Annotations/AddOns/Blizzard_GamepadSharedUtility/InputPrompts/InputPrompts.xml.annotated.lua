@@ -9,62 +9,35 @@
 --- @class InputPromptTextTemplate : Frame
 --- @field FontString InputPromptTextTemplate_FontString
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GamepadSharedUtility/InputPrompts/InputPrompts.xml#L18)
---- child of InputPromptOneIconTemplate
---- @class InputPromptOneIconTemplate_InputIcon1 : Frame, InputIconTextureFrameTemplate
-
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GamepadSharedUtility/InputPrompts/InputPrompts.xml#L15)
---- Template
---- @class InputPromptOneIconTemplate : Frame, InputPromptMixin
---- @field InputIcon1 InputPromptOneIconTemplate_InputIcon1
---- @field InputIcons table<number, InputPromptOneIconTemplate_InputIcon1>
-
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GamepadSharedUtility/InputPrompts/InputPrompts.xml#L33)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GamepadSharedUtility/InputPrompts/InputPrompts.xml#L17)
 --- child of InputPromptOneIconWithTextTemplate
 --- @class InputPromptOneIconWithTextTemplate_InputIcon1 : Frame, InputIconTextureFrameTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GamepadSharedUtility/InputPrompts/InputPrompts.xml#L38)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GamepadSharedUtility/InputPrompts/InputPrompts.xml#L22)
 --- child of InputPromptOneIconWithTextTemplate
 --- @class InputPromptOneIconWithTextTemplate_ControlDescText : Frame, InputPromptTextTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GamepadSharedUtility/InputPrompts/InputPrompts.xml#L30)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GamepadSharedUtility/InputPrompts/InputPrompts.xml#L14)
 --- Template
 --- @class InputPromptOneIconWithTextTemplate : Frame, InputPromptMixin
 --- @field InputIcon1 InputPromptOneIconWithTextTemplate_InputIcon1
 --- @field ControlDescText InputPromptOneIconWithTextTemplate_ControlDescText
 --- @field InputIcons table<number, InputPromptOneIconWithTextTemplate_InputIcon1>
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GamepadSharedUtility/InputPrompts/InputPrompts.xml#L53)
---- child of InputPromptOneIconWithDividerTemplate
---- @class InputPromptOneIconWithDividerTemplate_InputIcon1 : Frame, InputIconTextureFrameTemplate
-
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GamepadSharedUtility/InputPrompts/InputPrompts.xml#L58)
---- child of InputPromptOneIconWithDividerTemplate
---- @class InputPromptOneIconWithDividerTemplate_IconDivider1 : Frame, InputIconTextureFrameTemplate
---- @field mappedButtonKey any # GAMEPAD_PROMPT_DIVIDER_PLUS
-
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GamepadSharedUtility/InputPrompts/InputPrompts.xml#L50)
---- Template
---- @class InputPromptOneIconWithDividerTemplate : Frame, InputPromptMixin
---- @field InputIcon1 InputPromptOneIconWithDividerTemplate_InputIcon1
---- @field IconDivider1 InputPromptOneIconWithDividerTemplate_IconDivider1
---- @field InputIcons table<number, InputPromptOneIconWithDividerTemplate_InputIcon1>
---- @field IconDividers table<number, InputPromptOneIconWithDividerTemplate_IconDivider1>
-
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GamepadSharedUtility/InputPrompts/InputPrompts.xml#L77)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GamepadSharedUtility/InputPrompts/InputPrompts.xml#L37)
 --- child of InputPromptTwoIconTemplate
 --- @class InputPromptTwoIconTemplate_InputIcon1 : Frame, InputIconTextureFrameTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GamepadSharedUtility/InputPrompts/InputPrompts.xml#L82)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GamepadSharedUtility/InputPrompts/InputPrompts.xml#L42)
 --- child of InputPromptTwoIconTemplate
 --- @class InputPromptTwoIconTemplate_IconDivider1 : Frame, InputIconTextureFrameTemplate
 --- @field mappedButtonKey any # GAMEPAD_PROMPT_DIVIDER_PLUS
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GamepadSharedUtility/InputPrompts/InputPrompts.xml#L91)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GamepadSharedUtility/InputPrompts/InputPrompts.xml#L51)
 --- child of InputPromptTwoIconTemplate
 --- @class InputPromptTwoIconTemplate_InputIcon2 : Frame, InputIconTextureFrameTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GamepadSharedUtility/InputPrompts/InputPrompts.xml#L74)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GamepadSharedUtility/InputPrompts/InputPrompts.xml#L34)
 --- Template
 --- @class InputPromptTwoIconTemplate : Frame, InputPromptMixin
 --- @field InputIcon1 InputPromptTwoIconTemplate_InputIcon1
@@ -73,24 +46,49 @@
 --- @field InputIcons table<number, InputPromptTwoIconTemplate_InputIcon1 | InputPromptTwoIconTemplate_InputIcon2>
 --- @field IconDividers table<number, InputPromptTwoIconTemplate_IconDivider1>
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GamepadSharedUtility/InputPrompts/InputPrompts.xml#L106)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GamepadSharedUtility/InputPrompts/InputPrompts.xml#L66)
+--- child of InputPromptTwoIconWithTextDividerTemplate
+--- @class InputPromptTwoIconWithTextDividerTemplate_InputIcon1 : Frame, InputIconTextureFrameTemplate
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GamepadSharedUtility/InputPrompts/InputPrompts.xml#L71)
+--- child of InputPromptTwoIconWithTextDividerTemplate
+--- @class InputPromptTwoIconWithTextDividerTemplate_TextDivider : Frame, InputPromptTextTemplate
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GamepadSharedUtility/InputPrompts/InputPrompts.xml#L76)
+--- child of InputPromptTwoIconWithTextDividerTemplate
+--- @class InputPromptTwoIconWithTextDividerTemplate_InputIcon2 : Frame, InputIconTextureFrameTemplate
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GamepadSharedUtility/InputPrompts/InputPrompts.xml#L81)
+--- child of InputPromptTwoIconWithTextDividerTemplate
+--- @class InputPromptTwoIconWithTextDividerTemplate_ControlDescText : Frame, InputPromptTextTemplate
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GamepadSharedUtility/InputPrompts/InputPrompts.xml#L63)
+--- Template
+--- @class InputPromptTwoIconWithTextDividerTemplate : Frame, InputPromptMixin
+--- @field InputIcon1 InputPromptTwoIconWithTextDividerTemplate_InputIcon1
+--- @field TextDivider InputPromptTwoIconWithTextDividerTemplate_TextDivider
+--- @field InputIcon2 InputPromptTwoIconWithTextDividerTemplate_InputIcon2
+--- @field ControlDescText InputPromptTwoIconWithTextDividerTemplate_ControlDescText
+--- @field InputIcons table<number, InputPromptTwoIconWithTextDividerTemplate_InputIcon1 | InputPromptTwoIconWithTextDividerTemplate_InputIcon2>
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GamepadSharedUtility/InputPrompts/InputPrompts.xml#L96)
 --- child of InputPromptTwoIconWithTextTemplate
 --- @class InputPromptTwoIconWithTextTemplate_InputIcon1 : Frame, InputIconTextureFrameTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GamepadSharedUtility/InputPrompts/InputPrompts.xml#L111)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GamepadSharedUtility/InputPrompts/InputPrompts.xml#L101)
 --- child of InputPromptTwoIconWithTextTemplate
 --- @class InputPromptTwoIconWithTextTemplate_IconDivider1 : Frame, InputIconTextureFrameTemplate
 --- @field mappedButtonKey any # GAMEPAD_PROMPT_DIVIDER_PLUS
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GamepadSharedUtility/InputPrompts/InputPrompts.xml#L120)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GamepadSharedUtility/InputPrompts/InputPrompts.xml#L110)
 --- child of InputPromptTwoIconWithTextTemplate
 --- @class InputPromptTwoIconWithTextTemplate_InputIcon2 : Frame, InputIconTextureFrameTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GamepadSharedUtility/InputPrompts/InputPrompts.xml#L125)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GamepadSharedUtility/InputPrompts/InputPrompts.xml#L115)
 --- child of InputPromptTwoIconWithTextTemplate
 --- @class InputPromptTwoIconWithTextTemplate_ControlDescText : Frame, InputPromptTextTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GamepadSharedUtility/InputPrompts/InputPrompts.xml#L103)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GamepadSharedUtility/InputPrompts/InputPrompts.xml#L93)
 --- Template
 --- @class InputPromptTwoIconWithTextTemplate : Frame, InputPromptMixin
 --- @field InputIcon1 InputPromptTwoIconWithTextTemplate_InputIcon1
@@ -100,29 +98,29 @@
 --- @field InputIcons table<number, InputPromptTwoIconWithTextTemplate_InputIcon1 | InputPromptTwoIconWithTextTemplate_InputIcon2>
 --- @field IconDividers table<number, InputPromptTwoIconWithTextTemplate_IconDivider1>
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GamepadSharedUtility/InputPrompts/InputPrompts.xml#L140)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GamepadSharedUtility/InputPrompts/InputPrompts.xml#L130)
 --- child of InputPromptThreeIconTemplate
 --- @class InputPromptThreeIconTemplate_InputIcon1 : Frame, InputIconTextureFrameTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GamepadSharedUtility/InputPrompts/InputPrompts.xml#L145)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GamepadSharedUtility/InputPrompts/InputPrompts.xml#L135)
 --- child of InputPromptThreeIconTemplate
 --- @class InputPromptThreeIconTemplate_IconDivider1 : Frame, InputIconTextureFrameTemplate
 --- @field mappedButtonKey any # GAMEPAD_PROMPT_DIVIDER_PLUS
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GamepadSharedUtility/InputPrompts/InputPrompts.xml#L154)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GamepadSharedUtility/InputPrompts/InputPrompts.xml#L144)
 --- child of InputPromptThreeIconTemplate
 --- @class InputPromptThreeIconTemplate_InputIcon2 : Frame, InputIconTextureFrameTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GamepadSharedUtility/InputPrompts/InputPrompts.xml#L159)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GamepadSharedUtility/InputPrompts/InputPrompts.xml#L149)
 --- child of InputPromptThreeIconTemplate
 --- @class InputPromptThreeIconTemplate_IconDivider2 : Frame, InputIconTextureFrameTemplate
 --- @field mappedButtonKey any # GAMEPAD_PROMPT_DIVIDER_PLUS
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GamepadSharedUtility/InputPrompts/InputPrompts.xml#L168)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GamepadSharedUtility/InputPrompts/InputPrompts.xml#L158)
 --- child of InputPromptThreeIconTemplate
 --- @class InputPromptThreeIconTemplate_InputIcon3 : Frame, InputIconTextureFrameTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GamepadSharedUtility/InputPrompts/InputPrompts.xml#L137)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GamepadSharedUtility/InputPrompts/InputPrompts.xml#L127)
 --- Template
 --- @class InputPromptThreeIconTemplate : Frame, InputPromptMixin
 --- @field InputIcon1 InputPromptThreeIconTemplate_InputIcon1

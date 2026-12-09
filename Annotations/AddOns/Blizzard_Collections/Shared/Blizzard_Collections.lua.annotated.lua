@@ -17,23 +17,23 @@ CollectionsJournalMixin =
 --- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Collections/Shared/Blizzard_Collections.lua#L89)
 function CollectionsJournalMixin:GetPageTitleText(tabID) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Collections/Shared/Blizzard_Collections.lua#L152)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Collections/Shared/Blizzard_Collections.lua#L172)
 function CollectionsJournalMixin:SetupTabs() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Collections/Shared/Blizzard_Collections.lua#L155)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Collections/Shared/Blizzard_Collections.lua#L175)
 function CollectionsJournalMixin:RegisterForTransitions() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Collections/Shared/Blizzard_Collections.lua#L161)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Collections/Shared/Blizzard_Collections.lua#L181)
 function CollectionsJournalMixin:SetupGamepad() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Collections/Shared/Blizzard_Collections.lua#L165)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Collections/Shared/Blizzard_Collections.lua#L185)
 function CollectionsJournalMixin:InitializeGamepad() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Collections/Shared/Blizzard_Collections.lua#L182)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Collections/Shared/Blizzard_Collections.lua#L202)
 function CollectionsJournalMixin:UpdateTabFocus(selectedID) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Collections/Shared/Blizzard_Collections.lua#L192)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Collections/Shared/Blizzard_Collections.lua#L212)
 function CollectionsJournalMixin:FocusGamepad() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Collections/Shared/Blizzard_Collections.lua#L205)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Collections/Shared/Blizzard_Collections.lua#L225)
 function CollectionsJournalMixin:UnfocusGamepad() end

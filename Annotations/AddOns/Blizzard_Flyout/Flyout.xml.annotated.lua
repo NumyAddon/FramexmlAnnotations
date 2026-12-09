@@ -16,18 +16,18 @@
 --- @field BorderShadow Texture
 --- @field Arrow Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Flyout/Flyout.xml#L42)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Flyout/Flyout.xml#L43)
 --- child of FlyoutPopupTemplate
 --- @class FlyoutPopupTemplate_Background : Frame
 --- @field ignoreInlayout boolean # true
 --- @field BorderArt Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Flyout/Flyout.xml#L40)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Flyout/Flyout.xml#L41)
 --- Template
 --- @class FlyoutPopupTemplate : Frame, FlyoutPopupMixin
 --- @field Background FlyoutPopupTemplate_Background
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Flyout/Flyout.xml#L63)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_Flyout/Flyout.xml#L64)
 --- Template
 --- @class FlyoutPopupButtonTemplate : Frame, FlyoutPopupButtonMixin
 

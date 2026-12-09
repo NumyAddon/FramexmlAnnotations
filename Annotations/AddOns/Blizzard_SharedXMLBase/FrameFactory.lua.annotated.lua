@@ -11,16 +11,16 @@ function FrameFactoryMixin:Init() end
 function FrameFactoryMixin:CreateFramePoolCollection() end
 
 --- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXMLBase/FrameFactory.lua#L12)
-function FrameFactoryMixin:Create(parent, frameTemplateOrFrameType, resetterFunc) end
+function FrameFactoryMixin:Create(parent, frameTemplateOrFrameType, resetterFunc, hidden) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXMLBase/FrameFactory.lua#L42)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXMLBase/FrameFactory.lua#L43)
 function FrameFactoryMixin:GetTemplateInfoCache() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXMLBase/FrameFactory.lua#L46)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXMLBase/FrameFactory.lua#L47)
 function FrameFactoryMixin:GetNumActive() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXMLBase/FrameFactory.lua#L50)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXMLBase/FrameFactory.lua#L51)
 function FrameFactoryMixin:ReleaseAll() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXMLBase/FrameFactory.lua#L54)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXMLBase/FrameFactory.lua#L55)
 function FrameFactoryMixin:Release(frame) end

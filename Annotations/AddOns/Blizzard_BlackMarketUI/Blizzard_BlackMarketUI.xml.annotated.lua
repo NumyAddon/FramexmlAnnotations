@@ -341,7 +341,7 @@ BlackMarketBidPriceGoldRight = {}
 --- @type Texture
 BlackMarketBidPriceGoldMiddle = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_BlackMarketUI/Blizzard_BlackMarketUI.xml#L79)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_BlackMarketUI/Blizzard_BlackMarketUI.xml#L78)
 --- child of BlackMarketBidPrice (created in template MoneyInputFrameTemplate)
 --- @type MoneyInputFrameTemplate_Gold
 BlackMarketBidPriceGold = {}
@@ -370,7 +370,7 @@ BlackMarketBidPriceSilverRight = {}
 --- @type Texture
 BlackMarketBidPriceSilverMiddle = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_BlackMarketUI/Blizzard_BlackMarketUI.xml#L96)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_BlackMarketUI/Blizzard_BlackMarketUI.xml#L95)
 --- child of BlackMarketBidPrice (created in template MoneyInputFrameTemplate)
 --- @type MoneyInputFrameTemplate_Silver
 BlackMarketBidPriceSilver = {}
@@ -397,7 +397,7 @@ BlackMarketBidPriceCopperRight = {}
 --- @type Texture
 BlackMarketBidPriceCopperMiddle = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_BlackMarketUI/Blizzard_BlackMarketUI.xml#L111)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_BlackMarketUI/Blizzard_BlackMarketUI.xml#L110)
 --- child of BlackMarketBidPrice (created in template MoneyInputFrameTemplate)
 --- @type MoneyInputFrameTemplate_Copper
 BlackMarketBidPriceCopper = {}

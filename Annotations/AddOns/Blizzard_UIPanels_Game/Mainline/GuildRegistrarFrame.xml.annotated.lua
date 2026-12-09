@@ -21,7 +21,7 @@ GuildRegistrarFrameGoodbyeButton = {}
 GuildRegistrarFrameGoodbyeButton["fitTextCanWidthDecrease"] = true -- inherited
 GuildRegistrarFrameGoodbyeButton["fitTextWidthPadding"] = 40 -- inherited
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/GuildRegistrarFrame.xml#L135)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/GuildRegistrarFrame.xml#L113)
 --- child of GuildRegistrarButton1 (created in template QuestTitleButtonTemplate)
 --- @type Texture
 GuildRegistrarButton1QuestIcon = {}
@@ -32,7 +32,7 @@ GuildRegistrarButton1QuestIcon = {}
 GuildRegistrarButton1 = {}
 GuildRegistrarButton1["Icon"] = GuildRegistrarButton1QuestIcon -- inherited
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/GuildRegistrarFrame.xml#L135)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/GuildRegistrarFrame.xml#L113)
 --- child of GuildRegistrarButton2 (created in template QuestTitleButtonTemplate)
 --- @type Texture
 GuildRegistrarButton2QuestIcon = {}

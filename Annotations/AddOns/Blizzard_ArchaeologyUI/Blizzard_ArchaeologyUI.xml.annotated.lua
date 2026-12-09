@@ -41,41 +41,41 @@
 --- @class ArchaeologyFrameRaceFilter : DropdownButton, WowStyle1DropdownTemplate
 ArchaeologyFrameRaceFilter = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L281)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L282)
 --- child of ArchaeologyFrameRankBar
 --- @class ArchaeologyFrameRankBarSkillRank : FontString, TextStatusBarText
 ArchaeologyFrameRankBarSkillRank = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L287)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L288)
 --- child of ArchaeologyFrameRankBar
 --- @class ArchaeologyFrameRankBarBorder : Texture
 ArchaeologyFrameRankBarBorder = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L295)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L296)
 --- child of ArchaeologyFrameRankBar
 --- @class ArchaeologyFrameRankBarBackground : Texture
 ArchaeologyFrameRankBarBackground = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L274)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L275)
 --- child of ArchaeologyFrame
 --- @class ArchaeologyFrameRankBar : StatusBar
 --- @field text ArchaeologyFrameRankBarSkillRank
 ArchaeologyFrameRankBar = {}
 ArchaeologyFrameRankBar["text"] = ArchaeologyFrameRankBarSkillRank
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L324)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L325)
 --- child of ArchaeologyFrameSummarytButton
 --- @class ArchaeologyFrameSummarytButtonFactionIcon : Texture
 ArchaeologyFrameSummarytButtonFactionIcon = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L317)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L318)
 --- child of ArchaeologyFrame
 --- @class ArchaeologyFrameSummarytButton : Button
 --- @field factionIcon ArchaeologyFrameSummarytButtonFactionIcon
 ArchaeologyFrameSummarytButton = {}
 ArchaeologyFrameSummarytButton["factionIcon"] = ArchaeologyFrameSummarytButtonFactionIcon
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L361)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L362)
 --- child of ArchaeologyFrame
 --- @class ArchaeologyFrameCompletedButton : Button
 ArchaeologyFrameCompletedButton = {}
@@ -85,7 +85,7 @@ ArchaeologyFrameCompletedButton = {}
 --- @type Texture
 ArchaeologyFrameSummaryPageRace1Glow = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L432)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L433)
 --- child of ArchaeologyFrameSummaryPage
 --- @class ArchaeologyFrameSummaryPageRace1 : Button, ArchaeologyRaceTemplate
 ArchaeologyFrameSummaryPageRace1 = {}
@@ -96,7 +96,7 @@ ArchaeologyFrameSummaryPageRace1["glow"] = ArchaeologyFrameSummaryPageRace1Glow 
 --- @type Texture
 ArchaeologyFrameSummaryPageRace2Glow = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L437)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L438)
 --- child of ArchaeologyFrameSummaryPage
 --- @class ArchaeologyFrameSummaryPageRace2 : Button, ArchaeologyRaceTemplate
 ArchaeologyFrameSummaryPageRace2 = {}
@@ -107,7 +107,7 @@ ArchaeologyFrameSummaryPageRace2["glow"] = ArchaeologyFrameSummaryPageRace2Glow 
 --- @type Texture
 ArchaeologyFrameSummaryPageRace3Glow = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L442)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L443)
 --- child of ArchaeologyFrameSummaryPage
 --- @class ArchaeologyFrameSummaryPageRace3 : Button, ArchaeologyRaceTemplate
 ArchaeologyFrameSummaryPageRace3 = {}
@@ -118,7 +118,7 @@ ArchaeologyFrameSummaryPageRace3["glow"] = ArchaeologyFrameSummaryPageRace3Glow 
 --- @type Texture
 ArchaeologyFrameSummaryPageRace4Glow = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L447)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L448)
 --- child of ArchaeologyFrameSummaryPage
 --- @class ArchaeologyFrameSummaryPageRace4 : Button, ArchaeologyRaceTemplate
 ArchaeologyFrameSummaryPageRace4 = {}
@@ -129,7 +129,7 @@ ArchaeologyFrameSummaryPageRace4["glow"] = ArchaeologyFrameSummaryPageRace4Glow 
 --- @type Texture
 ArchaeologyFrameSummaryPageRace5Glow = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L452)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L453)
 --- child of ArchaeologyFrameSummaryPage
 --- @class ArchaeologyFrameSummaryPageRace5 : Button, ArchaeologyRaceTemplate
 ArchaeologyFrameSummaryPageRace5 = {}
@@ -140,7 +140,7 @@ ArchaeologyFrameSummaryPageRace5["glow"] = ArchaeologyFrameSummaryPageRace5Glow 
 --- @type Texture
 ArchaeologyFrameSummaryPageRace6Glow = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L457)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L458)
 --- child of ArchaeologyFrameSummaryPage
 --- @class ArchaeologyFrameSummaryPageRace6 : Button, ArchaeologyRaceTemplate
 ArchaeologyFrameSummaryPageRace6 = {}
@@ -151,7 +151,7 @@ ArchaeologyFrameSummaryPageRace6["glow"] = ArchaeologyFrameSummaryPageRace6Glow 
 --- @type Texture
 ArchaeologyFrameSummaryPageRace7Glow = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L462)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L463)
 --- child of ArchaeologyFrameSummaryPage
 --- @class ArchaeologyFrameSummaryPageRace7 : Button, ArchaeologyRaceTemplate
 ArchaeologyFrameSummaryPageRace7 = {}
@@ -162,7 +162,7 @@ ArchaeologyFrameSummaryPageRace7["glow"] = ArchaeologyFrameSummaryPageRace7Glow 
 --- @type Texture
 ArchaeologyFrameSummaryPageRace8Glow = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L467)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L468)
 --- child of ArchaeologyFrameSummaryPage
 --- @class ArchaeologyFrameSummaryPageRace8 : Button, ArchaeologyRaceTemplate
 ArchaeologyFrameSummaryPageRace8 = {}
@@ -173,7 +173,7 @@ ArchaeologyFrameSummaryPageRace8["glow"] = ArchaeologyFrameSummaryPageRace8Glow 
 --- @type Texture
 ArchaeologyFrameSummaryPageRace9Glow = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L472)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L473)
 --- child of ArchaeologyFrameSummaryPage
 --- @class ArchaeologyFrameSummaryPageRace9 : Button, ArchaeologyRaceTemplate
 ArchaeologyFrameSummaryPageRace9 = {}
@@ -184,7 +184,7 @@ ArchaeologyFrameSummaryPageRace9["glow"] = ArchaeologyFrameSummaryPageRace9Glow 
 --- @type Texture
 ArchaeologyFrameSummaryPageRace10Glow = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L477)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L478)
 --- child of ArchaeologyFrameSummaryPage
 --- @class ArchaeologyFrameSummaryPageRace10 : Button, ArchaeologyRaceTemplate
 ArchaeologyFrameSummaryPageRace10 = {}
@@ -195,7 +195,7 @@ ArchaeologyFrameSummaryPageRace10["glow"] = ArchaeologyFrameSummaryPageRace10Glo
 --- @type Texture
 ArchaeologyFrameSummaryPageRace11Glow = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L482)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L483)
 --- child of ArchaeologyFrameSummaryPage
 --- @class ArchaeologyFrameSummaryPageRace11 : Button, ArchaeologyRaceTemplate
 ArchaeologyFrameSummaryPageRace11 = {}
@@ -206,7 +206,7 @@ ArchaeologyFrameSummaryPageRace11["glow"] = ArchaeologyFrameSummaryPageRace11Glo
 --- @type Texture
 ArchaeologyFrameSummaryPageRace12Glow = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L487)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L488)
 --- child of ArchaeologyFrameSummaryPage
 --- @class ArchaeologyFrameSummaryPageRace12 : Button, ArchaeologyRaceTemplate
 ArchaeologyFrameSummaryPageRace12 = {}
@@ -217,7 +217,7 @@ ArchaeologyFrameSummaryPageRace12["glow"] = ArchaeologyFrameSummaryPageRace12Glo
 --- @type Texture
 ArchaeologyFrameSummaryPagePrevPageButtonIcon = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L492)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L493)
 --- child of ArchaeologyFrameSummaryPage
 --- @class ArchaeologyFrameSummaryPagePrevPageButton : Button, UIPanelSquareButton
 ArchaeologyFrameSummaryPagePrevPageButton = {}
@@ -228,23 +228,23 @@ ArchaeologyFrameSummaryPagePrevPageButton["icon"] = ArchaeologyFrameSummaryPageP
 --- @type Texture
 ArchaeologyFrameSummaryPageNextPageButtonIcon = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L505)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L506)
 --- child of ArchaeologyFrameSummaryPage
 --- @class ArchaeologyFrameSummaryPageNextPageButton : Button, UIPanelSquareButton
 ArchaeologyFrameSummaryPageNextPageButton = {}
 ArchaeologyFrameSummaryPageNextPageButton["icon"] = ArchaeologyFrameSummaryPageNextPageButtonIcon -- inherited
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L402)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L403)
 --- child of ArchaeologyFrameSummaryPage
 --- @class ArchaeologyFrameSummaryPageTitle : FontString, SystemFont_Med1
 ArchaeologyFrameSummaryPageTitle = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L422)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L423)
 --- child of ArchaeologyFrameSummaryPage
 --- @class ArchaeologyFrameSummaryPagePageText : FontString, GameFontBlack
 ArchaeologyFrameSummaryPagePageText = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L395)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L396)
 --- child of ArchaeologyFrame
 --- @class ArchaeologyFrameSummaryPage : Frame
 --- @field race1 ArchaeologyFrameSummaryPageRace1
@@ -304,7 +304,7 @@ ArchaeologyFrameCompletedPageArtifact1ArtifactName = {}
 --- @type ArchaeologyArtifactTemplate_ArtifactSubText
 ArchaeologyFrameCompletedPageArtifact1ArtifactSubText = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L607)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L608)
 --- child of ArchaeologyFrameCompletedPage
 --- @class ArchaeologyFrameCompletedPageArtifact1 : Button, ArchaeologyArtifactTemplate
 ArchaeologyFrameCompletedPageArtifact1 = {}
@@ -338,7 +338,7 @@ ArchaeologyFrameCompletedPageArtifact3ArtifactName = {}
 --- @type ArchaeologyArtifactTemplate_ArtifactSubText
 ArchaeologyFrameCompletedPageArtifact3ArtifactSubText = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L612)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L613)
 --- child of ArchaeologyFrameCompletedPage
 --- @class ArchaeologyFrameCompletedPageArtifact3 : Button, ArchaeologyArtifactTemplate
 ArchaeologyFrameCompletedPageArtifact3 = {}
@@ -372,7 +372,7 @@ ArchaeologyFrameCompletedPageArtifact5ArtifactName = {}
 --- @type ArchaeologyArtifactTemplate_ArtifactSubText
 ArchaeologyFrameCompletedPageArtifact5ArtifactSubText = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L617)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L618)
 --- child of ArchaeologyFrameCompletedPage
 --- @class ArchaeologyFrameCompletedPageArtifact5 : Button, ArchaeologyArtifactTemplate
 ArchaeologyFrameCompletedPageArtifact5 = {}
@@ -406,7 +406,7 @@ ArchaeologyFrameCompletedPageArtifact7ArtifactName = {}
 --- @type ArchaeologyArtifactTemplate_ArtifactSubText
 ArchaeologyFrameCompletedPageArtifact7ArtifactSubText = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L622)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L623)
 --- child of ArchaeologyFrameCompletedPage
 --- @class ArchaeologyFrameCompletedPageArtifact7 : Button, ArchaeologyArtifactTemplate
 ArchaeologyFrameCompletedPageArtifact7 = {}
@@ -440,7 +440,7 @@ ArchaeologyFrameCompletedPageArtifact9ArtifactName = {}
 --- @type ArchaeologyArtifactTemplate_ArtifactSubText
 ArchaeologyFrameCompletedPageArtifact9ArtifactSubText = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L627)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L628)
 --- child of ArchaeologyFrameCompletedPage
 --- @class ArchaeologyFrameCompletedPageArtifact9 : Button, ArchaeologyArtifactTemplate
 ArchaeologyFrameCompletedPageArtifact9 = {}
@@ -474,7 +474,7 @@ ArchaeologyFrameCompletedPageArtifact11ArtifactName = {}
 --- @type ArchaeologyArtifactTemplate_ArtifactSubText
 ArchaeologyFrameCompletedPageArtifact11ArtifactSubText = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L632)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L633)
 --- child of ArchaeologyFrameCompletedPage
 --- @class ArchaeologyFrameCompletedPageArtifact11 : Button, ArchaeologyArtifactTemplate
 ArchaeologyFrameCompletedPageArtifact11 = {}
@@ -508,7 +508,7 @@ ArchaeologyFrameCompletedPageArtifact2ArtifactName = {}
 --- @type ArchaeologyArtifactTemplate_ArtifactSubText
 ArchaeologyFrameCompletedPageArtifact2ArtifactSubText = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L637)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L638)
 --- child of ArchaeologyFrameCompletedPage
 --- @class ArchaeologyFrameCompletedPageArtifact2 : Button, ArchaeologyArtifactTemplate
 ArchaeologyFrameCompletedPageArtifact2 = {}
@@ -542,7 +542,7 @@ ArchaeologyFrameCompletedPageArtifact4ArtifactName = {}
 --- @type ArchaeologyArtifactTemplate_ArtifactSubText
 ArchaeologyFrameCompletedPageArtifact4ArtifactSubText = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L642)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L643)
 --- child of ArchaeologyFrameCompletedPage
 --- @class ArchaeologyFrameCompletedPageArtifact4 : Button, ArchaeologyArtifactTemplate
 ArchaeologyFrameCompletedPageArtifact4 = {}
@@ -576,7 +576,7 @@ ArchaeologyFrameCompletedPageArtifact6ArtifactName = {}
 --- @type ArchaeologyArtifactTemplate_ArtifactSubText
 ArchaeologyFrameCompletedPageArtifact6ArtifactSubText = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L647)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L648)
 --- child of ArchaeologyFrameCompletedPage
 --- @class ArchaeologyFrameCompletedPageArtifact6 : Button, ArchaeologyArtifactTemplate
 ArchaeologyFrameCompletedPageArtifact6 = {}
@@ -610,7 +610,7 @@ ArchaeologyFrameCompletedPageArtifact8ArtifactName = {}
 --- @type ArchaeologyArtifactTemplate_ArtifactSubText
 ArchaeologyFrameCompletedPageArtifact8ArtifactSubText = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L652)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L653)
 --- child of ArchaeologyFrameCompletedPage
 --- @class ArchaeologyFrameCompletedPageArtifact8 : Button, ArchaeologyArtifactTemplate
 ArchaeologyFrameCompletedPageArtifact8 = {}
@@ -644,7 +644,7 @@ ArchaeologyFrameCompletedPageArtifact10ArtifactName = {}
 --- @type ArchaeologyArtifactTemplate_ArtifactSubText
 ArchaeologyFrameCompletedPageArtifact10ArtifactSubText = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L657)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L658)
 --- child of ArchaeologyFrameCompletedPage
 --- @class ArchaeologyFrameCompletedPageArtifact10 : Button, ArchaeologyArtifactTemplate
 ArchaeologyFrameCompletedPageArtifact10 = {}
@@ -678,7 +678,7 @@ ArchaeologyFrameCompletedPageArtifact12ArtifactName = {}
 --- @type ArchaeologyArtifactTemplate_ArtifactSubText
 ArchaeologyFrameCompletedPageArtifact12ArtifactSubText = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L662)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L663)
 --- child of ArchaeologyFrameCompletedPage
 --- @class ArchaeologyFrameCompletedPageArtifact12 : Button, ArchaeologyArtifactTemplate
 ArchaeologyFrameCompletedPageArtifact12 = {}
@@ -692,7 +692,7 @@ ArchaeologyFrameCompletedPageArtifact12["artifactSubText"] = ArchaeologyFrameCom
 --- @type Texture
 ArchaeologyFrameCompletedPagePrevPageButtonIcon = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L667)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L668)
 --- child of ArchaeologyFrameCompletedPage
 --- @class ArchaeologyFrameCompletedPagePrevPageButton : Button, UIPanelSquareButton
 ArchaeologyFrameCompletedPagePrevPageButton = {}
@@ -703,37 +703,37 @@ ArchaeologyFrameCompletedPagePrevPageButton["icon"] = ArchaeologyFrameCompletedP
 --- @type Texture
 ArchaeologyFrameCompletedPageNextPageButtonIcon = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L680)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L681)
 --- child of ArchaeologyFrameCompletedPage
 --- @class ArchaeologyFrameCompletedPageNextPageButton : Button, UIPanelSquareButton
 ArchaeologyFrameCompletedPageNextPageButton = {}
 ArchaeologyFrameCompletedPageNextPageButton["icon"] = ArchaeologyFrameCompletedPageNextPageButtonIcon -- inherited
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L527)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L528)
 --- child of ArchaeologyFrameCompletedPage
 --- @class ArchaeologyFrameCompletedPage_infoText : FontString, SystemFont_Med1
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L535)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L536)
 --- child of ArchaeologyFrameCompletedPage
 --- @class ArchaeologyFrameCompletedPageTitle : FontString, SystemFont_Med3
 ArchaeologyFrameCompletedPageTitle = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L556)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L557)
 --- child of ArchaeologyFrameCompletedPage
 --- @class ArchaeologyFrameCompletedPageTitleTop : FontString, SystemFont_Med1
 ArchaeologyFrameCompletedPageTitleTop = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L577)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L578)
 --- child of ArchaeologyFrameCompletedPage
 --- @class ArchaeologyFrameCompletedPageTitleMid : FontString, SystemFont_Med1
 ArchaeologyFrameCompletedPageTitleMid = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L597)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L598)
 --- child of ArchaeologyFrameCompletedPage
 --- @class ArchaeologyFrameCompletedPagePageText : FontString, GameFontBlack
 ArchaeologyFrameCompletedPagePageText = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L520)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L521)
 --- child of ArchaeologyFrame
 --- @class ArchaeologyFrameCompletedPage : Frame
 --- @field artifact1 ArchaeologyFrameCompletedPageArtifact1
@@ -781,7 +781,7 @@ ArchaeologyFrameCompletedPage["titleTop"] = ArchaeologyFrameCompletedPageTitleTo
 ArchaeologyFrameCompletedPage["titleMid"] = ArchaeologyFrameCompletedPageTitleMid
 ArchaeologyFrameCompletedPage["pageText"] = ArchaeologyFrameCompletedPagePageText
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L769)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L770)
 --- child of ArchaeologyFrameArtifactPage
 --- @class ArchaeologyFrameArtifactPageBackButton : Button, UIPanelButtonTemplate
 ArchaeologyFrameArtifactPageBackButton = {}
@@ -793,7 +793,7 @@ ArchaeologyFrameArtifactPageBackButton["fitTextWidthPadding"] = 40 -- inherited
 --- @type Texture
 ArchaeologyFrameArtifactPageSolveFrameKeystone1Icon = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L790)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L791)
 --- child of ArchaeologyFrameArtifactPageSolveFrame
 --- @class ArchaeologyFrameArtifactPageSolveFrameKeystone1 : Button, KeystoneTemplate
 ArchaeologyFrameArtifactPageSolveFrameKeystone1 = {}
@@ -804,7 +804,7 @@ ArchaeologyFrameArtifactPageSolveFrameKeystone1["icon"] = ArchaeologyFrameArtifa
 --- @type Texture
 ArchaeologyFrameArtifactPageSolveFrameKeystone2Icon = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L795)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L796)
 --- child of ArchaeologyFrameArtifactPageSolveFrame
 --- @class ArchaeologyFrameArtifactPageSolveFrameKeystone2 : Button, KeystoneTemplate
 ArchaeologyFrameArtifactPageSolveFrameKeystone2 = {}
@@ -815,7 +815,7 @@ ArchaeologyFrameArtifactPageSolveFrameKeystone2["icon"] = ArchaeologyFrameArtifa
 --- @type Texture
 ArchaeologyFrameArtifactPageSolveFrameKeystone3Icon = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L800)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L801)
 --- child of ArchaeologyFrameArtifactPageSolveFrame
 --- @class ArchaeologyFrameArtifactPageSolveFrameKeystone3 : Button, KeystoneTemplate
 ArchaeologyFrameArtifactPageSolveFrameKeystone3 = {}
@@ -826,37 +826,37 @@ ArchaeologyFrameArtifactPageSolveFrameKeystone3["icon"] = ArchaeologyFrameArtifa
 --- @type Texture
 ArchaeologyFrameArtifactPageSolveFrameKeystone4Icon = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L805)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L806)
 --- child of ArchaeologyFrameArtifactPageSolveFrame
 --- @class ArchaeologyFrameArtifactPageSolveFrameKeystone4 : Button, KeystoneTemplate
 ArchaeologyFrameArtifactPageSolveFrameKeystone4 = {}
 ArchaeologyFrameArtifactPageSolveFrameKeystone4["icon"] = ArchaeologyFrameArtifactPageSolveFrameKeystone4Icon -- inherited
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L810)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L811)
 --- child of ArchaeologyFrameArtifactPageSolveFrame
 --- @class ArchaeologyFrameArtifactPageSolveFrameSolveButton : Button, UIPanelButtonTemplate
 ArchaeologyFrameArtifactPageSolveFrameSolveButton = {}
 ArchaeologyFrameArtifactPageSolveFrameSolveButton["fitTextCanWidthDecrease"] = true -- inherited
 ArchaeologyFrameArtifactPageSolveFrameSolveButton["fitTextWidthPadding"] = 40 -- inherited
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L828)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L829)
 --- child of ArchaeologyFrameArtifactPageSolveFrameStatusBar
 --- @class ArchaeologyFrameArtifactPageSolveFrameStatusBarBarBG : Texture
 ArchaeologyFrameArtifactPageSolveFrameStatusBarBarBG = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L837)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L838)
 --- child of ArchaeologyFrameArtifactPageSolveFrameStatusBar
 --- @class ArchaeologyFrameArtifactPageSolveFrameStatusBarText : FontString, TextStatusBarText
 ArchaeologyFrameArtifactPageSolveFrameStatusBarText = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L821)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L822)
 --- child of ArchaeologyFrameArtifactPageSolveFrame
 --- @class ArchaeologyFrameArtifactPageSolveFrameStatusBar : StatusBar, TextStatusBar
 --- @field text ArchaeologyFrameArtifactPageSolveFrameStatusBarText
 ArchaeologyFrameArtifactPageSolveFrameStatusBar = {}
 ArchaeologyFrameArtifactPageSolveFrameStatusBar["text"] = ArchaeologyFrameArtifactPageSolveFrameStatusBarText
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L784)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L785)
 --- child of ArchaeologyFrameArtifactPage
 --- @class ArchaeologyFrameArtifactPageSolveFrame : Frame
 --- @field keystone1 ArchaeologyFrameArtifactPageSolveFrameKeystone1
@@ -873,19 +873,19 @@ ArchaeologyFrameArtifactPageSolveFrame["keystone4"] = ArchaeologyFrameArtifactPa
 ArchaeologyFrameArtifactPageSolveFrame["solveButton"] = ArchaeologyFrameArtifactPageSolveFrameSolveButton
 ArchaeologyFrameArtifactPageSolveFrame["statusBar"] = ArchaeologyFrameArtifactPageSolveFrameStatusBar
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L874)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L875)
 --- child of ArchaeologyFrameArtifactPageHistoryScrollChild
 --- @class ArchaeologyFrameArtifactPageHistoryScrollChildText : FontString, SystemFont_Med1
 ArchaeologyFrameArtifactPageHistoryScrollChildText = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L868)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L869)
 --- child of ArchaeologyFrameArtifactPageHistoryScroll
 --- @class ArchaeologyFrameArtifactPageHistoryScrollChild : Frame
 --- @field text ArchaeologyFrameArtifactPageHistoryScrollChildText
 ArchaeologyFrameArtifactPageHistoryScrollChild = {}
 ArchaeologyFrameArtifactPageHistoryScrollChild["text"] = ArchaeologyFrameArtifactPageHistoryScrollChildText
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L860)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L861)
 --- child of ArchaeologyFrameArtifactPage
 --- @class ArchaeologyFrameArtifactPageHistoryScroll : ScrollFrame, ScrollFrameTemplate
 --- @field scrollBarHideIfUnscrollable boolean # true
@@ -894,57 +894,57 @@ ArchaeologyFrameArtifactPageHistoryScroll = {}
 ArchaeologyFrameArtifactPageHistoryScroll["child"] = ArchaeologyFrameArtifactPageHistoryScrollChild
 ArchaeologyFrameArtifactPageHistoryScroll["scrollBarHideIfUnscrollable"] = true
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L898)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L899)
 --- child of ArchaeologyFrameArtifactPageFinishedGlow
 --- @class ArchaeologyFrameArtifactPageFinishedGlowFinishedGlow : Texture
 ArchaeologyFrameArtifactPageFinishedGlowFinishedGlow = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L887)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L888)
 --- child of ArchaeologyFrameArtifactPageFinishedGlow
 --- @class ArchaeologyFrameArtifactPageFinishedGlow_completeAnim : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L885)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L886)
 --- child of ArchaeologyFrameArtifactPage
 --- @class ArchaeologyFrameArtifactPageFinishedGlow : Frame
 --- @field completeAnim ArchaeologyFrameArtifactPageFinishedGlow_completeAnim
 ArchaeologyFrameArtifactPageFinishedGlow = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L702)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L703)
 --- child of ArchaeologyFrameArtifactPage
 --- @class ArchaeologyFrameArtifactPageHistoryTitle : FontString, SystemFont_Med3
 ArchaeologyFrameArtifactPageHistoryTitle = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L722)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L723)
 --- child of ArchaeologyFrameArtifactPage
 --- @class ArchaeologyFrameArtifactPageIcon : Texture
 ArchaeologyFrameArtifactPageIcon = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L728)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L729)
 --- child of ArchaeologyFrameArtifactPage
 --- @class ArchaeologyFrameArtifactPageArtifactName : FontString, GameFontNormalLarge
 ArchaeologyFrameArtifactPageArtifactName = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L734)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L735)
 --- child of ArchaeologyFrameArtifactPage
 --- @class ArchaeologyFrameArtifactPageArtifactSubText : FontString, GameFontNormal
 ArchaeologyFrameArtifactPageArtifactSubText = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L743)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L744)
 --- child of ArchaeologyFrameArtifactPage
 --- @class ArchaeologyFrameArtifactPageIconBG : Texture
 ArchaeologyFrameArtifactPageIconBG = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L752)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L753)
 --- child of ArchaeologyFrameArtifactPage
 --- @class ArchaeologyFrameArtifactPageRaceBG : Texture
 ArchaeologyFrameArtifactPageRaceBG = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L759)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L760)
 --- child of ArchaeologyFrameArtifactPage
 --- @class ArchaeologyFrameArtifactPageArtifactBG : Texture
 ArchaeologyFrameArtifactPageArtifactBG = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L695)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L696)
 --- child of ArchaeologyFrame
 --- @class ArchaeologyFrameArtifactPage : Frame
 --- @field backButton ArchaeologyFrameArtifactPageBackButton
@@ -969,41 +969,41 @@ ArchaeologyFrameArtifactPage["raceRarity"] = ArchaeologyFrameArtifactPageArtifac
 ArchaeologyFrameArtifactPage["raceBG"] = ArchaeologyFrameArtifactPageRaceBG
 ArchaeologyFrameArtifactPage["artifactBG"] = ArchaeologyFrameArtifactPageArtifactBG
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L905)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L906)
 --- child of ArchaeologyFrame
 --- @class ArchaeologyFrameInfoButton : Button, MainHelpPlateButton
 ArchaeologyFrameInfoButton = {}
 ArchaeologyFrameInfoButton["mainHelpPlateButtonTooltipText"] = MAIN_HELP_BUTTON_TOOLTIP -- inherited
 ArchaeologyFrameInfoButton["smartNavigationIgnored"] = true -- inherited
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L976)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L977)
 --- child of 
 --- @class ArchaeologyFrameHelpPageHelpScrollHelpText : FontString, SystemFont_Med1
 ArchaeologyFrameHelpPageHelpScrollHelpText = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L960)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L961)
 --- child of ArchaeologyFrameHelpPage
 --- @class ArchaeologyFrameHelpPageHelpScroll : ScrollFrame, ScrollFrameTemplate
 --- @field scrollBarHideIfUnscrollable boolean # true
 ArchaeologyFrameHelpPageHelpScroll = {}
 ArchaeologyFrameHelpPageHelpScroll["scrollBarHideIfUnscrollable"] = true
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L923)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L924)
 --- child of ArchaeologyFrameHelpPage
 --- @class ArchaeologyFrameHelpPageTitle : FontString, SystemFont_Med3
 ArchaeologyFrameHelpPageTitle = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L944)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L945)
 --- child of ArchaeologyFrameHelpPage
 --- @class ArchaeologyFrameHelpPageDigTex : Texture
 ArchaeologyFrameHelpPageDigTex = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L951)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L952)
 --- child of ArchaeologyFrameHelpPage
 --- @class ArchaeologyFrameHelpPageDigTitle : FontString, SystemFont_Med3
 ArchaeologyFrameHelpPageDigTitle = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L916)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ArchaeologyUI/Blizzard_ArchaeologyUI.xml#L917)
 --- child of ArchaeologyFrame
 --- @class ArchaeologyFrameHelpPage : Frame
 --- @field titleText ArchaeologyFrameHelpPageTitle

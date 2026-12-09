@@ -47,20 +47,20 @@ function ScaleControlFrameMixin:UpdateFill() end
 --- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TransformManipulator/Blizzard_ScaleControlFrame.lua#L159)
 function ScaleControlArrowButtonMixin:OnLoad() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TransformManipulator/Blizzard_ScaleControlFrame.lua#L167)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TransformManipulator/Blizzard_ScaleControlFrame.lua#L165)
 function ScaleControlArrowButtonMixin:OnButtonStateChanged() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TransformManipulator/Blizzard_ScaleControlFrame.lua#L172)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TransformManipulator/Blizzard_ScaleControlFrame.lua#L170)
 function ScaleControlArrowButtonMixin:SetHoverCallbacks(onEnterCallback, onLeaveCallback) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TransformManipulator/Blizzard_ScaleControlFrame.lua#L177)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TransformManipulator/Blizzard_ScaleControlFrame.lua#L175)
 function ScaleControlArrowButtonMixin:OnEnter() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TransformManipulator/Blizzard_ScaleControlFrame.lua#L184)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TransformManipulator/Blizzard_ScaleControlFrame.lua#L182)
 function ScaleControlArrowButtonMixin:OnLeave() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TransformManipulator/Blizzard_ScaleControlFrame.lua#L191)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TransformManipulator/Blizzard_ScaleControlFrame.lua#L189)
 function ScaleControlArrowButtonMixin:OnMouseDown() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TransformManipulator/Blizzard_ScaleControlFrame.lua#L197)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TransformManipulator/Blizzard_ScaleControlFrame.lua#L195)
 function ScaleControlArrowButtonMixin:OnMouseUp() end

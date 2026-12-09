@@ -245,7 +245,7 @@
 --- @class BankPanelPurchasePromptTemplate : Frame, BankPanelPromptTemplate, BankPanelPurchasePromptMixin
 --- @field TabCostFrame BankPanelPurchasePromptTemplate_TabCostFrame
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/BankFrameTemplates.xml#L592)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/BankFrameTemplates.xml#L587)
 --- child of BankItemButtonTemplate
 --- @class BankItemButtonTemplate_Cooldown : Cooldown, CooldownFrameTemplate
 
@@ -255,41 +255,24 @@
 --- @field Cooldown BankItemButtonTemplate_Cooldown
 --- @field Background Texture
 --- @field IconQuestTexture Texture
---- @field BagIndicator Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/BankFrameTemplates.xml#L610)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/BankFrameTemplates.xml#L605)
 --- child of BankPanelTemplate
 --- @class BankPanelTemplate_MoneyFrame : Frame, BankPanelMoneyFrameTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/BankFrameTemplates.xml#L616)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/BankFrameTemplates.xml#L611)
 --- child of BankPanelTemplate
 --- @class BankPanelTemplate_AutoSortButton : Button, BankAutoSortButtonTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/BankFrameTemplates.xml#L622)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/BankFrameTemplates.xml#L617)
 --- child of BankPanelTemplate
 --- @class BankPanelTemplate_NineSlice : Frame, NineSlicePanelTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/BankFrameTemplates.xml#L629)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/BankFrameTemplates.xml#L624)
 --- child of BankPanelTemplate
 --- @class BankPanelTemplate_EdgeShadows : Frame, BankPanelEdgeShadowTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/BankFrameTemplates.xml#L636)
---- child of BankPanelTemplate
---- @class BankPanelTemplate_PurchaseTab : Button, BankPanelPurchaseTabTemplate
-
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/BankFrameTemplates.xml#L638)
---- child of BankPanelTemplate
---- @class BankPanelTemplate_PurchasePrompt : Frame, BankPanelPurchasePromptTemplate
-
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/BankFrameTemplates.xml#L645)
---- child of BankPanelTemplate
---- @class BankPanelTemplate_LockPrompt : Frame, BankPanelLockPromptTemplate
-
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/BankFrameTemplates.xml#L652)
---- child of BankPanelTemplate
---- @class BankPanelTemplate_TabSettingsMenu : Frame, BankPanelTabSettingsMenuTemplate
-
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/BankFrameTemplates.xml#L604)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/BankFrameTemplates.xml#L599)
 --- Template
 --- @class BankPanelTemplate : Frame, CallbackRegistrantTemplate, BankPanelMixin
 --- @field layoutType string # InsetFrameTemplate
@@ -297,66 +280,78 @@
 --- @field AutoSortButton BankPanelTemplate_AutoSortButton
 --- @field NineSlice BankPanelTemplate_NineSlice
 --- @field EdgeShadows BankPanelTemplate_EdgeShadows
---- @field PurchaseTab BankPanelTemplate_PurchaseTab
---- @field PurchasePrompt BankPanelTemplate_PurchasePrompt
---- @field LockPrompt BankPanelTemplate_LockPrompt
---- @field TabSettingsMenu BankPanelTemplate_TabSettingsMenu
---- @field Prompts table<number, BankPanelTemplate_PurchasePrompt | BankPanelTemplate_LockPrompt>
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/BankFrameTemplates.xml#L688)
---- child of BankFrameTemplate
---- @class BankFrameTemplate_BankItemSearchBox : EditBox, BankItemSearchBoxTemplate
-
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/BankFrameTemplates.xml#L679)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/BankFrameTemplates.xml#L652)
 --- child of BankFrameTemplate
 --- @class BankFrameTemplate_BankFrameTitleText : FontString, GameFontHighlight
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/BankFrameTemplates.xml#L666)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/BankFrameTemplates.xml#L639)
 --- Template
 --- @class BankFrameTemplate : Frame, PortraitFrameTemplate, TabSystemOwnerTemplate, CallbackRegistrantTemplate, BankFrameBaseMixin
---- @field BankItemSearchBox BankFrameTemplate_BankItemSearchBox
 --- @field Background Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/BankFrameTemplates.xml#L718)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/BankFrameTemplates.xml#L683)
 --- child of BankCleanUpConfirmationPopup
 --- @class BankCleanUpConfirmationPopup_Border : Frame, DialogBorderTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/BankFrameTemplates.xml#L735)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/BankFrameTemplates.xml#L700)
 --- child of BankCleanUpConfirmationPopup_HidePopupCheckbox
 --- @class BankCleanUpConfirmationPopup_HidePopupCheckbox_Checkbox : CheckButton, BankPanelCheckboxTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/BankFrameTemplates.xml#L727)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/BankFrameTemplates.xml#L692)
 --- child of BankCleanUpConfirmationPopup_HidePopupCheckbox
 --- @class BankCleanUpConfirmationPopup_HidePopupCheckbox_Label : FontString, GameFontNormalSmall
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/BankFrameTemplates.xml#L720)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/BankFrameTemplates.xml#L685)
 --- child of BankCleanUpConfirmationPopup
 --- @class BankCleanUpConfirmationPopup_HidePopupCheckbox : Frame
 --- @field Checkbox BankCleanUpConfirmationPopup_HidePopupCheckbox_Checkbox
 --- @field Label BankCleanUpConfirmationPopup_HidePopupCheckbox_Label
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/BankFrameTemplates.xml#L744)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/BankFrameTemplates.xml#L709)
 --- child of BankCleanUpConfirmationPopup
 --- @class BankCleanUpConfirmationPopup_AcceptButton : Button, UIPanelButtonTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/BankFrameTemplates.xml#L751)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/BankFrameTemplates.xml#L716)
 --- child of BankCleanUpConfirmationPopup
 --- @class BankCleanUpConfirmationPopup_CancelButton : Button, UIPanelButtonTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/BankFrameTemplates.xml#L709)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/BankFrameTemplates.xml#L722)
+--- child of BankCleanUpConfirmationPopup
+--- @class BankCleanUpConfirmationPopup_FrameGlow : Frame, FrameGlowTemplate
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/BankFrameTemplates.xml#L723)
+--- child of BankCleanUpConfirmationPopup
+--- @class BankCleanUpConfirmationPopup_LeftJumpHint : Frame, FrameLeftJumpHintTemplate
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/BankFrameTemplates.xml#L724)
+--- child of BankCleanUpConfirmationPopup
+--- @class BankCleanUpConfirmationPopup_RightJumpHint : Frame, FrameRightJumpHintTemplate
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/BankFrameTemplates.xml#L725)
+--- child of BankCleanUpConfirmationPopup
+--- @class BankCleanUpConfirmationPopup_FocusJumpHint : Frame, FrameFocusJumpHintTemplate
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/BankFrameTemplates.xml#L674)
 --- child of BankCleanUpConfirmationPopup
 --- @class BankCleanUpConfirmationPopup_Text : FontString, GameFontHighlight
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/BankFrameTemplates.xml#L702)
---- @class BankCleanUpConfirmationPopup : Frame, ResizeLayoutFrame, BankCleanUpConfirmationPopupMixin
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/BankFrameTemplates.xml#L666)
+--- @class BankCleanUpConfirmationPopup : Frame, ResizeLayoutFrame, BankCleanUpConfirmationPopupMixin, FocusFramesInterfaceMixin
+--- @field layoutType string # DialogFrameTemplate
 --- @field minimumWidth number # 420
 --- @field heightPadding number # 18
 --- @field Border BankCleanUpConfirmationPopup_Border
 --- @field HidePopupCheckbox BankCleanUpConfirmationPopup_HidePopupCheckbox
 --- @field AcceptButton BankCleanUpConfirmationPopup_AcceptButton
 --- @field CancelButton BankCleanUpConfirmationPopup_CancelButton
+--- @field FrameGlow BankCleanUpConfirmationPopup_FrameGlow
+--- @field LeftJumpHint BankCleanUpConfirmationPopup_LeftJumpHint
+--- @field RightJumpHint BankCleanUpConfirmationPopup_RightJumpHint
+--- @field FocusJumpHint BankCleanUpConfirmationPopup_FocusJumpHint
 --- @field Text BankCleanUpConfirmationPopup_Text
 BankCleanUpConfirmationPopup = {}
+BankCleanUpConfirmationPopup["layoutType"] = "DialogFrameTemplate"
 BankCleanUpConfirmationPopup["minimumWidth"] = 420
 BankCleanUpConfirmationPopup["heightPadding"] = 18
 

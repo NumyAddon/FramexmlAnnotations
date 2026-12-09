@@ -11,7 +11,7 @@ function RTTSMixin:OnLoad() end
 function RTTSMixin:Init(initializer) end
 
 --- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SettingsDefinitions_Shared/AudioAssist.lua#L30)
-function RTTSMixin:EvaluateState() end
+function RTTSMixin:ApplyEnabledState(enabled) end
 
 --- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SettingsDefinitions_Shared/AudioAssist.lua#L35)
 function RTTSMixin:SetButtonState(enabled) end

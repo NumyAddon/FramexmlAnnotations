@@ -4,15 +4,15 @@
  --- @class GroupBuffFilterItemMixin : CooldownViewerVisualAlertTargetMixin
 GroupBuffFilterItemMixin = CreateFromMixins(CooldownViewerVisualAlertTargetMixin)
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/GroupBuffFilter.lua#L176)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/GroupBuffFilter.lua#L193)
  --- @class GroupBuffFilterEditVisualAlertMixin : CooldownViewerEditAlertBaseMixin
 GroupBuffFilterEditVisualAlertMixin = CreateFromMixins(CooldownViewerEditAlertBaseMixin)
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/GroupBuffFilter.lua#L220)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/GroupBuffFilter.lua#L241)
  --- @class GroupBuffFilterSectionMixin
 GroupBuffFilterSectionMixin = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/GroupBuffFilter.lua#L284)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/GroupBuffFilter.lua#L322)
  --- @class GroupBuffFilterMixin
 GroupBuffFilterMixin = {}
 
@@ -52,98 +52,119 @@ function GroupBuffFilterItemMixin:GetAllAlertTypes() end
 --- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/GroupBuffFilter.lua#L121)
 function GroupBuffFilterItemMixin:OnDragStart() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/GroupBuffFilter.lua#L126)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/GroupBuffFilter.lua#L125)
 function GroupBuffFilterItemMixin:OnMouseUp(button, upInside) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/GroupBuffFilter.lua#L140)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/GroupBuffFilter.lua#L138)
+function GroupBuffFilterItemMixin:DisplayContextMenu() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/GroupBuffFilter.lua#L142)
+function GroupBuffFilterItemMixin:OnSmartNavClick() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/GroupBuffFilter.lua#L153)
 function GroupBuffFilterItemMixin:OnEnter() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/GroupBuffFilter.lua#L146)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/GroupBuffFilter.lua#L163)
 function GroupBuffFilterItemMixin:OnLeave() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/GroupBuffFilter.lua#L150)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/GroupBuffFilter.lua#L167)
 function GroupBuffFilterItemMixin:MatchesFilter(filterText) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/GroupBuffFilter.lua#L154)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/GroupBuffFilter.lua#L171)
 function GroupBuffFilterItemMixin:PlayAlertSample() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/GroupBuffFilter.lua#L161)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/GroupBuffFilter.lua#L178)
 function GroupBuffFilterItemMixin:ApplyFilter(passesFilter) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/GroupBuffFilter.lua#L178)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/GroupBuffFilter.lua#L195)
 function GroupBuffFilterEditVisualAlertMixin:OnLoad() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/GroupBuffFilter.lua#L183)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/GroupBuffFilter.lua#L200)
+function GroupBuffFilterEditVisualAlertMixin:GetInitialGamepadButton() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/GroupBuffFilter.lua#L204)
 function GroupBuffFilterEditVisualAlertMixin:DisplayForGroupBuffItem(groupBuffItem, isNewAlert) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/GroupBuffFilter.lua#L193)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/GroupBuffFilter.lua#L214)
 function GroupBuffFilterEditVisualAlertMixin:SetupDropdown() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/GroupBuffFilter.lua#L210)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/GroupBuffFilter.lua#L231)
 function GroupBuffFilterEditVisualAlertMixin:AddCurrentAlert() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/GroupBuffFilter.lua#L222)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/GroupBuffFilter.lua#L243)
 function GroupBuffFilterSectionMixin:OnLoad() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/GroupBuffFilter.lua#L235)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/GroupBuffFilter.lua#L265)
 function GroupBuffFilterSectionMixin:Init(title, isShown, filter) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/GroupBuffFilter.lua#L242)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/GroupBuffFilter.lua#L272)
 function GroupBuffFilterSectionMixin:GetFilter() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/GroupBuffFilter.lua#L246)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/GroupBuffFilter.lua#L276)
 function GroupBuffFilterSectionMixin:IsShownSection() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/GroupBuffFilter.lua#L250)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/GroupBuffFilter.lua#L280)
 function GroupBuffFilterSectionMixin:SetCollapsed(collapsed) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/GroupBuffFilter.lua#L257)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/GroupBuffFilter.lua#L287)
 function GroupBuffFilterSectionMixin:ToggleCollapsed() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/GroupBuffFilter.lua#L261)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/GroupBuffFilter.lua#L291)
 function GroupBuffFilterSectionMixin:RefreshLayout(groupBuffItems) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/GroupBuffFilter.lua#L276)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/GroupBuffFilter.lua#L306)
+function GroupBuffFilterSectionMixin:GetFirstItem() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/GroupBuffFilter.lua#L314)
 function GroupBuffFilterSectionMixin:ApplyFilter() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/GroupBuffFilter.lua#L286)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/GroupBuffFilter.lua#L324)
 function GroupBuffFilterMixin:OnLoad() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/GroupBuffFilter.lua#L300)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/GroupBuffFilter.lua#L338)
 function GroupBuffFilterMixin:OnEvent(event) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/GroupBuffFilter.lua#L313)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/GroupBuffFilter.lua#L349)
 function GroupBuffFilterMixin:GetDropSound() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/GroupBuffFilter.lua#L317)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/GroupBuffFilter.lua#L353)
 function GroupBuffFilterMixin:Refresh() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/GroupBuffFilter.lua#L324)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/GroupBuffFilter.lua#L360)
 function GroupBuffFilterMixin:ForceSync() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/GroupBuffFilter.lua#L330)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/GroupBuffFilter.lua#L366)
 function GroupBuffFilterMixin:GetFilterText() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/GroupBuffFilter.lua#L334)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/GroupBuffFilter.lua#L370)
+function GroupBuffFilterMixin:GetFirstItem() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/GroupBuffFilter.lua#L374)
 function GroupBuffFilterMixin:ApplyFilter(filterText) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/GroupBuffFilter.lua#L340)
-function GroupBuffFilterMixin:BeginGroupBuffItemDrag(item, eatNextGlobalMouseUp) end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/GroupBuffFilter.lua#L380)
+function GroupBuffFilterMixin:IsDraggingItem() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/GroupBuffFilter.lua#L352)
-function GroupBuffFilterMixin:EndGroupBuffItemDrag() end
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/GroupBuffFilter.lua#L384)
+function GroupBuffFilterMixin:IsDraggingGamepadItem() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/GroupBuffFilter.lua#L373)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/GroupBuffFilter.lua#L388)
+function GroupBuffFilterMixin:BeginGroupBuffItemDrag(item, eatNextGlobalMouseUp, isGamepad) end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/GroupBuffFilter.lua#L406)
+function GroupBuffFilterMixin:EndGroupBuffItemDrag(gamepadTargetSection) end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/GroupBuffFilter.lua#L431)
 function GroupBuffFilterMixin:CancelGroupBuffItemDrag() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/GroupBuffFilter.lua#L381)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/GroupBuffFilter.lua#L440)
 function GroupBuffFilterMixin:MoveGroupBuffItem(groupBuffItem, fromSection, toSection) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/GroupBuffFilter.lua#L401)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/GroupBuffFilter.lua#L460)
 function GroupBuffFilterMixin:RemoveVisualAlert(groupBuffItem) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/GroupBuffFilter.lua#L411)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/GroupBuffFilter.lua#L470)
 function GroupBuffFilterMixin:IsGroupBuffHidden(groupBuffItem) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/GroupBuffFilter.lua#L421)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_CooldownViewer/GroupBuffFilter.lua#L480)
 function GroupBuffFilterMixin:DisplayContextMenu(item) end

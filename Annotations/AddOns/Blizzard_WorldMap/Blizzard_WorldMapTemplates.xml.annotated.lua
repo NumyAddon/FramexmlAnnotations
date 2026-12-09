@@ -56,37 +56,37 @@
 --- @field InsetBorderLeft WorldMapNavBarTemplate_InsetBorderLeft
 --- @field InsetBorderRight WorldMapNavBarTemplate_InsetBorderRight
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_WorldMap/Blizzard_WorldMapTemplates.xml#L141)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_WorldMap/Blizzard_WorldMapTemplates.xml#L142)
 --- child of WorldMapCoordsPanelTemplate_CursorCoords
 --- @class WorldMapCoordsPanelTemplate_CursorCoords_Label : FontString, GameFontHighlightSmall
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_WorldMap/Blizzard_WorldMapTemplates.xml#L134)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_WorldMap/Blizzard_WorldMapTemplates.xml#L135)
 --- child of WorldMapCoordsPanelTemplate
 --- @class WorldMapCoordsPanelTemplate_CursorCoords : Frame
 --- @field layoutIndex number # 1
 --- @field Label WorldMapCoordsPanelTemplate_CursorCoords_Label
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_WorldMap/Blizzard_WorldMapTemplates.xml#L152)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_WorldMap/Blizzard_WorldMapTemplates.xml#L153)
 --- child of WorldMapCoordsPanelTemplate_CrosshairCoords
 --- @class WorldMapCoordsPanelTemplate_CrosshairCoords_Label : FontString, GameFontHighlightSmall
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_WorldMap/Blizzard_WorldMapTemplates.xml#L145)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_WorldMap/Blizzard_WorldMapTemplates.xml#L146)
 --- child of WorldMapCoordsPanelTemplate
 --- @class WorldMapCoordsPanelTemplate_CrosshairCoords : Frame
 --- @field layoutIndex number # 2
 --- @field Label WorldMapCoordsPanelTemplate_CrosshairCoords_Label
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_WorldMap/Blizzard_WorldMapTemplates.xml#L163)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_WorldMap/Blizzard_WorldMapTemplates.xml#L164)
 --- child of WorldMapCoordsPanelTemplate_PlayerCoords
 --- @class WorldMapCoordsPanelTemplate_PlayerCoords_Label : FontString, GameFontHighlightSmall
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_WorldMap/Blizzard_WorldMapTemplates.xml#L156)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_WorldMap/Blizzard_WorldMapTemplates.xml#L157)
 --- child of WorldMapCoordsPanelTemplate
 --- @class WorldMapCoordsPanelTemplate_PlayerCoords : Frame
 --- @field layoutIndex number # 3
 --- @field Label WorldMapCoordsPanelTemplate_PlayerCoords_Label
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_WorldMap/Blizzard_WorldMapTemplates.xml#L128)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_WorldMap/Blizzard_WorldMapTemplates.xml#L129)
 --- Template
 --- @class WorldMapCoordsPanelTemplate : Frame, VerticalLayoutFrame, WorldMapCoordsPanelMixin
 --- @field bottomPadding number # 3
@@ -94,44 +94,44 @@
 --- @field CrosshairCoords WorldMapCoordsPanelTemplate_CrosshairCoords
 --- @field PlayerCoords WorldMapCoordsPanelTemplate_PlayerCoords
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_WorldMap/Blizzard_WorldMapTemplates.xml#L177)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_WorldMap/Blizzard_WorldMapTemplates.xml#L178)
 --- child of WorldMapSidePanelToggleTemplate
 --- @class WorldMapSidePanelToggleTemplate_OpenButton : Button
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_WorldMap/Blizzard_WorldMapTemplates.xml#L206)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_WorldMap/Blizzard_WorldMapTemplates.xml#L207)
 --- child of WorldMapSidePanelToggleTemplate
 --- @class WorldMapSidePanelToggleTemplate_CloseButton : Button
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_WorldMap/Blizzard_WorldMapTemplates.xml#L174)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_WorldMap/Blizzard_WorldMapTemplates.xml#L175)
 --- Template
 --- @class WorldMapSidePanelToggleTemplate : Frame, WorldMapSidePanelToggleMixin
 --- @field OpenButton WorldMapSidePanelToggleTemplate_OpenButton
 --- @field CloseButton WorldMapSidePanelToggleTemplate_CloseButton
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_WorldMap/Blizzard_WorldMapTemplates.xml#L242)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_WorldMap/Blizzard_WorldMapTemplates.xml#L243)
 --- child of WorldMapZoneTimerTemplate
 --- @class WorldMapZoneTimerTemplate_TimeLabel : FontString, SystemFont_OutlineThick_Huge2
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_WorldMap/Blizzard_WorldMapTemplates.xml#L238)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_WorldMap/Blizzard_WorldMapTemplates.xml#L239)
 --- Template
 --- @class WorldMapZoneTimerTemplate : Frame, WorldMapZoneTimerMixin
 --- @field TimeLabel WorldMapZoneTimerTemplate_TimeLabel
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_WorldMap/Blizzard_WorldMapTemplates.xml#L267)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_WorldMap/Blizzard_WorldMapTemplates.xml#L268)
 --- child of WorldMapThreatFrameTemplate
 --- @class WorldMapThreatFrameTemplate_Eye : Frame, WorldMapThreatEyeMixin
 --- @field Eye Texture
 --- @field Highlight Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_WorldMap/Blizzard_WorldMapTemplates.xml#L297)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_WorldMap/Blizzard_WorldMapTemplates.xml#L298)
 --- child of WorldMapThreatFrameTemplate
 --- @class WorldMapThreatFrameTemplate_ModelSceneBottom : ModelScene, NonInteractableModelSceneMixinTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_WorldMap/Blizzard_WorldMapTemplates.xml#L303)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_WorldMap/Blizzard_WorldMapTemplates.xml#L304)
 --- child of WorldMapThreatFrameTemplate
 --- @class WorldMapThreatFrameTemplate_ModelSceneTop : ModelScene, NonInteractableModelSceneMixinTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_WorldMap/Blizzard_WorldMapTemplates.xml#L254)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_WorldMap/Blizzard_WorldMapTemplates.xml#L255)
 --- Template
 --- @class WorldMapThreatFrameTemplate : Frame, WorldMapThreatFrameMixin
 --- @field Eye WorldMapThreatFrameTemplate_Eye

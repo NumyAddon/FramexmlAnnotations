@@ -1982,6 +1982,7 @@
 --- | "MultiBar5ButtonTemplate"
 --- | "MultiBar6ButtonTemplate"
 --- | "MultiBar7ButtonTemplate"
+--- | "MultiSelectFrameTemplate"
 --- | "MyHealPredictionBarTemplate"
 --- | "MythicPlusSeasonChangesNoticeTemplate"
 --- | "NameChangeEditBoxTemplate"

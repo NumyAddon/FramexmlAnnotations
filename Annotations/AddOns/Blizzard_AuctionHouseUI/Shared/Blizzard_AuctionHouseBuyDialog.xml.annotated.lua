@@ -19,57 +19,58 @@
 --- Template
 --- @class AuctionHouseDialogButtonTemplate : Button, UIPanelButtonTemplate, AuctionHouseBuyDialogButtonMixin
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseBuyDialog.xml#L53)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseBuyDialog.xml#L56)
 --- child of AuctionHouseBuyDialogTemplate
 --- @class AuctionHouseBuyDialogTemplate_Border : Frame, DialogBorderDarkTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseBuyDialog.xml#L62)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseBuyDialog.xml#L65)
 --- child of AuctionHouseBuyDialogTemplate_ItemDisplay
 --- @class AuctionHouseBuyDialogTemplate_ItemDisplay_ItemText : FontString, Number15FontWhite
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseBuyDialog.xml#L55)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseBuyDialog.xml#L58)
 --- child of AuctionHouseBuyDialogTemplate
 --- @class AuctionHouseBuyDialogTemplate_ItemDisplay : Frame
 --- @field ItemText AuctionHouseBuyDialogTemplate_ItemDisplay_ItemText
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseBuyDialog.xml#L70)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseBuyDialog.xml#L73)
 --- child of AuctionHouseBuyDialogTemplate
 --- @class AuctionHouseBuyDialogTemplate_PriceFrame : Frame, MoneyDisplayFrameTemplate
 --- @field useAuctionHouseCopperValue boolean # true
 --- @field resizeToFit boolean # true
 --- @field useAuctionHouseIcons boolean # true
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseBuyDialog.xml#L81)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseBuyDialog.xml#L84)
 --- child of AuctionHouseBuyDialogTemplate
 --- @class AuctionHouseBuyDialogTemplate_BuyNowButton : Button, AuctionHouseDialogButtonTemplate, ButtonWithDisableTooltipTemplate, AuctionHouseBuyDialogBuyNowButtonMixin
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseBuyDialog.xml#L86)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseBuyDialog.xml#L89)
 --- child of AuctionHouseBuyDialogTemplate
 --- @class AuctionHouseBuyDialogTemplate_CancelButton : Button, AuctionHouseDialogButtonTemplate, AuctionHouseBuyDialogCancelButtonMixin
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseBuyDialog.xml#L91)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseBuyDialog.xml#L94)
 --- child of AuctionHouseBuyDialogTemplate
 --- @class AuctionHouseBuyDialogTemplate_OkayButton : Button, AuctionHouseDialogButtonTemplate, AuctionHouseBuyDialogOkayButtonMixin
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseBuyDialog.xml#L93)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseBuyDialog.xml#L96)
 --- child of AuctionHouseBuyDialogTemplate
 --- @class AuctionHouseBuyDialogTemplate_Notification : Frame, AuctionHouseBuyDialogNotificationFrameTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseBuyDialog.xml#L95)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseBuyDialog.xml#L98)
 --- child of AuctionHouseBuyDialogTemplate
 --- @class AuctionHouseBuyDialogTemplate_DarkOverlay : Frame
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseBuyDialog.xml#L108)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseBuyDialog.xml#L111)
 --- child of AuctionHouseBuyDialogTemplate
 --- @class AuctionHouseBuyDialogTemplate_LoadingSpinner : Frame, SpinnerTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseBuyDialog.xml#L117)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseBuyDialog.xml#L120)
 --- child of AuctionHouseBuyDialogTemplate
 --- @class AuctionHouseBuyDialogTemplate_TimeLeftText : FontString, NumberFontNormalRightRed
 
 --- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseBuyDialog.xml#L50)
 --- Template
---- @class AuctionHouseBuyDialogTemplate : Frame, AuctionHouseBuyDialogMixin
+--- @class AuctionHouseBuyDialogTemplate : Frame, FocusFramesInterfaceTemplate, AuctionHouseBuyDialogMixin
+--- @field layoutType string # DialogFrameTemplate
 --- @field Border AuctionHouseBuyDialogTemplate_Border
 --- @field ItemDisplay AuctionHouseBuyDialogTemplate_ItemDisplay
 --- @field PriceFrame AuctionHouseBuyDialogTemplate_PriceFrame

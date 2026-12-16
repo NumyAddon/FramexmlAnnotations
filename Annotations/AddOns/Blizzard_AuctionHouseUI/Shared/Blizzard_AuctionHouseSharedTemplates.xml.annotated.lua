@@ -80,3 +80,15 @@
 --- @field NormalTexture Texture
 --- @field HighlightTexture Texture
 
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseSharedTemplates.xml#L191)
+--- child of AuctionHouseGamepadInsetTemplate
+--- @class AuctionHouseGamepadInsetTemplate_NineSlice : Frame, NineSlicePanelTemplate
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseSharedTemplates.xml#L175)
+--- Template
+--- @class AuctionHouseGamepadInsetTemplate : Frame, AuctionHouseBackgroundMixin
+--- @field layoutType string # InsetFrameTemplate
+--- @field backgroundAtlas string # auctionhouse-background-auctions
+--- @field NineSlice AuctionHouseGamepadInsetTemplate_NineSlice
+--- @field Background Texture
+

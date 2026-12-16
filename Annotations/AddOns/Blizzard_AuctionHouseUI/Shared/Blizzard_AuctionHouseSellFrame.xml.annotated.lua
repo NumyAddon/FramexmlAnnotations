@@ -27,108 +27,126 @@
 --- child of AuctionHouseAlignedQuantityInputFrameTemplate
 --- @class AuctionHouseAlignedQuantityInputFrameTemplate_MaxButton : Button, UIPanelButtonTemplate, AuctionHouseQuantityInputMaxButtonMixin
 
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseSellFrame.xml#L70)
+--- child of AuctionHouseAlignedQuantityInputFrameTemplate
+--- @class AuctionHouseAlignedQuantityInputFrameTemplate_QuantityInputIcon : Frame, InputIconTextureFrameTemplate
+--- @field mappedButtonKey any # GAMEPAD_DPAD_VERTICAL
+--- @field useDropShadow boolean # true
+
 --- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseSellFrame.xml#L50)
 --- Template
 --- @class AuctionHouseAlignedQuantityInputFrameTemplate : Frame, AuctionHouseSellFrameAlignedControlTemplate, AuctionHouseAlignedQuantityInputFrameMixin
 --- @field InputBox AuctionHouseAlignedQuantityInputFrameTemplate_InputBox
 --- @field MaxButton AuctionHouseAlignedQuantityInputFrameTemplate_MaxButton
+--- @field QuantityInputIcon AuctionHouseAlignedQuantityInputFrameTemplate_QuantityInputIcon
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseSellFrame.xml#L75)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseSellFrame.xml#L85)
 --- child of AuctionHouseAlignedPriceInputFrameTemplate
 --- @class AuctionHouseAlignedPriceInputFrameTemplate_MoneyInputFrame : Frame, LargeMoneyInputFrameTemplate
 --- @field useAuctionHouseCopperValue boolean # true
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseSellFrame.xml#L84)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseSellFrame.xml#L94)
 --- child of AuctionHouseAlignedPriceInputFrameTemplate
 --- @class AuctionHouseAlignedPriceInputFrameTemplate_PriceError : Frame, AuctionHousePriceErrorFrameMixin
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseSellFrame.xml#L107)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseSellFrame.xml#L114)
+--- child of AuctionHouseAlignedPriceInputFrameTemplate
+--- @class AuctionHouseAlignedPriceInputFrameTemplate_QuantityInputIcon : Frame, InputIconTextureFrameTemplate
+--- @field mappedButtonKey any # GAMEPAD_DPAD_VERTICAL
+--- @field useDropShadow boolean # true
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseSellFrame.xml#L127)
 --- child of AuctionHouseAlignedPriceInputFrameTemplate
 --- @class AuctionHouseAlignedPriceInputFrameTemplate_PerItemPostfix : FontString, GameFontNormalSmall
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseSellFrame.xml#L73)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseSellFrame.xml#L83)
 --- Template
 --- @class AuctionHouseAlignedPriceInputFrameTemplate : Frame, AuctionHouseSellFrameAlignedControlTemplate, AuctionHouseAlignedPriceInputFrameMixin
 --- @field MoneyInputFrame AuctionHouseAlignedPriceInputFrameTemplate_MoneyInputFrame
 --- @field PriceError AuctionHouseAlignedPriceInputFrameTemplate_PriceError
+--- @field QuantityInputIcon AuctionHouseAlignedPriceInputFrameTemplate_QuantityInputIcon
 --- @field PerItemPostfix AuctionHouseAlignedPriceInputFrameTemplate_PerItemPostfix
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseSellFrame.xml#L125)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseSellFrame.xml#L145)
 --- child of AuctionHouseAlignedDurationTemplate
 --- @class AuctionHouseAlignedDurationTemplate_Dropdown : DropdownButton, WowStyle1DropdownTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseSellFrame.xml#L123)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseSellFrame.xml#L143)
 --- Template
 --- @class AuctionHouseAlignedDurationTemplate : Frame, AuctionHouseSellFrameAlignedControlTemplate, AuctionHouseAlignedDurationMixin
 --- @field Dropdown AuctionHouseAlignedDurationTemplate_Dropdown
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseSellFrame.xml#L139)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseSellFrame.xml#L159)
 --- child of AuctionHouseAlignedPriceDisplayTemplate
 --- @class AuctionHouseAlignedPriceDisplayTemplate_MoneyDisplayFrame : Frame, MoneyDisplayFrameTemplate
 --- @field useAuctionHouseCopperValue boolean # true
 --- @field leftAlign boolean # true
 --- @field useAuctionHouseIcons boolean # true
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseSellFrame.xml#L137)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseSellFrame.xml#L157)
 --- Template
 --- @class AuctionHouseAlignedPriceDisplayTemplate : Frame, AuctionHouseSellFrameAlignedControlTemplate, AuctionHouseAlignedPriceDisplayMixin
 --- @field MoneyDisplayFrame AuctionHouseAlignedPriceDisplayTemplate_MoneyDisplayFrame
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseSellFrame.xml#L153)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseSellFrame.xml#L173)
 --- Template
 --- @class AuctionHouseSellFrameOverlayTemplate : Button, AuctionHouseSellFrameOverlayMixin
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseSellFrame.xml#L208)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseSellFrame.xml#L228)
 --- child of AuctionHouseSellFrameTemplate
 --- @class AuctionHouseSellFrameTemplate_Overlay : Button, AuctionHouseSellFrameOverlayTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseSellFrame.xml#L209)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseSellFrame.xml#L229)
+--- child of AuctionHouseSellFrameTemplate
+--- @class AuctionHouseSellFrameTemplate_GamepadInset : Frame, AuctionHouseGamepadInsetTemplate
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseSellFrame.xml#L230)
 --- child of AuctionHouseSellFrameTemplate
 --- @class AuctionHouseSellFrameTemplate_ItemDisplay : Button, AuctionHouseInteractableItemDisplayTemplate, AuctionHouseSellFrameItemDisplayMixin
 --- @field layoutIndex number # 10
 --- @field bottomPadding number # 8
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseSellFrame.xml#L228)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseSellFrame.xml#L249)
 --- child of AuctionHouseSellFrameTemplate
 --- @class AuctionHouseSellFrameTemplate_QuantityInput : Frame, AuctionHouseAlignedQuantityInputFrameTemplate
 --- @field layoutIndex number # 20
 --- @field labelText any # AUCTION_HOUSE_QUANTITY_LABEL
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseSellFrame.xml#L234)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseSellFrame.xml#L255)
 --- child of AuctionHouseSellFrameTemplate
 --- @class AuctionHouseSellFrameTemplate_PriceInput : Frame, AuctionHouseAlignedPriceInputFrameTemplate
 --- @field layoutIndex number # 30
 --- @field labelText any # AUCTION_HOUSE_UNIT_PRICE_LABEL
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseSellFrame.xml#L240)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseSellFrame.xml#L261)
 --- child of AuctionHouseSellFrameTemplate
 --- @class AuctionHouseSellFrameTemplate_Duration : Frame, AuctionHouseAlignedDurationTemplate
 --- @field layoutIndex number # 40
 --- @field labelText any # AUCTION_HOUSE_DURATION_LABEL
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseSellFrame.xml#L246)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseSellFrame.xml#L267)
 --- child of AuctionHouseSellFrameTemplate
 --- @class AuctionHouseSellFrameTemplate_Deposit : Frame, AuctionHouseAlignedPriceDisplayTemplate
 --- @field layoutIndex number # 50
 --- @field labelText any # AUCTION_HOUSE_DEPOSIT_LABEL
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseSellFrame.xml#L252)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseSellFrame.xml#L273)
 --- child of AuctionHouseSellFrameTemplate
 --- @class AuctionHouseSellFrameTemplate_TotalPrice : Frame, AuctionHouseAlignedPriceDisplayTemplate
 --- @field layoutIndex number # 60
 --- @field labelText any # AUCTION_HOUSE_TOTAL_PRICE_LABEL
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseSellFrame.xml#L258)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseSellFrame.xml#L279)
 --- child of AuctionHouseSellFrameTemplate
 --- @class AuctionHouseSellFrameTemplate_PostButton : Button, UIPanelButtonTemplate, AuctionHouseSellFramePostButtonMixin
 --- @field layoutIndex number # 70
 --- @field leftPadding number # 74
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseSellFrame.xml#L184)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseSellFrame.xml#L204)
 --- child of AuctionHouseSellFrameTemplate
 --- @class AuctionHouseSellFrameTemplate_CreateAuctionLabel : FontString, GameFontNormalSmall
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseSellFrame.xml#L162)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseSellFrame.xml#L182)
 --- Template
 --- @class AuctionHouseSellFrameTemplate : Frame, VerticalLayoutFrame, AuctionHouseBackgroundTemplate, AuctionHouseSellFrameMixin
 --- @field topPadding number # 12
@@ -143,6 +161,7 @@
 --- @field textureXOffsetClassic number # 3
 --- @field textureYOffsetClassic number # -2
 --- @field Overlay AuctionHouseSellFrameTemplate_Overlay
+--- @field GamepadInset AuctionHouseSellFrameTemplate_GamepadInset
 --- @field ItemDisplay AuctionHouseSellFrameTemplate_ItemDisplay
 --- @field QuantityInput AuctionHouseSellFrameTemplate_QuantityInput
 --- @field PriceInput AuctionHouseSellFrameTemplate_PriceInput

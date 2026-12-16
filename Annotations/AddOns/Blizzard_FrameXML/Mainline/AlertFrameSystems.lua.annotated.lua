@@ -32,7 +32,7 @@ SkillLineSpecsUnlockedAlertFrameMixin = {}
  --- @class ItemAlertFrameMixin
 ItemAlertFrameMixin = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/Mainline/AlertFrameSystems.lua#L1468)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/Mainline/AlertFrameSystems.lua#L1473)
  --- @class GuildRenamedAlertMixin
 GuildRenamedAlertMixin = {}
 
@@ -90,11 +90,11 @@ function NewRuneforgePowerAlertFrameMixin:OnClick(button, down) end
 --- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/Mainline/AlertFrameSystems.lua#L1383)
 function NewCosmeticAlertFrameMixin:SetUp(itemModifiedAppearanceID) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/Mainline/AlertFrameSystems.lua#L1413)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/Mainline/AlertFrameSystems.lua#L1418)
 function NewCosmeticAlertFrameMixin:OnClick(button, down) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/Mainline/AlertFrameSystems.lua#L1425)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/Mainline/AlertFrameSystems.lua#L1430)
 function NewCosmeticAlertFrameMixin:OnRelease() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/Mainline/AlertFrameSystems.lua#L1470)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/Mainline/AlertFrameSystems.lua#L1475)
 function GuildRenamedAlertMixin:OnClick(button, down) end

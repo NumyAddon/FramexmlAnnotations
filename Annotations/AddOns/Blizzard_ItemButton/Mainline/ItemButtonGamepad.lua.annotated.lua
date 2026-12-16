@@ -1,104 +1,107 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ItemButton/Mainline/ItemButtonGamepad.lua#L111)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ItemButton/Mainline/ItemButtonGamepad.lua#L117)
  --- @class ItemButtonGamepadMixin
 ItemButtonGamepadMixin = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ItemButton/Mainline/ItemButtonGamepad.lua#L113)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ItemButton/Mainline/ItemButtonGamepad.lua#L119)
 function ItemButtonGamepadMixin:GamepadIsActionEnabled(actionName) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ItemButton/Mainline/ItemButtonGamepad.lua#L124)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ItemButton/Mainline/ItemButtonGamepad.lua#L130)
 function ItemButtonGamepadMixin:GamepadGetItemLocation() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ItemButton/Mainline/ItemButtonGamepad.lua#L133)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ItemButton/Mainline/ItemButtonGamepad.lua#L139)
 function ItemButtonGamepadMixin:GamepadGetBagAndSlot() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ItemButton/Mainline/ItemButtonGamepad.lua#L143)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ItemButton/Mainline/ItemButtonGamepad.lua#L149)
 function ItemButtonGamepadMixin:GamepadGetItemLink() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ItemButton/Mainline/ItemButtonGamepad.lua#L152)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ItemButton/Mainline/ItemButtonGamepad.lua#L158)
 function ItemButtonGamepadMixin:GamepadGetItemID() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ItemButton/Mainline/ItemButtonGamepad.lua#L157)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ItemButton/Mainline/ItemButtonGamepad.lua#L163)
 function ItemButtonGamepadMixin:GamepadHasItem() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ItemButton/Mainline/ItemButtonGamepad.lua#L161)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ItemButton/Mainline/ItemButtonGamepad.lua#L167)
 function ItemButtonGamepadMixin:GamepadIsOwned() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ItemButton/Mainline/ItemButtonGamepad.lua#L165)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ItemButton/Mainline/ItemButtonGamepad.lua#L171)
 function ItemButtonGamepadMixin:GamepadIsInteractable() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ItemButton/Mainline/ItemButtonGamepad.lua#L169)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ItemButton/Mainline/ItemButtonGamepad.lua#L175)
 function ItemButtonGamepadMixin:GamepadCanSelect() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ItemButton/Mainline/ItemButtonGamepad.lua#L173)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ItemButton/Mainline/ItemButtonGamepad.lua#L179)
 function ItemButtonGamepadMixin:GamepadCanRepair() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ItemButton/Mainline/ItemButtonGamepad.lua#L189)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ItemButton/Mainline/ItemButtonGamepad.lua#L195)
 function ItemButtonGamepadMixin:GamepadCanUseScreenAction() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ItemButton/Mainline/ItemButtonGamepad.lua#L193)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ItemButton/Mainline/ItemButtonGamepad.lua#L199)
 function ItemButtonGamepadMixin:GamepadCanRead() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ItemButton/Mainline/ItemButtonGamepad.lua#L203)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ItemButton/Mainline/ItemButtonGamepad.lua#L209)
 function ItemButtonGamepadMixin:GamepadCanOpen() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ItemButton/Mainline/ItemButtonGamepad.lua#L213)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ItemButton/Mainline/ItemButtonGamepad.lua#L219)
 function ItemButtonGamepadMixin:GamepadCanUse() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ItemButton/Mainline/ItemButtonGamepad.lua#L222)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ItemButton/Mainline/ItemButtonGamepad.lua#L228)
 function ItemButtonGamepadMixin:GamepadCanEquip() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ItemButton/Mainline/ItemButtonGamepad.lua#L231)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ItemButton/Mainline/ItemButtonGamepad.lua#L237)
 function ItemButtonGamepadMixin:GamepadCanWithdraw() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ItemButton/Mainline/ItemButtonGamepad.lua#L235)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ItemButton/Mainline/ItemButtonGamepad.lua#L241)
 function ItemButtonGamepadMixin:GamepadCanSplit() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ItemButton/Mainline/ItemButtonGamepad.lua#L240)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ItemButton/Mainline/ItemButtonGamepad.lua#L246)
 function ItemButtonGamepadMixin:GamepadCanFeedPet() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ItemButton/Mainline/ItemButtonGamepad.lua#L249)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ItemButton/Mainline/ItemButtonGamepad.lua#L255)
 function ItemButtonGamepadMixin:GamepadCanBindToActionBar() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ItemButton/Mainline/ItemButtonGamepad.lua#L258)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ItemButton/Mainline/ItemButtonGamepad.lua#L264)
 function ItemButtonGamepadMixin:GamepadCanViewAppearance() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ItemButton/Mainline/ItemButtonGamepad.lua#L263)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ItemButton/Mainline/ItemButtonGamepad.lua#L269)
 function ItemButtonGamepadMixin:GamepadCanDestroy() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ItemButton/Mainline/ItemButtonGamepad.lua#L267)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ItemButton/Mainline/ItemButtonGamepad.lua#L273)
 function ItemButtonGamepadMixin:GamepadCanShare() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ItemButton/Mainline/ItemButtonGamepad.lua#L271)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ItemButton/Mainline/ItemButtonGamepad.lua#L277)
 function ItemButtonGamepadMixin:GamepadCanOpenMoreActions() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ItemButton/Mainline/ItemButtonGamepad.lua#L275)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ItemButton/Mainline/ItemButtonGamepad.lua#L281)
+function ItemButtonGamepadMixin:GamepadCanPostAuction() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ItemButton/Mainline/ItemButtonGamepad.lua#L294)
 function ItemButtonGamepadMixin:GamepadOpenWithAutoLoot() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ItemButton/Mainline/ItemButtonGamepad.lua#L281)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ItemButton/Mainline/ItemButtonGamepad.lua#L300)
 function ItemButtonGamepadMixin:GamepadUse() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ItemButton/Mainline/ItemButtonGamepad.lua#L291)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ItemButton/Mainline/ItemButtonGamepad.lua#L310)
 function ItemButtonGamepadMixin:GamepadSplit() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ItemButton/Mainline/ItemButtonGamepad.lua#L303)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ItemButton/Mainline/ItemButtonGamepad.lua#L322)
 function ItemButtonGamepadMixin:GamepadFeedPet() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ItemButton/Mainline/ItemButtonGamepad.lua#L319)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ItemButton/Mainline/ItemButtonGamepad.lua#L338)
 function ItemButtonGamepadMixin:GamepadEquipFromCursor() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ItemButton/Mainline/ItemButtonGamepad.lua#L332)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ItemButton/Mainline/ItemButtonGamepad.lua#L351)
 function ItemButtonGamepadMixin:GamepadBindToActionBar() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ItemButton/Mainline/ItemButtonGamepad.lua#L336)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ItemButton/Mainline/ItemButtonGamepad.lua#L355)
 function ItemButtonGamepadMixin:GamepadViewAppearance() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ItemButton/Mainline/ItemButtonGamepad.lua#L340)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ItemButton/Mainline/ItemButtonGamepad.lua#L359)
 function ItemButtonGamepadMixin:GamepadDestroy() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ItemButton/Mainline/ItemButtonGamepad.lua#L344)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ItemButton/Mainline/ItemButtonGamepad.lua#L363)
 function ItemButtonGamepadMixin:GamepadShare() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ItemButton/Mainline/ItemButtonGamepad.lua#L462)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ItemButton/Mainline/ItemButtonGamepad.lua#L488)
 function ItemButtonGamepadMixin:OnSignal(signal) end

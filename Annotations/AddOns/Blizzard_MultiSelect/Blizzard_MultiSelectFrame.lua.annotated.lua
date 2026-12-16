@@ -17,10 +17,13 @@ function MultiSelectFrameMixin:OnHide() end
 function MultiSelectFrameMixin:OnEvent(event, ...) end
 
 --- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_MultiSelect/Blizzard_MultiSelectFrame.lua#L39)
+function MultiSelectFrameMixin:IsDragActive() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_MultiSelect/Blizzard_MultiSelectFrame.lua#L43)
 function MultiSelectFrameMixin:StartDrag() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_MultiSelect/Blizzard_MultiSelectFrame.lua#L55)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_MultiSelect/Blizzard_MultiSelectFrame.lua#L59)
 function MultiSelectFrameMixin:StopDrag() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_MultiSelect/Blizzard_MultiSelectFrame.lua#L72)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_MultiSelect/Blizzard_MultiSelectFrame.lua#L76)
 function MultiSelectFrameMixin:UpdateDrag() end

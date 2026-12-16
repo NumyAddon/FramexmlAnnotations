@@ -4,7 +4,7 @@
  --- @class InputDeviceIconSetMixin
 InputDeviceIconSetMixin = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/InputIcons/InputIconTexture.lua#L644)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/InputIcons/InputIconTexture.lua#L659)
  --- @class InputIconTextureMixin
 InputIconTextureMixin = {
 	mappedButtonKey = GAMEPAD_FACE_BOTTOM,
@@ -27,68 +27,68 @@ function InputDeviceIconSetMixin:SetInputIconTextureForKey(inputKey, state, prom
 --- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/InputIcons/InputIconTexture.lua#L93)
 function InputDeviceIconSetMixin:SetSymbolInputIconTextureForKey(inputKey, symbolIconTexture) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/InputIcons/InputIconTexture.lua#L652)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/InputIcons/InputIconTexture.lua#L667)
 function InputIconTextureMixin:RefreshIconTextures() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/InputIcons/InputIconTexture.lua#L670)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/InputIcons/InputIconTexture.lua#L685)
 function InputIconTextureMixin:ApplyTextureLayout(texture, atlasKey) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/InputIcons/InputIconTexture.lua#L681)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/InputIcons/InputIconTexture.lua#L696)
 function InputIconTextureMixin:ShouldUseAdjustedTextureBounds(iconAtlasKey) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/InputIcons/InputIconTexture.lua#L689)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/InputIcons/InputIconTexture.lua#L704)
 function InputIconTextureMixin:OnLoad() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/InputIcons/InputIconTexture.lua#L715)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/InputIcons/InputIconTexture.lua#L730)
 function InputIconTextureMixin:SetInputKey(buttonKey) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/InputIcons/InputIconTexture.lua#L721)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/InputIcons/InputIconTexture.lua#L736)
 function InputIconTextureMixin:EnableDropShadow() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/InputIcons/InputIconTexture.lua#L729)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/InputIcons/InputIconTexture.lua#L744)
 function InputIconTextureMixin:DisableDropShadow() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/InputIcons/InputIconTexture.lua#L737)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/InputIcons/InputIconTexture.lua#L752)
 function InputIconTextureMixin:CanEnterTextureState(textureState) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/InputIcons/InputIconTexture.lua#L751)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/InputIcons/InputIconTexture.lua#L766)
 function InputIconTextureMixin:SetTextureState(newTextureState) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/InputIcons/InputIconTexture.lua#L764)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/InputIcons/InputIconTexture.lua#L779)
 function InputIconTextureMixin:SetUsableState(newUsableState) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/InputIcons/InputIconTexture.lua#L774)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/InputIcons/InputIconTexture.lua#L789)
 function InputIconTextureMixin:SetPressable() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/InputIcons/InputIconTexture.lua#L779)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/InputIcons/InputIconTexture.lua#L794)
 function InputIconTextureMixin:SetDisabled() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/InputIcons/InputIconTexture.lua#L784)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/InputIcons/InputIconTexture.lua#L799)
 function InputIconTextureMixin:SetFocused() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/InputIcons/InputIconTexture.lua#L788)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/InputIcons/InputIconTexture.lua#L803)
 function InputIconTextureMixin:SetTextureWidth(width) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/InputIcons/InputIconTexture.lua#L792)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/InputIcons/InputIconTexture.lua#L807)
 function InputIconTextureMixin:SetTextureHeight(height) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/InputIcons/InputIconTexture.lua#L796)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/InputIcons/InputIconTexture.lua#L811)
 function InputIconTextureMixin:SetEnabled(enabled) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/InputIcons/InputIconTexture.lua#L800)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/InputIcons/InputIconTexture.lua#L815)
 function InputIconTextureMixin:SetIsHoldAction(isHoldAction) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/InputIcons/InputIconTexture.lua#L805)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/InputIcons/InputIconTexture.lua#L820)
 function InputIconTextureMixin:BeginHold(duration) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/InputIcons/InputIconTexture.lua#L818)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/InputIcons/InputIconTexture.lua#L833)
 function InputIconTextureMixin:EndHold() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/InputIcons/InputIconTexture.lua#L826)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/InputIcons/InputIconTexture.lua#L841)
 function InputIconTextureMixin:SetHoldState(holding) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/InputIcons/InputIconTexture.lua#L835)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/InputIcons/InputIconTexture.lua#L850)
 function InputIconTextureMixin:OnHoldAnimFinished() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/InputIcons/InputIconTexture.lua#L839)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_SharedXML/Shared/InputIcons/InputIconTexture.lua#L854)
 function InputIconTextureMixin:OnHoldAnimStopped() end

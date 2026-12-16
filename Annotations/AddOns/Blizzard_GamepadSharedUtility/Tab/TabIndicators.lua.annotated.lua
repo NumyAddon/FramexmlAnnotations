@@ -4,45 +4,48 @@
  --- @class GamepadTabIndicatorsMixin
 GamepadTabIndicatorsMixin = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GamepadSharedUtility/Tab/TabIndicators.lua#L199)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GamepadSharedUtility/Tab/TabIndicators.lua#L211)
  --- @class GamepadTabIndicatorButtonMixin
 GamepadTabIndicatorButtonMixin = {}
 
 --- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GamepadSharedUtility/Tab/TabIndicators.lua#L4)
 function GamepadTabIndicatorsMixin:OnLoad() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GamepadSharedUtility/Tab/TabIndicators.lua#L17)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GamepadSharedUtility/Tab/TabIndicators.lua#L19)
 function GamepadTabIndicatorsMixin:OnShow() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GamepadSharedUtility/Tab/TabIndicators.lua#L22)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GamepadSharedUtility/Tab/TabIndicators.lua#L24)
 function GamepadTabIndicatorsMixin:OnHide() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GamepadSharedUtility/Tab/TabIndicators.lua#L26)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GamepadSharedUtility/Tab/TabIndicators.lua#L28)
 function GamepadTabIndicatorsMixin:SetUpTabs(inTabs, reverse) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GamepadSharedUtility/Tab/TabIndicators.lua#L55)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GamepadSharedUtility/Tab/TabIndicators.lua#L57)
 function GamepadTabIndicatorsMixin:SetUpTabSystem(tabSystem) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GamepadSharedUtility/Tab/TabIndicators.lua#L63)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GamepadSharedUtility/Tab/TabIndicators.lua#L65)
 function GamepadTabIndicatorsMixin:UpdateTabVisibility() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GamepadSharedUtility/Tab/TabIndicators.lua#L110)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GamepadSharedUtility/Tab/TabIndicators.lua#L116)
 function GamepadTabIndicatorsMixin:SetCurrentIndex(inIndex) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GamepadSharedUtility/Tab/TabIndicators.lua#L114)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GamepadSharedUtility/Tab/TabIndicators.lua#L120)
 function GamepadTabIndicatorsMixin:ClickCurrentTab() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GamepadSharedUtility/Tab/TabIndicators.lua#L130)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GamepadSharedUtility/Tab/TabIndicators.lua#L136)
 function GamepadTabIndicatorsMixin:Tab(inOffset) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GamepadSharedUtility/Tab/TabIndicators.lua#L163)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GamepadSharedUtility/Tab/TabIndicators.lua#L169)
 function GamepadTabIndicatorsMixin:GetNumTabs() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GamepadSharedUtility/Tab/TabIndicators.lua#L167)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GamepadSharedUtility/Tab/TabIndicators.lua#L173)
 function GamepadTabIndicatorsMixin:UpdateTabIndicators() end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GamepadSharedUtility/Tab/TabIndicators.lua#L194)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GamepadSharedUtility/Tab/TabIndicators.lua#L200)
 function GamepadTabIndicatorsMixin:LockTabs(isLocked) end
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GamepadSharedUtility/Tab/TabIndicators.lua#L201)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GamepadSharedUtility/Tab/TabIndicators.lua#L205)
+function GamepadTabIndicatorsMixin:SetTabIndicatorOffset(x, y) end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_GamepadSharedUtility/Tab/TabIndicators.lua#L213)
 function GamepadTabIndicatorButtonMixin:OnClick(button, down) end

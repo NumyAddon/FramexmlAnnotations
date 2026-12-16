@@ -27,3 +27,6 @@ function AuctionHouseCategoriesListMixin:GetCategoryData() end
 
 --- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseCategoriesList.lua#L180)
 function AuctionHouseCategoriesListMixin:GetCategoryFilterData() end
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseCategoriesList.lua#L189)
+function AuctionHouseCategoriesListMixin:GetSelectedCategoryFrame() end

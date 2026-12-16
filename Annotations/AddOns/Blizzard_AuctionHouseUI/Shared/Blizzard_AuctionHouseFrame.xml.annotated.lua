@@ -49,15 +49,42 @@ AuctionHouseFrameSellTab["displayMode"] = AuctionHouseFrameDisplayMode.ItemSell
 AuctionHouseFrameAuctionsTab = {}
 AuctionHouseFrameAuctionsTab["displayMode"] = AuctionHouseFrameDisplayMode.Auctions
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseFrame.xml#L70)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseFrame.xml#L68)
+--- child of AuctionHouseFrame
+--- @class AuctionHouseFrameBidsTab : Button, AuctionHouseFrameDisplayModeTabTemplate
+--- @field displayMode any # AuctionHouseFrameDisplayMode.Bids
+AuctionHouseFrameBidsTab = {}
+AuctionHouseFrameBidsTab["displayMode"] = AuctionHouseFrameDisplayMode.Bids
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseFrame.xml#L14)
+--- child of AuctionHouseFrame_TabIndicators (created in template GamepadTabIndicatorsTemplate)
+--- @type GamepadTabIndicatorsTemplate_LeftTabButton
+AuctionHouseFrameLeftTabButton = {}
+AuctionHouseFrameLeftTabButton["offset"] = -1
+AuctionHouseFrameLeftTabButton["useDropShadow"] = true -- inherited
+AuctionHouseFrameLeftTabButton["smartNavigationIgnored"] = true -- inherited
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseFrame.xml#L19)
+--- child of AuctionHouseFrame_TabIndicators (created in template GamepadTabIndicatorsTemplate)
+--- @type GamepadTabIndicatorsTemplate_RightTabButton
+AuctionHouseFrameRightTabButton = {}
+AuctionHouseFrameRightTabButton["offset"] = 1
+AuctionHouseFrameRightTabButton["useDropShadow"] = true -- inherited
+AuctionHouseFrameRightTabButton["smartNavigationIgnored"] = true -- inherited
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseFrame.xml#L76)
+--- child of AuctionHouseFrame
+--- @class AuctionHouseFrame_TabIndicators : Frame, GamepadTabIndicatorsTemplate
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseFrame.xml#L80)
 --- child of AuctionHouseFrame
 --- @class AuctionHouseFrame_SearchBar : Frame, AuctionHouseSearchBarTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseFrame.xml#L75)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseFrame.xml#L85)
 --- child of AuctionHouseFrame
 --- @class AuctionHouseFrame_CategoriesList : Frame, AuctionHouseCategoriesListTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseFrame.xml#L81)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseFrame.xml#L91)
 --- child of AuctionHouseFrame
 --- @class AuctionHouseFrame_BrowseResultsFrame : Frame, AuctionHouseBrowseResultsFrameTemplate
 
@@ -141,23 +168,23 @@ GameTimeTutorial["CloseButton"] = GameTimeTutorialCloseButton -- inherited
 GameTimeTutorial["Bg"] = GameTimeTutorialBg -- inherited
 GameTimeTutorial["layoutType"] = "PortraitFrameTemplate" -- inherited
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseFrame.xml#L88)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseFrame.xml#L98)
 --- child of AuctionHouseFrame
 --- @class AuctionHouseFrame_WoWTokenResults : Frame, BrowseWowTokenResultsTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseFrame.xml#L98)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseFrame.xml#L108)
 --- child of AuctionHouseFrame
 --- @class AuctionHouseFrame_CommoditiesBuyFrame : Frame, AuctionHouseCommoditiesBuyFrameTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseFrame.xml#L106)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseFrame.xml#L116)
 --- child of AuctionHouseFrame
 --- @class AuctionHouseFrame_ItemBuyFrame : Frame, AuctionHouseItemBuyFrameTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseFrame.xml#L117)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseFrame.xml#L127)
 --- child of AuctionHouseFrame
 --- @class AuctionHouseFrame_ItemSellFrame : Frame, AuctionHouseItemSellFrameTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseFrame.xml#L125)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseFrame.xml#L135)
 --- child of AuctionHouseFrame
 --- @class AuctionHouseFrame_ItemSellList : Frame, AuctionHouseItemListTemplate
 --- @field backgroundAtlas string # auctionhouse-background-sell-right
@@ -166,15 +193,15 @@ GameTimeTutorial["layoutType"] = "PortraitFrameTemplate" -- inherited
 --- @field refreshFrameXOffset number # -4
 --- @field refreshFrameYOffset number # 30
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseFrame.xml#L140)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseFrame.xml#L150)
 --- child of AuctionHouseFrame
 --- @class AuctionHouseFrame_CommoditiesSellFrame : Frame, AuctionHouseCommoditiesSellFrameTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseFrame.xml#L146)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseFrame.xml#L156)
 --- child of AuctionHouseFrame
 --- @class AuctionHouseFrame_CommoditiesSellList : Frame, AuctionHouseCommoditiesSellListTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseFrame.xml#L153)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseFrame.xml#L163)
 --- child of AuctionHouseFrame
 --- @class AuctionHouseFrame_WoWTokenSellFrame : Frame, WoWTokenSellFrameTemplate
 
@@ -188,23 +215,27 @@ AuctionHouseFrameAuctionsFrameAuctionsTab = {}
 --- @type AuctionHouseAuctionsFrameTemplate_BidsTab
 AuctionHouseFrameAuctionsFrameBidsTab = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseFrame.xml#L162)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseFrame.xml#L172)
 --- child of AuctionHouseFrame
 --- @class AuctionHouseFrameAuctionsFrame : Frame, AuctionHouseAuctionsFrameTemplate
 AuctionHouseFrameAuctionsFrame = {}
 AuctionHouseFrameAuctionsFrame["AuctionsTab"] = AuctionHouseFrameAuctionsFrameAuctionsTab -- inherited
 AuctionHouseFrameAuctionsFrame["BidsTab"] = AuctionHouseFrameAuctionsFrameBidsTab -- inherited
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseFrame.xml#L180)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseFrame.xml#L190)
 --- child of AuctionHouseFrame
 --- @class AuctionHouseFrame_BuyDialog : Frame, AuctionHouseBuyDialogTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseFrame.xml#L188)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseFrame.xml#L198)
 --- child of AuctionHouseFrame
 --- @class AuctionHouseFrame_DummyMoneyDisplayFrame : Frame, MoneyDisplayFrameTemplate
 --- @field useAuctionHouseCopperValue boolean # true
 --- @field useAuctionHouseIcons boolean # true
 --- @field resizeToFit boolean # true
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseFrame.xml#L209)
+--- child of AuctionHouseFrame
+--- @class AuctionHouseFrame_ItemPicker : Frame, AuctionHouseItemPickerTemplate
 
 --- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseFrame.xml#L659)
 --- child of AuctionHouseFrame (created in template PortraitFrameTemplate)
@@ -223,6 +254,8 @@ AuctionHouseFrameBg = {}
 --- @field BuyTab AuctionHouseFrameBuyTab
 --- @field SellTab AuctionHouseFrameSellTab
 --- @field AuctionsTab AuctionHouseFrameAuctionsTab
+--- @field BidsTab AuctionHouseFrameBidsTab
+--- @field TabIndicators AuctionHouseFrame_TabIndicators
 --- @field SearchBar AuctionHouseFrame_SearchBar
 --- @field CategoriesList AuctionHouseFrame_CategoriesList
 --- @field BrowseResultsFrame AuctionHouseFrame_BrowseResultsFrame
@@ -238,11 +271,13 @@ AuctionHouseFrameBg = {}
 --- @field DialogOverlay Button
 --- @field BuyDialog AuctionHouseFrame_BuyDialog
 --- @field DummyMoneyDisplayFrame AuctionHouseFrame_DummyMoneyDisplayFrame
---- @field Tabs table<number, AuctionHouseFrameBuyTab | AuctionHouseFrameSellTab | AuctionHouseFrameAuctionsTab>
+--- @field ItemPicker AuctionHouseFrame_ItemPicker
+--- @field Tabs table<number, AuctionHouseFrameBuyTab | AuctionHouseFrameSellTab | AuctionHouseFrameAuctionsTab | AuctionHouseFrameBidsTab>
 AuctionHouseFrame = {}
 AuctionHouseFrame["BuyTab"] = AuctionHouseFrameBuyTab
 AuctionHouseFrame["SellTab"] = AuctionHouseFrameSellTab
 AuctionHouseFrame["AuctionsTab"] = AuctionHouseFrameAuctionsTab
+AuctionHouseFrame["BidsTab"] = AuctionHouseFrameBidsTab
 AuctionHouseFrame["AuctionsFrame"] = AuctionHouseFrameAuctionsFrame
 AuctionHouseFrame["CloseButton"] = AuctionHouseFrameCloseButton -- inherited
 AuctionHouseFrame["Bg"] = AuctionHouseFrameBg -- inherited

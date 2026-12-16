@@ -39,7 +39,7 @@
 --- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_UIPanels_Game/Mainline/ContainerFrame.xml#L78)
 --- Template
 --- @class ContainerFrameItemButtonTemplate : ItemButton, EnchantingItemButtonAnimTemplate, ItemSlotDropStateTemplate, ItemButtonGamepadTemplate, ContainerFrameItemButtonMixin
---- @field gamepadItemActions string # Select, Repair, ScreenAction, Read, Open, Use, Equip, EquipFromMenu, FeedPet, BindToActionBar, Destroy, Split
+--- @field gamepadItemActions string # Select, Repair, ScreenAction, Read, Open, Use, Equip, EquipFromMenu, FeedPet, BindToActionBar, Destroy, Split, PostAuction
 --- @field Cooldown ContainerFrameItemButtonTemplate_Cooldown
 --- @field IconQuestTexture Texture
 --- @field UpgradeIcon Texture

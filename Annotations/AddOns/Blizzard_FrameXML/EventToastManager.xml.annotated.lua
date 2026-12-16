@@ -279,24 +279,25 @@
 --- @class EventToastManagerNormalSingleLineTemplate : Frame, EventToastManagerFrameTemplateNormal, EventToastManagerNormalSingleLineMixin
 --- @field Title EventToastManagerNormalSingleLineTemplate_Title
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L472)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L475)
 --- child of EventToastManagerNormalBlockTextTemplate
 --- @class EventToastManagerNormalBlockTextTemplate_Title : FontString, GameFontNormalHuge
 
 --- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L469)
 --- Template
 --- @class EventToastManagerNormalBlockTextTemplate : Frame, EventToastManagerFrameTemplateNormal, EventToastManagerNormalBlockTextMixin
+--- @field heightPadding number # 10
 --- @field Title EventToastManagerNormalBlockTextTemplate_Title
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L497)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L500)
 --- child of EventToastManagerCapstoneUnlockedTemplate
 --- @class EventToastManagerCapstoneUnlockedTemplate_Title : FontString, GameFont_Gigantic
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L502)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L505)
 --- child of EventToastManagerCapstoneUnlockedTemplate
 --- @class EventToastManagerCapstoneUnlockedTemplate_SubTitle : FontString, SystemFont_Shadow_Huge1
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L482)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L485)
 --- Template
 --- @class EventToastManagerCapstoneUnlockedTemplate : Frame, EventToastManagerFrameTemplateNormal, EventToastManagerCapstoneUnlockedMixin
 --- @field Spacer Texture
@@ -305,74 +306,74 @@
 --- @field SubTitle EventToastManagerCapstoneUnlockedTemplate_SubTitle
 --- @field BottomSpacer Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L526)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L529)
 --- child of EventToastManagerSingleLineWithIconTemplate
 --- @class EventToastManagerSingleLineWithIconTemplate_Title : FontString, GameFontNormalHuge
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L517)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L520)
 --- Template
 --- @class EventToastManagerSingleLineWithIconTemplate : Frame, EventToastManagerFrameTemplateNormal, EventToastManagerSingleLineWithIconMixin
 --- @field Icon Texture
 --- @field Title EventToastManagerSingleLineWithIconTemplate_Title
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L661)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L664)
 --- child of EventToastManagerFrame_HideButton
 --- @class EventToastManagerFrame_HideButton_Text : FontString, GameFontNormal
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L651)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L654)
 --- child of EventToastManagerFrame
 --- @class EventToastManagerFrame_HideButton : Button, EventToastHideButtonMixin
 --- @field ignoreInLayout boolean # true
 --- @field Text EventToastManagerFrame_HideButton_Text
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L576)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L579)
 --- child of EventToastManagerFrame_BlackBG
 --- @class EventToastManagerFrame_BlackBG_grow : AnimationGroup
 --- @field anim1 Scale
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L571)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L574)
 --- child of EventToastManagerFrame
 --- @class EventToastManagerFrame_BlackBG : Texture
 --- @field ignoreInLayout boolean # true
 --- @field grow EventToastManagerFrame_BlackBG_grow
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L604)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L607)
 --- child of EventToastManagerFrame_GLine2
 --- @class EventToastManagerFrame_GLine2_grow : AnimationGroup
 --- @field anim1 Scale
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L596)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L599)
 --- child of EventToastManagerFrame
 --- @class EventToastManagerFrame_GLine2 : Texture
 --- @field ignoreInLayout boolean # true
 --- @field grow EventToastManagerFrame_GLine2_grow
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L624)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L627)
 --- child of EventToastManagerFrame_GLine
 --- @class EventToastManagerFrame_GLine_grow : AnimationGroup
 --- @field anim1 Scale
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L616)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L619)
 --- child of EventToastManagerFrame
 --- @class EventToastManagerFrame_GLine : Texture
 --- @field ignoreInLayout boolean # true
 --- @field grow EventToastManagerFrame_GLine_grow
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L544)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L547)
 --- child of EventToastManagerFrame
 --- @class EventToastManagerFrame_fadeIn : AnimationGroup
 --- @field anim1 Alpha
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L552)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L555)
 --- child of EventToastManagerFrame
 --- @class EventToastManagerFrame_hideAnim : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L560)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L563)
 --- child of EventToastManagerFrame
 --- @class EventToastManagerFrame_fastHide : AnimationGroup
 --- @field anim1 Alpha
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L535)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L538)
 --- @class EventToastManagerFrame : Frame, ResizeLayoutFrame, EventToastManagerFrameMixin
 --- @field fixedWidth number # 418
 --- @field minimumHeight number # 72
@@ -387,15 +388,15 @@ EventToastManagerFrame = {}
 EventToastManagerFrame["fixedWidth"] = 418
 EventToastManagerFrame["minimumHeight"] = 72
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L683)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L686)
 --- child of EventToastManagerSideDisplay
 --- @class EventToastManagerSideDisplay_fadeIn : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L692)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L695)
 --- child of EventToastManagerSideDisplay
 --- @class EventToastManagerSideDisplay_fadeOut : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L681)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L684)
 --- @class EventToastManagerSideDisplay : Button, EventToastManagerSideDisplayMixin
 --- @field GoldBG Texture
 --- @field BlackBG Texture
@@ -404,19 +405,19 @@ EventToastManagerFrame["minimumHeight"] = 72
 --- @field fadeOut EventToastManagerSideDisplay_fadeOut
 EventToastManagerSideDisplay = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L840)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L843)
 --- child of EventToastManagerWeeklyRewardToastUnlockTemplate_Contents
 --- @class EventToastManagerWeeklyRewardToastUnlockTemplate_Contents_Title : FontString, DestinyFontHuge
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L846)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L849)
 --- child of EventToastManagerWeeklyRewardToastUnlockTemplate_Contents
 --- @class EventToastManagerWeeklyRewardToastUnlockTemplate_Contents_SubTitle : FontString, SystemFont_Shadow_Large
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L910)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L913)
 --- child of EventToastManagerWeeklyRewardToastUnlockTemplate_Contents
 --- @class EventToastManagerWeeklyRewardToastUnlockTemplate_Contents_GVUnlockAnim : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L740)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L743)
 --- child of EventToastManagerWeeklyRewardToastUnlockTemplate
 --- @class EventToastManagerWeeklyRewardToastUnlockTemplate_Contents : Frame, ResizeLayoutFrame, EventToastWeeklyContentsMixin
 --- @field BG_Line2 Texture
@@ -447,7 +448,7 @@ EventToastManagerSideDisplay = {}
 --- @field Keyhole_Line Texture
 --- @field GVUnlockAnim EventToastManagerWeeklyRewardToastUnlockTemplate_Contents_GVUnlockAnim
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L731)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L734)
 --- Template
 --- @class EventToastManagerWeeklyRewardToastUnlockTemplate : Frame, EventToastAnimationsTemplate, EventToastWeeklyRewardToastMixin
 --- @field animInStartDelay number # 0
@@ -456,19 +457,19 @@ EventToastManagerSideDisplay = {}
 --- @field hideParentAnim boolean # true
 --- @field Contents EventToastManagerWeeklyRewardToastUnlockTemplate_Contents
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L1150)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L1153)
 --- child of EventToastManagerWeeklyRewardToastUpgradeTemplate_Contents
 --- @class EventToastManagerWeeklyRewardToastUpgradeTemplate_Contents_Title : FontString, DestinyFontHuge
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L1156)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L1159)
 --- child of EventToastManagerWeeklyRewardToastUpgradeTemplate_Contents
 --- @class EventToastManagerWeeklyRewardToastUpgradeTemplate_Contents_SubTitle : FontString, SystemFont_Shadow_Large
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L1190)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L1193)
 --- child of EventToastManagerWeeklyRewardToastUpgradeTemplate_Contents
 --- @class EventToastManagerWeeklyRewardToastUpgradeTemplate_Contents_GVUpgradeAnim : AnimationGroup
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L1057)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L1060)
 --- child of EventToastManagerWeeklyRewardToastUpgradeTemplate
 --- @class EventToastManagerWeeklyRewardToastUpgradeTemplate_Contents : Frame, ResizeLayoutFrame, EventToastWeeklyContentsMixin
 --- @field BG_Line2 Texture
@@ -494,7 +495,7 @@ EventToastManagerSideDisplay = {}
 --- @field FB_FX_Unlock Texture
 --- @field GVUpgradeAnim EventToastManagerWeeklyRewardToastUpgradeTemplate_Contents_GVUpgradeAnim
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L1048)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L1051)
 --- Template
 --- @class EventToastManagerWeeklyRewardToastUpgradeTemplate : Frame, EventToastAnimationsTemplate, EventToastWeeklyRewardUpgradeToastMixin
 --- @field animInStartDelay number # 0
@@ -503,15 +504,15 @@ EventToastManagerSideDisplay = {}
 --- @field hideParentAnim boolean # true
 --- @field Contents EventToastManagerWeeklyRewardToastUpgradeTemplate_Contents
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L1307)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L1310)
 --- child of EventToastFlightpointDiscoveredTemplate
 --- @class EventToastFlightpointDiscoveredTemplate_Title : FontString, GameFontNormalHuge3
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L1313)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L1316)
 --- child of EventToastFlightpointDiscoveredTemplate
 --- @class EventToastFlightpointDiscoveredTemplate_SubTitle : FontString, SystemFont_Shadow_Med2
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L1296)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L1299)
 --- Template
 --- @class EventToastFlightpointDiscoveredTemplate : Frame, EventToastWithIconLargeTextTemplate, EventToastFlightpointDiscoveredMixin
 --- @field animInStartDelay number # 0
@@ -521,31 +522,31 @@ EventToastManagerSideDisplay = {}
 --- @field Filigree Texture
 --- @field FiligreeGlow Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L1377)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L1380)
 --- child of EventToastScoreboardTemplate
 --- @class EventToastScoreboardTemplate_WidgetContainer : Frame, UIWidgetContainerTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L1382)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L1385)
 --- child of EventToastScoreboardTemplate
 --- @class EventToastScoreboardTemplate_CloseButton : Button, SharedButtonSmallTemplate
 --- @field ignoreInLayout boolean # true
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L1347)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L1350)
 --- child of EventToastScoreboardTemplate
 --- @class EventToastScoreboardTemplate_TopLine : Texture
 --- @field ignoreInLayout boolean # true
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L1355)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L1358)
 --- child of EventToastScoreboardTemplate
 --- @class EventToastScoreboardTemplate_BottomLine : Texture
 --- @field ignoreInLayout boolean # true
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L1365)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L1368)
 --- child of EventToastScoreboardTemplate
 --- @class EventToastScoreboardTemplate_Background : Texture
 --- @field ignoreInLayout boolean # true
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L1336)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L1339)
 --- Template
 --- @class EventToastScoreboardTemplate : Frame, ResizeLayoutFrame, EventToastAnimationsTemplate, EventToastScoreboardMixin
 --- @field animInStartDelay number # 0
@@ -559,23 +560,23 @@ EventToastManagerSideDisplay = {}
 --- @field BottomLine EventToastScoreboardTemplate_BottomLine
 --- @field Background EventToastScoreboardTemplate_Background
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L1405)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L1408)
 --- child of EventToastHouseUpgradeAvailableTemplate
 --- @class EventToastHouseUpgradeAvailableTemplate_Title : FontString, GameFont_Gigantic
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L1411)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L1414)
 --- child of EventToastHouseUpgradeAvailableTemplate
 --- @class EventToastHouseUpgradeAvailableTemplate_SubTitle : FontString, SystemFont_Shadow_Large
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L1439)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L1442)
 --- child of EventToastHouseUpgradeAvailableTemplate
 --- @class EventToastHouseUpgradeAvailableTemplate_showAnim : AnimationGroup, ShowToastAnimGroupTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L1440)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L1443)
 --- child of EventToastHouseUpgradeAvailableTemplate
 --- @class EventToastHouseUpgradeAvailableTemplate_hideAnim : AnimationGroup, HideToastAnimGroupTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L1398)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_FrameXML/EventToastManager.xml#L1401)
 --- Template
 --- @class EventToastHouseUpgradeAvailableTemplate : Frame, EventToastManagerFrameTemplateNormal, EventToastHouseUpgradeAvailableMixin
 --- @field animInStartDelay number # 0

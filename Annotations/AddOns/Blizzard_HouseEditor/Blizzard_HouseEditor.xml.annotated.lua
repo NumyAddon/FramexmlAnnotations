@@ -69,6 +69,7 @@ DyeSelectionPopout = {}
 --- @field ExpertDecorModeFrame HouseEditorFrame_ExpertDecorModeFrame
 --- @field ExteriorCustomizationModeFrame HouseEditorFrame_ExteriorCustomizationModeFrame
 --- @field MultiSelectFrame HouseEditorFrame_MultiSelectFrame
+--- @field ModeFrames table<number, HouseEditorFrame_BasicDecorModeFrame | HouseEditorFrame_LayoutModeFrame | HouseEditorFrame_CustomizeModeFrame | HouseEditorFrame_CleanupModeFrame | HouseEditorFrame_ExpertDecorModeFrame | HouseEditorFrame_ExteriorCustomizationModeFrame>
 HouseEditorFrame = {}
 HouseEditorFrame["matchAnchors"] = true
 

@@ -48,8 +48,13 @@
 
 --- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingControls/Blizzard_HousingControls.xml#L97)
 --- child of HousingControlsFrame_VisitorControlFrame_ButtonContainer
---- @class HousingControlsFrame_VisitorControlFrame_ButtonContainer_VisitorExitButton : Button, HousingExitButtonTemplate
+--- @class HousingControlsFrame_VisitorControlFrame_ButtonContainer_VisitorGuestbookButton : Button, HouseGuestbookButtonTemplate
 --- @field layoutIndex number # 4
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingControls/Blizzard_HousingControls.xml#L102)
+--- child of HousingControlsFrame_VisitorControlFrame_ButtonContainer
+--- @class HousingControlsFrame_VisitorControlFrame_ButtonContainer_VisitorExitButton : Button, HousingExitButtonTemplate
+--- @field layoutIndex number # 5
 
 --- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingControls/Blizzard_HousingControls.xml#L77)
 --- child of HousingControlsFrame_VisitorControlFrame
@@ -57,8 +62,9 @@
 --- @field VisitorInspectorButton HousingControlsFrame_VisitorControlFrame_ButtonContainer_VisitorInspectorButton
 --- @field BlueprintsButton HousingControlsFrame_VisitorControlFrame_ButtonContainer_BlueprintsButton
 --- @field VisitorHouseInfoButton HousingControlsFrame_VisitorControlFrame_ButtonContainer_VisitorHouseInfoButton
+--- @field VisitorGuestbookButton HousingControlsFrame_VisitorControlFrame_ButtonContainer_VisitorGuestbookButton
 --- @field VisitorExitButton HousingControlsFrame_VisitorControlFrame_ButtonContainer_VisitorExitButton
---- @field Buttons table<number, HousingControlsFrame_VisitorControlFrame_ButtonContainer_VisitorInspectorButton | HousingControlsFrame_VisitorControlFrame_ButtonContainer_BlueprintsButton | HousingControlsFrame_VisitorControlFrame_ButtonContainer_VisitorHouseInfoButton | HousingControlsFrame_VisitorControlFrame_ButtonContainer_VisitorExitButton>
+--- @field Buttons table<number, HousingControlsFrame_VisitorControlFrame_ButtonContainer_VisitorInspectorButton | HousingControlsFrame_VisitorControlFrame_ButtonContainer_BlueprintsButton | HousingControlsFrame_VisitorControlFrame_ButtonContainer_VisitorHouseInfoButton | HousingControlsFrame_VisitorControlFrame_ButtonContainer_VisitorGuestbookButton | HousingControlsFrame_VisitorControlFrame_ButtonContainer_VisitorExitButton>
 
 --- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingControls/Blizzard_HousingControls.xml#L62)
 --- child of HousingControlsFrame_VisitorControlFrame
@@ -71,37 +77,37 @@
 --- @field OwnerNameText HousingControlsFrame_VisitorControlFrame_OwnerNameText
 --- @field Divider Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingControls/Blizzard_HousingControls.xml#L134)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingControls/Blizzard_HousingControls.xml#L139)
 --- child of HousingControlsFrame_ShowcaseVisitorControlFrame_ButtonContainer
 --- @class HousingControlsFrame_ShowcaseVisitorControlFrame_ButtonContainer_VisitorInspectorButton : Button, HouseInspectorButtonTemplate
 --- @field layoutIndex number # 1
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingControls/Blizzard_HousingControls.xml#L139)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingControls/Blizzard_HousingControls.xml#L144)
 --- child of HousingControlsFrame_ShowcaseVisitorControlFrame_ButtonContainer
 --- @class HousingControlsFrame_ShowcaseVisitorControlFrame_ButtonContainer_BlueprintsButton : Button, HousingBlueprintActionButtonTemplate
 --- @field layoutIndex number # 2
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingControls/Blizzard_HousingControls.xml#L144)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingControls/Blizzard_HousingControls.xml#L149)
 --- child of HousingControlsFrame_ShowcaseVisitorControlFrame_ButtonContainer
 --- @class HousingControlsFrame_ShowcaseVisitorControlFrame_ButtonContainer_VisitorHouseInfoButton : Button, HouseInfoButtonTemplate
 --- @field layoutIndex number # 3
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingControls/Blizzard_HousingControls.xml#L149)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingControls/Blizzard_HousingControls.xml#L154)
 --- child of HousingControlsFrame_ShowcaseVisitorControlFrame_ButtonContainer
 --- @class HousingControlsFrame_ShowcaseVisitorControlFrame_ButtonContainer_VisitorGuestbookButton : Button, HouseGuestbookButtonTemplate
 --- @field layoutIndex number # 4
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingControls/Blizzard_HousingControls.xml#L154)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingControls/Blizzard_HousingControls.xml#L159)
 --- child of HousingControlsFrame_ShowcaseVisitorControlFrame_ButtonContainer
 --- @class HousingControlsFrame_ShowcaseVisitorControlFrame_ButtonContainer_VisitorExitButton : Button, HousingExitButtonTemplate
 --- @field layoutIndex number # 5
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingControls/Blizzard_HousingControls.xml#L159)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingControls/Blizzard_HousingControls.xml#L164)
 --- child of HousingControlsFrame_ShowcaseVisitorControlFrame_ButtonContainer
 --- @class HousingControlsFrame_ShowcaseVisitorControlFrame_ButtonContainer_VisitorLeaveShowcaseButton : Button, HouseLeaveShowcaseButtonTemplate
 --- @field layoutIndex number # 6
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingControls/Blizzard_HousingControls.xml#L129)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingControls/Blizzard_HousingControls.xml#L134)
 --- child of HousingControlsFrame_ShowcaseVisitorControlFrame
 --- @class HousingControlsFrame_ShowcaseVisitorControlFrame_ButtonContainer : Frame, HorizontalLayoutFrame
 --- @field VisitorInspectorButton HousingControlsFrame_ShowcaseVisitorControlFrame_ButtonContainer_VisitorInspectorButton
@@ -112,11 +118,11 @@
 --- @field VisitorLeaveShowcaseButton HousingControlsFrame_ShowcaseVisitorControlFrame_ButtonContainer_VisitorLeaveShowcaseButton
 --- @field Buttons table<number, HousingControlsFrame_ShowcaseVisitorControlFrame_ButtonContainer_VisitorInspectorButton | HousingControlsFrame_ShowcaseVisitorControlFrame_ButtonContainer_BlueprintsButton | HousingControlsFrame_ShowcaseVisitorControlFrame_ButtonContainer_VisitorHouseInfoButton | HousingControlsFrame_ShowcaseVisitorControlFrame_ButtonContainer_VisitorGuestbookButton | HousingControlsFrame_ShowcaseVisitorControlFrame_ButtonContainer_VisitorExitButton | HousingControlsFrame_ShowcaseVisitorControlFrame_ButtonContainer_VisitorLeaveShowcaseButton>
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingControls/Blizzard_HousingControls.xml#L114)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingControls/Blizzard_HousingControls.xml#L119)
 --- child of HousingControlsFrame_ShowcaseVisitorControlFrame
 --- @class HousingControlsFrame_ShowcaseVisitorControlFrame_OwnerNameText : FontString, GameFontNormalHuge
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingControls/Blizzard_HousingControls.xml#L107)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingControls/Blizzard_HousingControls.xml#L112)
 --- child of HousingControlsFrame
 --- @class HousingControlsFrame_ShowcaseVisitorControlFrame : Frame, HousingShowcaseVisitorControlsLayoutMixin
 --- @field ButtonContainer HousingControlsFrame_ShowcaseVisitorControlFrame_ButtonContainer

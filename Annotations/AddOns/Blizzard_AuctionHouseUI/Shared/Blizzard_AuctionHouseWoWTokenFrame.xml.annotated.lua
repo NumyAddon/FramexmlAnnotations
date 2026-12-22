@@ -133,6 +133,10 @@
 --- child of WoWTokenSellFrameTemplate
 --- @class WoWTokenSellFrameTemplate_DummyRefreshButton : Button, RefreshButtonTemplate
 
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseWoWTokenFrame.xml#L378)
+--- child of WoWTokenSellFrameTemplate
+--- @class WoWTokenSellFrameTemplate_GamepadInset : Frame, AuctionHouseGamepadInsetTemplate
+
 --- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_AuctionHouseUI/Shared/Blizzard_AuctionHouseWoWTokenFrame.xml#L258)
 --- child of WoWTokenSellFrameTemplate
 --- @class WoWTokenSellFrameTemplate_BuyoutPriceLabel : FontString, GameFontNormal
@@ -167,6 +171,7 @@
 --- @field PostButton WoWTokenSellFrameTemplate_PostButton
 --- @field DummyItemList WoWTokenSellFrameTemplate_DummyItemList
 --- @field DummyRefreshButton WoWTokenSellFrameTemplate_DummyRefreshButton
+--- @field GamepadInset WoWTokenSellFrameTemplate_GamepadInset
 --- @field BuyoutPriceLabel WoWTokenSellFrameTemplate_BuyoutPriceLabel
 --- @field MarketPrice WoWTokenSellFrameTemplate_MarketPrice
 --- @field EstimatedTime WoWTokenSellFrameTemplate_EstimatedTime

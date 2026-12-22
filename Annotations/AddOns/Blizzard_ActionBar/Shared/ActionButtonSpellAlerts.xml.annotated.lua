@@ -1,11 +1,11 @@
 --- @meta _
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ActionBar/Shared/ActionButtonSpellAlerts.xml#L24)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ActionBar/Shared/ActionButtonSpellAlerts.xml#L21)
 --- child of ActionButtonSpellAlertTemplate
 --- @class ActionButtonSpellAlertTemplate_ProcLoop : AnimationGroup
 --- @field FlipAnim FlipBook
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ActionBar/Shared/ActionButtonSpellAlerts.xml#L30)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_ActionBar/Shared/ActionButtonSpellAlerts.xml#L27)
 --- child of ActionButtonSpellAlertTemplate
 --- @class ActionButtonSpellAlertTemplate_ProcStartAnim : AnimationGroup
 

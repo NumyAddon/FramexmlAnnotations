@@ -87,21 +87,25 @@
 
 --- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingShowcase.xml#L190)
 --- child of HousingShowcaseFrameTemplate_ShowcaseListFrame
+--- @class HousingShowcaseFrameTemplate_ShowcaseListFrame_VisitRandomButton : Button, UIPanelButtonTemplate
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingShowcase.xml#L200)
+--- child of HousingShowcaseFrameTemplate_ShowcaseListFrame
 --- @class HousingShowcaseFrameTemplate_ShowcaseListFrame_FilterDropdown : DropdownButton, WowStyle1FilterDropdownTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingShowcase.xml#L195)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingShowcase.xml#L205)
 --- child of HousingShowcaseFrameTemplate_ShowcaseListFrame
 --- @class HousingShowcaseFrameTemplate_ShowcaseListFrame_SearchBox : EditBox, SearchBoxTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingShowcase.xml#L201)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingShowcase.xml#L211)
 --- child of HousingShowcaseFrameTemplate_ShowcaseListFrame
 --- @class HousingShowcaseFrameTemplate_ShowcaseListFrame_ScrollBox : Frame, WowScrollBoxList
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingShowcase.xml#L207)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingShowcase.xml#L217)
 --- child of HousingShowcaseFrameTemplate_ShowcaseListFrame
 --- @class HousingShowcaseFrameTemplate_ShowcaseListFrame_ScrollBar : EventFrame, MinimalScrollBar
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingShowcase.xml#L213)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingShowcase.xml#L223)
 --- child of HousingShowcaseFrameTemplate_ShowcaseListFrame
 --- @class HousingShowcaseFrameTemplate_ShowcaseListFrame_LoadingSpinner : Frame, SpinnerTemplate
 
@@ -109,6 +113,7 @@
 --- child of HousingShowcaseFrameTemplate
 --- @class HousingShowcaseFrameTemplate_ShowcaseListFrame : Frame
 --- @field SearchButton HousingShowcaseFrameTemplate_ShowcaseListFrame_SearchButton
+--- @field VisitRandomButton HousingShowcaseFrameTemplate_ShowcaseListFrame_VisitRandomButton
 --- @field FilterDropdown HousingShowcaseFrameTemplate_ShowcaseListFrame_FilterDropdown
 --- @field SearchBox HousingShowcaseFrameTemplate_ShowcaseListFrame_SearchBox
 --- @field ScrollBox HousingShowcaseFrameTemplate_ShowcaseListFrame_ScrollBox
@@ -116,14 +121,14 @@
 --- @field LoadingSpinner HousingShowcaseFrameTemplate_ShowcaseListFrame_LoadingSpinner
 --- @field Background Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingShowcase.xml#L221)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingShowcase.xml#L231)
 --- child of HousingShowcaseFrameTemplate
 --- @class HousingShowcaseFrameTemplate_OverlayFrame : Frame
 --- @field BottomFade Texture
 --- @field FiligreeTR Texture
---- @field FiligreeTL Texture
 --- @field Divider Texture
 --- @field DividerBL Texture
+--- @field FiligreeTL Texture
 
 --- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingShowcase.xml#L96)
 --- Template
@@ -132,63 +137,63 @@
 --- @field ShowcaseListFrame HousingShowcaseFrameTemplate_ShowcaseListFrame
 --- @field OverlayFrame HousingShowcaseFrameTemplate_OverlayFrame
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingShowcase.xml#L327)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingShowcase.xml#L339)
 --- child of HousingViewShowcaseSubmissionFrame
 --- @class HousingViewShowcaseSubmissionFrame_CloseButton : Button, UIPanelCloseButtonDefaultAnchors
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingShowcase.xml#L328)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingShowcase.xml#L340)
 --- child of HousingViewShowcaseSubmissionFrame
 --- @class HousingViewShowcaseSubmissionFrame_DeleteButton : Button
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingShowcase.xml#L335)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingShowcase.xml#L347)
 --- child of HousingViewShowcaseSubmissionFrame
 --- @class HousingViewShowcaseSubmissionFrame_VisitCodeBox : ScrollFrame, InputScrollFrameTemplate
 --- @field hideCharCount boolean # true
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingShowcase.xml#L344)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingShowcase.xml#L356)
 --- child of HousingViewShowcaseSubmissionFrame
 --- @class HousingViewShowcaseSubmissionFrame_ClipboardButton : Button
 --- @field Icon Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingShowcase.xml#L365)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingShowcase.xml#L377)
 --- child of HousingViewShowcaseSubmissionFrame
 --- @class HousingViewShowcaseSubmissionFrame_VisitButton : Button, UIPanelButtonTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingShowcase.xml#L384)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingShowcase.xml#L396)
 --- child of HousingViewShowcaseSubmissionFrame_LoadingCover
 --- @class HousingViewShowcaseSubmissionFrame_LoadingCover_LoadingSpinner : Frame, SpinnerTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingShowcase.xml#L371)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingShowcase.xml#L383)
 --- child of HousingViewShowcaseSubmissionFrame
 --- @class HousingViewShowcaseSubmissionFrame_LoadingCover : Frame
 --- @field LoadingSpinner HousingViewShowcaseSubmissionFrame_LoadingCover_LoadingSpinner
 --- @field Background Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingShowcase.xml#L284)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingShowcase.xml#L296)
 --- child of HousingViewShowcaseSubmissionFrame
 --- @class HousingViewShowcaseSubmissionFrame_HeaderText : FontString, GameFontNormalLarge
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingShowcase.xml#L289)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingShowcase.xml#L301)
 --- child of HousingViewShowcaseSubmissionFrame
 --- @class HousingViewShowcaseSubmissionFrame_HouseName : FontString, GameFontHighlightLarge
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingShowcase.xml#L295)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingShowcase.xml#L307)
 --- child of HousingViewShowcaseSubmissionFrame
 --- @class HousingViewShowcaseSubmissionFrame_CharacterName : FontString, GameFontHighlightLarge
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingShowcase.xml#L307)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingShowcase.xml#L319)
 --- child of HousingViewShowcaseSubmissionFrame
 --- @class HousingViewShowcaseSubmissionFrame_LikesCount : FontString, GameFontHighlight
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingShowcase.xml#L312)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingShowcase.xml#L324)
 --- child of HousingViewShowcaseSubmissionFrame
 --- @class HousingViewShowcaseSubmissionFrame_PendingText : FontString, GameFontHighlight
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingShowcase.xml#L318)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingShowcase.xml#L330)
 --- child of HousingViewShowcaseSubmissionFrame
 --- @class HousingViewShowcaseSubmissionFrame_ErrorText : FontString, GameFontNormalMed3
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingShowcase.xml#L263)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingShowcase.xml#L275)
 --- @class HousingViewShowcaseSubmissionFrame : Frame, HousingViewShowcaseSubmissionFrameMixin
 --- @field CloseButton HousingViewShowcaseSubmissionFrame_CloseButton
 --- @field DeleteButton HousingViewShowcaseSubmissionFrame_DeleteButton
@@ -207,49 +212,49 @@
 --- @field ErrorText HousingViewShowcaseSubmissionFrame_ErrorText
 HousingViewShowcaseSubmissionFrame = {}
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingShowcase.xml#L461)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingShowcase.xml#L473)
 --- child of HousingSubmitShowcaseFrame
 --- @class HousingSubmitShowcaseFrame_CloseButton : Button, UIPanelCloseButton
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingShowcase.xml#L466)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingShowcase.xml#L478)
 --- child of HousingSubmitShowcaseFrame
 --- @class HousingSubmitShowcaseFrame_TagDropdown : DropdownButton, WowStyle1DropdownTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingShowcase.xml#L472)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingShowcase.xml#L484)
 --- child of HousingSubmitShowcaseFrame
 --- @class HousingSubmitShowcaseFrame_SubmitButton : Button, UIPanelDynamicResizeButtonTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingShowcase.xml#L494)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingShowcase.xml#L506)
 --- child of HousingSubmitShowcaseFrame_LoadingCover
 --- @class HousingSubmitShowcaseFrame_LoadingCover_LoadingSpinner : Frame, SpinnerTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingShowcase.xml#L481)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingShowcase.xml#L493)
 --- child of HousingSubmitShowcaseFrame
 --- @class HousingSubmitShowcaseFrame_LoadingCover : Frame
 --- @field LoadingSpinner HousingSubmitShowcaseFrame_LoadingCover_LoadingSpinner
 --- @field Background Texture
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingShowcase.xml#L422)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingShowcase.xml#L434)
 --- child of HousingSubmitShowcaseFrame
 --- @class HousingSubmitShowcaseFrame_HeaderText : FontString, GameFontHighlight
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingShowcase.xml#L428)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingShowcase.xml#L440)
 --- child of HousingSubmitShowcaseFrame
 --- @class HousingSubmitShowcaseFrame_ShowcaseName : FontString, GameFontNormalLarge2
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingShowcase.xml#L434)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingShowcase.xml#L446)
 --- child of HousingSubmitShowcaseFrame
 --- @class HousingSubmitShowcaseFrame_HouseName : FontString, GameFontHighlightLarge
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingShowcase.xml#L440)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingShowcase.xml#L452)
 --- child of HousingSubmitShowcaseFrame
 --- @class HousingSubmitShowcaseFrame_CharacterName : FontString, GameFontNormalMed3
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingShowcase.xml#L446)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingShowcase.xml#L458)
 --- child of HousingSubmitShowcaseFrame
 --- @class HousingSubmitShowcaseFrame_ErrorText : FontString, GameFontNormalMed3
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingShowcase.xml#L401)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingDashboard/Blizzard_HousingShowcase.xml#L413)
 --- @class HousingSubmitShowcaseFrame : Frame, HousingSubmitShowcaseFrameMixin
 --- @field CloseButton HousingSubmitShowcaseFrame_CloseButton
 --- @field TagDropdown HousingSubmitShowcaseFrame_TagDropdown

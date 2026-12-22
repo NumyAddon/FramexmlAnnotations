@@ -2762,6 +2762,7 @@
 --- | "SettingsColorSwatchControlTemplate"
 --- | "SettingsColorSwatchTemplate"
 --- | "SettingsDropdownControlTemplate"
+--- | "SettingsDropdownWithButtonControlTemplate"
 --- | "SettingsDropdownWithButtonsTemplate"
 --- | "SettingsExpandableSectionTemplate"
 --- | "SettingsFrameTemplate"

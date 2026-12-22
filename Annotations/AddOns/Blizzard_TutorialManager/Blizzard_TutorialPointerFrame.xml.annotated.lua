@@ -32,16 +32,22 @@
 --- child of TutorialPointerFrame
 --- @class TutorialPointerFrame_Arrow_RIGHT2 : Frame, Tutorial_PointerRight
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TutorialManager/Blizzard_TutorialPointerFrame.xml#L21)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TutorialManager/Blizzard_TutorialPointerFrame.xml#L20)
+--- child of TutorialPointerFrameContent
+--- @class TutorialPointerFrame_Content_CloseButton : Button, HelpTipCloseButtonMixin
+--- @field Texture Texture
+
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TutorialManager/Blizzard_TutorialPointerFrame.xml#L43)
 --- child of TutorialPointerFrameContent
 --- @class TutorialPointerFrame_Content_Text : FontString, GameFontNormalLarge
 
 --- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TutorialManager/Blizzard_TutorialPointerFrame.xml#L17)
 --- child of TutorialPointerFrame
 --- @class TutorialPointerFrame_Content : Frame, GlowBoxTemplate
+--- @field CloseButton TutorialPointerFrame_Content_CloseButton
 --- @field Text TutorialPointerFrame_Content_Text
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TutorialManager/Blizzard_TutorialPointerFrame.xml#L31)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_TutorialManager/Blizzard_TutorialPointerFrame.xml#L53)
 --- child of TutorialPointerFrame
 --- @class TutorialPointerFrame_Glow : Frame, BackdropTemplate
 --- @field backdropInfo any # BACKDROP_CALLOUT_GLOW_0_20

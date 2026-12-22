@@ -153,15 +153,15 @@ HousingGuestbookFrame["CloseButton"] = HousingGuestbookFrameCloseButton
 HousingGuestbookFrame["Bg"] = HousingGuestbookFrameBg -- inherited
 HousingGuestbookFrame["layoutType"] = "PortraitFrameTemplate" -- inherited
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingGuestbook/Blizzard_HousingGuestbook.xml#L194)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingGuestbook/Blizzard_HousingGuestbook.xml#L199)
 --- child of GuestbookEntryTemplate
 --- @class GuestbookEntryTemplate_GearDropdown : DropdownButton, UIPanelIconDropdownButtonTemplate
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingGuestbook/Blizzard_HousingGuestbook.xml#L178)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingGuestbook/Blizzard_HousingGuestbook.xml#L183)
 --- child of GuestbookEntryTemplate
 --- @class GuestbookEntryTemplate_Message : FontString, SystemFont_Large
 
---- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingGuestbook/Blizzard_HousingGuestbook.xml#L185)
+--- [Source](https://github.com/Gethe/wow-ui-source/blob/ptr2/Interface/AddOns/Blizzard_HousingGuestbook/Blizzard_HousingGuestbook.xml#L190)
 --- child of GuestbookEntryTemplate
 --- @class GuestbookEntryTemplate_SenderName : FontString, SystemFont_Large
 
